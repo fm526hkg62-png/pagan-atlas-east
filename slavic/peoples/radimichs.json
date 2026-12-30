@@ -1,0 +1,136 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "radimichs",
+  "order": 61,
+  "name": "Radimichs",
+  "native": "Radimiči",
+  "family": "Slavic",
+  "branch": "East Slavic",
+  "centre": {
+   "lat": 53.1,
+   "lon": 31.2
+  },
+  "years": [
+   800,
+   1200
+  ],
+  "forms": [
+   "Radimichi (Primary Chronicle)"
+  ],
+  "span": "Ninth to twelfth century",
+  "lands": "The river Sozh and its tributaries, east of the upper Dnieper, round Homel.",
+  "summary": "The chronicle says the Radimichs and Vyatichi came 'from the Lyakhs', led by two brothers, Radim, who settled on the Sozh, and Vyatko on the Oka. Oleg took them from the Khazars in 885 with the words, 'Do not give to the Khazars, give to me.' Vladimir's commander Wolf's Tail beat them on the river Pishchan in 984, and the Rus mocked them afterwards as 'those who run from a wolf's tail'. Their women wore temple rings with seven rays. The chronicler describes their life in the forest, their games between the villages and their funerals.",
+  "witnesses": [
+   "The Primary Chronicle (c. 1113)."
+  ],
+  "timeline": [
+   {
+    "when": "885",
+    "year": 885,
+    "text": "Oleg takes the Radimichs' tribute from the Khazars."
+   },
+   {
+    "when": "984",
+    "year": 984,
+    "text": "They are beaten on the Pishchan and pay tribute to Kyiv."
+   },
+   {
+    "when": "1169",
+    "year": 1169,
+    "text": "The Radimichs are named for the last time."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      31.0,
+      54.0
+     ],
+     [
+      32.0,
+      54.0
+     ],
+     [
+      32.6,
+      53.3
+     ],
+     [
+      32.0,
+      52.4
+     ],
+     [
+      30.9,
+      51.9
+     ],
+     [
+      30.4,
+      52.2
+     ],
+     [
+      30.5,
+      53.3
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Radimichs is named in the sources. The gods of their kin are told on the page of the East Slavs of Rus.",
+   "site": "No holy place of the Radimichs is named in the sources. Holy places of their kin are told on the page of the East Slavs of Rus.",
+   "rite": "No rite of the Radimichs is described in the sources. The rites of their kin are told on the page of the East Slavs of Rus.",
+   "lore": "No old account of how the Radimichs pictured the world has come down. What their kin told is on the page of the East Slavs of Rus."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1150
+   ],
+   "recorded": "c. 1113",
+   "sources": [
+    "pvl"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982"
+   ],
+   "id": "rm-games",
+   "name": "The games between the villages",
+   "forms": [
+    "igrišča mezhju sely (Primary Chronicle)"
+   ],
+   "when": "Spring and midsummer",
+   "line": "The forest peoples met between their villages for dances and 'devilish songs', and there chose their wives.",
+   "text": "'The Radimichs, the Vyatichi and the Severians had one custom. They lived in the forest like any wild beast, and ate every unclean thing, and spoke shamefully before fathers and daughters-in-law. There were no marriages among them, but games between the villages. They came together to the games, to the dances and to all the devilish songs, and there each carried off a wife for himself, whomever he had come to an understanding with. They had two and three wives.' The chronicler writes as a monk of Kyiv about country he thought backward, yet what he describes is the seasonal gathering of the young of several villages on neutral ground, with ring dances and songs, at which matches were made. Such gatherings were held on the same river meadows until the twentieth century, at Whitsun and on Kupala night.",
+   "quotes": [
+    {
+     "src": "pvl",
+     "at": "introduction, on the customs of the tribes",
+     "lang": "Old East Slavic",
+     "orig": "браци не бываху въ нихъ, но игрища межю селы, схожахуся на игрища, на плясанье и на вся бѣсовьскыя пѣсни",
+     "en": "there were no marriages among them, but games between the villages, and they came together to the games, to the dancing and to all the devilish songs",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "The Sozh valley round Homel",
+    "lat": 52.43,
+    "lon": 31.0,
+    "exact": false
+   },
+   "links": [
+    "dr-marriage",
+    "sl-kupala",
+    "sl-rusalia",
+    "vy-funeral"
+   ]
+  }
+ ]
+}

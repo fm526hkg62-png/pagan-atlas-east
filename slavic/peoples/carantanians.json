@@ -1,0 +1,208 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "carantanians",
+  "order": 76,
+  "name": "Carantanians",
+  "native": "",
+  "family": "Slavic",
+  "branch": "South Slavic",
+  "centre": {
+   "lat": 46.7,
+   "lon": 14.3
+  },
+  "years": [
+   600,
+   1100
+  ],
+  "forms": [
+   "Carantani, Quarantani (Conversio; Paul the Deacon)",
+   "Sclavi in Carantania; Khorutane (Primary Chronicle)"
+  ],
+  "span": "From the settlement of the eastern Alps about 590 to the German duchy of the eleventh century",
+  "lands": "The eastern Alps on the upper Drava, Mura and Sava, with their centre on the Zollfeld north of Klagenfurt.",
+  "summary": "Carantania was the first Slavic principality. It rose in the eastern Alps in the seventh century, with its seat at the Karnburg above the old Roman town of Virunum. About 745 its prince Borut asked the Bavarians for help against the Avars and gave his son and nephew as hostages to be baptised, and Bishop Modestus of Salzburg came to preach. Three risings of the old believers followed before 772. One custom outlived everything. Each new duke, down to 1414, was installed by a free peasant seated on an upturned Roman column base, the Prince's Stone, in the Slovene tongue. The Carantanians are among the forebears of the Slovenes.",
+  "witnesses": [
+   "Conversio Bagoariorum et Carantanorum (c. 870).",
+   "The Schwabenspiegel addition (c. 1300); Ottokar's Rhymed Chronicle; John of Viktring (c. 1340)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 626",
+    "year": 626,
+    "text": "The 'March of the Wends' under Valuk stands apart from the Avars."
+   },
+   {
+    "when": "c. 745",
+    "year": 745,
+    "text": "Borut seeks Bavarian help, and his heirs are baptised."
+   },
+   {
+    "when": "769-772",
+    "year": 770,
+    "text": "Risings against the new faith are put down by Tassilo of Bavaria."
+   },
+   {
+    "when": "1414",
+    "year": 1414,
+    "text": "Ernest the Iron is the last duke installed on the Prince's Stone."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      14.0,
+      47.5
+     ],
+     [
+      15.5,
+      47.6
+     ],
+     [
+      16.1,
+      47.2
+     ],
+     [
+      16.0,
+      46.6
+     ],
+     [
+      15.6,
+      46.2
+     ],
+     [
+      14.5,
+      46.0
+     ],
+     [
+      13.6,
+      46.2
+     ],
+     [
+      12.8,
+      46.7
+     ],
+     [
+      13.0,
+      47.2
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Carantanians is named in the sources. The gods of their kin are told on the page of the South Slavs.",
+   "festival": "No feast of the Carantanians is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "lore": "No old account of how the Carantanians pictured the world has come down. What their kin told is on the page of the South Slavs."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    650,
+    1414
+   ],
+   "recorded": "c. 1300-1340",
+   "sources": [
+    "schwabenspiegel",
+    "archaeology: the Prince's Stone and the Duke's Chair"
+   ],
+   "scholarship": [
+    "Grafenauer 1952",
+    "Štih 2010",
+    "Pleterski 1997"
+   ],
+   "id": "ca-princes-stone",
+   "name": "The Prince's Stone",
+   "forms": [
+    "Knežji kamen (Slovene), Fürstenstein (German)",
+    "Vojvodski stol, Herzogstuhl (the Duke's Chair on the Zollfeld)"
+   ],
+   "line": "The upturned base of a Roman column at the Karnburg, on which a peasant sat to hand the land to its new duke.",
+   "text": "The stone is the base of an Ionic column from Roman Virunum, set upside down so that its flat underside makes a seat. It stood in a meadow below the Karnburg, north of Klagenfurt, and is kept today in the provincial house in that town. A few kilometres away on the Zollfeld stands the Duke's Chair, a double throne built of Roman slabs, where the duke, once installed, sat to give out fiefs and judge. Between the two lies the church of Maria Saal, the first Modestus founded. The stone was the heart of the land's public life for seven hundred years, and it marks the place where the free Carantanians, the kosezi, had met in assembly to choose their prince before any bishop came.",
+   "place": {
+    "name": "Karnburg (Krnski grad), Zollfeld",
+    "lat": 46.679,
+    "lon": 14.311,
+    "exact": true
+   },
+   "links": [
+    "ca-installation",
+    "cz-throne"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    650,
+    1414
+   ],
+   "recorded": "c. 1300-1340",
+   "sources": [
+    "schwabenspiegel",
+    "conversio"
+   ],
+   "scholarship": [
+    "Grafenauer 1952",
+    "Štih 2010",
+    "Banaszkiewicz 1986"
+   ],
+   "id": "ca-installation",
+   "name": "The installing of the duke",
+   "forms": [
+    "ustoličevanje (Slovene)"
+   ],
+   "line": "The duke came on foot in a peasant's grey coat, leading a bull and a mare, and a free farmer on the stone questioned him before yielding the seat.",
+   "text": "A free peasant, whose family held the right, sat on the Prince's Stone with one leg crossed over the other. The new duke was stripped of his fine dress and clothed in a grey cloth coat, a grey hat with a grey cord, and bound shoes. He came on foot with a staff, and beside him were led a piebald bull and a mare of the fields. The peasant asked in Slovene, 'Who is he that comes?' The people answered, 'The prince of the land.' 'Is he a just judge who seeks only the good of the land? Is he free born? Does he honour and defend the true faith?' 'He is and will be.' 'By what right shall he move me from this seat?' 'For sixty pence, the bull, the mare and the clothes he wears, and your house shall be free of tax.' The peasant gave the duke a light blow on the cheek and rose. The duke stood on the stone, swung his drawn sword to the four sides, and drank fresh water from a peasant's hat.",
+   "place": {
+    "name": "Karnburg (Krnski grad), Zollfeld",
+    "lat": 46.679,
+    "lon": 14.311,
+    "exact": true
+   },
+   "links": [
+    "ca-princes-stone",
+    "bh-premysl",
+    "pn-hair-cutting"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    750,
+    870
+   ],
+   "recorded": "c. 870",
+   "sources": [
+    "conversio 7"
+   ],
+   "scholarship": [
+    "Grafenauer 1952",
+    "Štih 2010",
+    "Banaszkiewicz 1986"
+   ],
+   "id": "ca-ingo",
+   "name": "The feast of Ingo",
+   "forms": [
+    "Ingo (Conversio)"
+   ],
+   "line": "A tale of the conversion in which baptised servants ate at the lord's table from gilded cups and their unbaptised masters sat outside.",
+   "text": "The Salzburg tract of about 870 tells of a certain Ingo, sent among the Carantanians. 'He called to his table the believing servants, and their masters who were unbelievers he made to sit outside like dogs, setting before them bread and meat and dark jars of wine, that they might take their food so. But the servants he ordered to be served from gilded cups. Then the chief men asked from outside, Why do you treat us so? And he said, You are not worthy, with unwashed bodies, to share with those reborn of the holy font, but to take your food outside the house like dogs.' At this, the tract says, they hastened to be baptised. The story shows that the first Carantanian Christians were often of low rank, and that the common meal bound a household in honour. To be shut out of it was to be shut out of the people.",
+   "place": {
+    "name": "Carantania",
+    "lat": 46.72,
+    "lon": 14.3,
+    "exact": false
+   },
+   "links": [
+    "ca-installation",
+    "ob-hospitality"
+   ]
+  }
+ ]
+}

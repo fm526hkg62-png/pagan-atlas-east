@@ -1,0 +1,105 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "dregovichi",
+  "order": 62,
+  "name": "Dregovichi",
+  "native": "Dregoviči",
+  "family": "Slavic",
+  "branch": "East Slavic",
+  "centre": {
+   "lat": 52.7,
+   "lon": 27.9
+  },
+  "years": [
+   800,
+   1200
+  ],
+  "forms": [
+   "Dregъvichi (Primary Chronicle), from dregva, 'a marsh'",
+   "Drougoubitai (Constantine Porphyrogenitus)"
+  ],
+  "span": "Ninth to twelfth century",
+  "lands": "The marshes and woods between the Pripyat and the Western Dvina, round Turov, Slutsk and Minsk.",
+  "summary": "The Dregovichi are 'the people of the bog', who settled the wet forests north of the Pripyat. They had their own rule before Kyiv took them, and Turov on the Pripyat became the seat of a prince and, in 1005, of a bishop. A people of the same name lived near Thessalonica. Stone crosses at Turov are said to have floated up the river against the stream at the baptism. Their marsh country, Polesia, kept old custom longer than any other Slavic land, and it is told on the pages of the Polesians and Belarusians. No early account of their worship was written down.",
+  "witnesses": [
+   "The Primary Chronicle (c. 1113).",
+   "Constantine Porphyrogenitus, De administrando imperio 9."
+  ],
+  "timeline": [
+   {
+    "when": "980",
+    "year": 980,
+    "text": "Turov is named, with its prince Tury."
+   },
+   {
+    "when": "1005",
+    "year": 1005,
+    "text": "A bishopric is founded at Turov."
+   },
+   {
+    "when": "1149",
+    "year": 1149,
+    "text": "The Dregovichi are named for the last time."
+   }
+  ],
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      26.0,
+      53.6
+     ],
+     [
+      27.5,
+      54.3
+     ],
+     [
+      29.5,
+      54.2
+     ],
+     [
+      30.5,
+      53.3
+     ],
+     [
+      30.4,
+      52.2
+     ],
+     [
+      30.2,
+      51.4
+     ],
+     [
+      29.0,
+      51.6
+     ],
+     [
+      27.8,
+      51.5
+     ],
+     [
+      24.5,
+      51.6
+     ],
+     [
+      24.8,
+      52.6
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Dregovichi is named in the sources. The gods of their kin are told on the page of the East Slavs of Rus.",
+   "festival": "No feast of the Dregovichi is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "site": "No holy place of the Dregovichi is named in the sources. Holy places of their kin are told on the page of the East Slavs of Rus.",
+   "rite": "No rite of the Dregovichi is described in the sources. The rites of their kin are told on the page of the East Slavs of Rus.",
+   "lore": "No old account of how the Dregovichi pictured the world has come down. What their kin told is on the page of the East Slavs of Rus."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

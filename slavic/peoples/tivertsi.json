@@ -1,0 +1,119 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "tivertsi",
+  "order": 59,
+  "name": "Tivertsi",
+  "native": "Tiverci",
+  "family": "Slavic",
+  "branch": "East Slavic",
+  "centre": {
+   "lat": 47.6,
+   "lon": 28.6
+  },
+  "years": [
+   800,
+   1100
+  ],
+  "forms": [
+   "Tivьrtsi (Primary Chronicle), 'who are called Tolkoviny'"
+  ],
+  "span": "Ninth to eleventh century",
+  "lands": "The Dniester down to the Black Sea and the mouths of the Danube.",
+  "summary": "The Tivertsi lived along the Dniester, whose ancient name Tyras may be in theirs. The chronicle lists them in Oleg's host of 907 with the note 'who are called tolkoviny', which is taken to mean interpreters or allies, people of a frontier who knew the tongues of the steppe and the Greek coast. Their strongholds on the Dniester and the Răut, such as Echimăuți and Alcedar, were burnt in the eleventh century, when the Pechenegs and Polovtsy held the steppe. No account of their own worship was written down.",
+  "witnesses": [
+   "The Primary Chronicle under 885, 907 and 944 (c. 1113).",
+   "Excavations at Echimăuți and Alcedar."
+  ],
+  "timeline": [
+   {
+    "when": "907",
+    "year": 907,
+    "text": "Tivertsi sail with Oleg against Constantinople."
+   },
+   {
+    "when": "944",
+    "year": 944,
+    "text": "They march with Igor."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      27.6,
+      49.0
+     ],
+     [
+      28.8,
+      47.6
+     ],
+     [
+      29.8,
+      46.9
+     ],
+     [
+      30.5,
+      46.1
+     ],
+     [
+      29.73,
+      45.61
+     ],
+     [
+      29.64,
+      45.83
+     ],
+     [
+      29.59,
+      45.56
+     ],
+     [
+      29.71,
+      45.57
+     ],
+     [
+      29.61,
+      45.48
+     ],
+     [
+      29.76,
+      45.44
+     ],
+     [
+      29.6,
+      45.3
+     ],
+     [
+      28.2,
+      45.4
+     ],
+     [
+      27.5,
+      47.0
+     ],
+     [
+      26.5,
+      48.5
+     ],
+     [
+      26.6,
+      49.3
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Tivertsi is named in the sources. The gods of their kin are told on the page of the East Slavs of Rus.",
+   "festival": "No feast of the Tivertsi is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "site": "No holy place of the Tivertsi is named in the sources. Holy places of their kin are told on the page of the East Slavs of Rus.",
+   "rite": "No rite of the Tivertsi is described in the sources. The rites of their kin are told on the page of the East Slavs of Rus.",
+   "lore": "No old account of how the Tivertsi pictured the world has come down. What their kin told is on the page of the East Slavs of Rus."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

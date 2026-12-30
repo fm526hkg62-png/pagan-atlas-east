@@ -1,0 +1,263 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "south-slavs",
+  "order": 75,
+  "name": "South Slavs",
+  "native": "Južni Sloveni",
+  "family": "Slavic",
+  "branch": "South Slavic",
+  "centre": {
+   "lat": 43.9,
+   "lon": 19.0
+  },
+  "years": [
+   550,
+   1950
+  ],
+  "forms": [
+   "Južni Sloveni, Južni Slaveni, Yuzhni slavyani",
+   "Sklabēnoi, Sklaboi (Greek writers, sixth to tenth century)"
+  ],
+  "span": "From the crossing of the Danube in the sixth century to the folk record of the nineteenth and twentieth centuries",
+  "lands": "From the eastern Alps and the Adriatic to the Black Sea, and in the early centuries south to the Peloponnese.",
+  "summary": "In the sixth century the Sclaveni crossed the lower Danube, and by the seventh they had settled much of the Balkan peninsula, from the Alps to the tip of Greece, while the towns of the coast and the country near Constantinople stayed as they were. The Miracles of St Demetrius name the tribes that camped round Thessalonica, and Constantine Porphyrogenitus tells how Croats, Serbs and the peoples of the Adriatic coast took baptism from Rome and Constantinople in the seventh to ninth centuries. Bulgaria was baptised in 864, and the Narentines, whom the Greeks simply called 'the Pagans', about 870. In the mountains the old order of life went on under church feast days. The household's saint, the Yule log, the green-clad George, the rain maiden, the dragon men who fight the hail and the three women who write a child's fate were found by the collectors of the nineteenth century in every South Slavic land. This page holds what they share. Each people's own figures and feasts are on its page.",
+  "witnesses": [
+   "Procopius, Wars VII.14 (c. 550); the Miracles of St Demetrius (7th century).",
+   "Constantine Porphyrogenitus, De administrando imperio 29-36 (c. 950).",
+   "Vuk Karadžić, Serbian Dictionary (1818, 1852) and collections of songs.",
+   "The Miladinov brothers, Bulgarian Folk Songs (1861); Dimitar Marinov, Folk Belief and Religious Customs (1914).",
+   "Edmund Schneeweis, Serbocroatian Folk Customs (1935, 1961)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 550",
+    "year": 550,
+    "text": "Sclaveni raid and winter south of the Danube."
+   },
+   {
+    "when": "614-618",
+    "year": 616,
+    "text": "Slavic tribes besiege Thessalonica."
+   },
+   {
+    "when": "864",
+    "year": 864,
+    "text": "Boris of Bulgaria is baptised."
+   },
+   {
+    "when": "c. 870",
+    "year": 870,
+    "text": "The Serbs and the Narentines accept baptism under Basil I."
+   },
+   {
+    "when": "1814-1861",
+    "year": 1840,
+    "text": "Karadžić and the Miladinovs publish the songs."
+   }
+  ],
+  "absences": {
+   "festival": "The feasts that are recorded stand on the pages of the peoples beneath this one, such as the Croats, the Bosnians and the Serbs.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Carantanians, the Croats and the Bosnians."
+  },
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "covers": [
+   "carantanians",
+   "croats",
+   "narentines",
+   "zachlumians",
+   "travunians",
+   "dukljans",
+   "bosnians",
+   "serbs",
+   "timochani",
+   "seven-tribes",
+   "severi-balkan",
+   "smolyani",
+   "strymonites",
+   "rhynchines",
+   "sagudates",
+   "draguvites",
+   "berziti",
+   "vajunites",
+   "belegezites",
+   "melingoi",
+   "ezeritai",
+   "slovenes",
+   "montenegrins",
+   "bulgarians",
+   "macedonians"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "southfolk",
+    "bulgarianfolk",
+    "vuk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Georgieva 1985",
+    "Zečević 1981",
+    "Schneeweis 1961"
+   ],
+   "id": "ss-sudjenice",
+   "name": "The three Fates",
+   "forms": [
+    "suđenice, sudnice, rođenice (Serbian, Croatian); rojenice, sojenice (Slovene)",
+    "orisnitsi, narechnitsi (Bulgarian, Macedonian)"
+   ],
+   "line": "Three women who come to the cradle on the third night and speak the child's whole life, which nothing can change.",
+   "text": "On the third night after a birth, in some places the seventh, three women in white enter the house unseen and stand by the child. The youngest speaks first and the eldest last, and what the last says holds. They name how long it will live, whom it will marry and how it will die. The house is swept, the mother and child are dressed in clean linen, and bread, salt, wine, honey and a coin are set by the bed for them, with basil and a candle. No one sleeps, or a watcher listens. Tales tell of a traveller lying in the stable who hears that the baby will drown in a well on its wedding day, and of the family that covers every well and sees the grown child die on the lid. Procopius wrote that the Slavs know no fate, yet the Rozhanitsy of the Rus sermons, fed with bread, cheese and mead, are these women, and they are among the oldest powers the Slavs kept.",
+   "links": [
+    "sl-rod",
+    "sc-fate",
+    "lt-laima",
+    "sr-usud"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "southfolk",
+    "bulgarianfolk",
+    "vuk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Georgieva 1985",
+    "Zečević 1981",
+    "Schneeweis 1961"
+   ],
+   "id": "ss-ala",
+   "name": "Ala and the hail cloud",
+   "forms": [
+    "ala, hala, aždaja (Serbian, Bulgarian, Macedonian); lamja (Bulgarian)"
+   ],
+   "line": "A greedy demon of the black cloud that brings hail to the fields and tries to swallow the sun and moon.",
+   "text": "The ala is seen in the dark cloud that comes with wind against the ripe corn and vines. It is a huge mouth, a snake with a horse's head, or a black wind that walks, and it eats the crops, drinks the milk from the ewes and leads the hail. An eclipse is an ala eating the sun or the moon, and people beat pans and fire guns to make it let go. A person with a great appetite 'eats like an ala', and some people are ale themselves and go up in sleep to lead the cloud. Against it fight the dragon, the eagle that circles before a storm, and St Elijah, and the men called zduhaći or zmajeviti, who leave their bodies to meet it in the air. The lamja of Bulgarian songs has three or nine heads, lies across the spring and holds back the water until St George or a hero cuts it open and three rivers flow, of wheat, of wine and of milk.",
+   "links": [
+    "sr-zduhac",
+    "bu-zmey",
+    "sl-thunder-myth",
+    "sl-zmey"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "southfolk",
+    "bulgarianfolk",
+    "vuk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Georgieva 1985",
+    "Zečević 1981",
+    "Schneeweis 1961"
+   ],
+   "id": "ss-kuga",
+   "name": "The Plague woman",
+   "forms": [
+    "kuga, čuma, morija"
+   ],
+   "line": "The sickness that kills whole villages is a woman in white or black who must be carried from place to place on a person's back.",
+   "text": "The Plague is an old woman with long loose hair and goat's feet, or three sisters, who live beyond the sea and are sent out by God. She cannot cross water or a boundary alone, and stops a traveller at night and bids him carry her on his back to the next village, promising to spare his house. She marks the doors of those who will die, and in her bag she carries a list. While she is about, no one washes dishes at night, for she comes to scratch in dirty pots and is angry at clean ones. To bar her, twin brothers ploughed a furrow round the village at night with twin black oxen, or nine old women spun, wove and sewed a shirt in a single night, through which everyone crawled. People spoke of her politely as 'godmother' and 'aunt', and left water and a comb for her to wash.",
+   "links": [
+    "rs-ploughing",
+    "rs-fevers",
+    "sl-unquiet-dead"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "southfolk",
+    "bulgarianfolk",
+    "vuk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Georgieva 1985",
+    "Schneeweis 1961"
+   ],
+   "id": "ss-dodola",
+   "name": "Dodola and Peperuda, the rain maiden",
+   "forms": [
+    "dodola, dodole (Serbian, Macedonian); prporuša (Dalmatia); peperuda, peperuga (Bulgarian)"
+   ],
+   "line": "In drought a girl clothed only in green leaves dances from house to house and is drenched with water at each door.",
+   "text": "When no rain falls, the girls choose one of their number, by preference an orphan or the last child of her mother. She is stripped and covered from head to foot in leaves, grass and flowers of elder, dock and willow. The company goes through the village, and before each house the girls sing while the dodola turns and shakes herself in the middle. 'We go through the village, and the clouds across the sky. Oj dodo, oj dodo le! We go faster, the clouds go faster. The clouds have overtaken us and watered the corn and the vine.' The mistress pours a bucket or a sieve of water over the dancer and gives flour or eggs. In Dalmatia the dancer is a boy, the prporuša. Vuk Karadžić described the custom in 1818. The Bulgarian name means 'butterfly'. Peperuda, also Perperuna, has been set beside Perun, and Dodola beside a Lithuanian word for thunder.",
+   "place": {
+    "name": "Villages of Serbia, Macedonia and Bulgaria",
+    "lat": 43.3,
+    "lon": 21.9,
+    "exact": false
+   },
+   "links": [
+    "sl-perun",
+    "pk-kust",
+    "bu-german",
+    "sn-zeleni-jurij"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "southfolk",
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Georgieva 1985",
+    "Čajkanović 1973",
+    "Tomicki 1976"
+   ],
+   "id": "ss-world",
+   "name": "The earth on the bull's horn and the shepherd's sky",
+   "kind": "cosmos",
+   "forms": [
+    "zemlja na volu, na ribi ('the earth on an ox, on a fish')"
+   ],
+   "line": "The flat earth rests on an ox or a fish that shakes it when it moves, and the sky once hung so low it could be touched.",
+   "text": "The earth is a flat plate under the cup of the sky. It rests on the horns of a great ox, or on a fish, or on a pillar gnawed by a dog, and when the ox shifts its load from one horn to the other the earth quakes. At its edge the sky comes down, and there the women lean their distaffs on the clouds. In the beginning the sky hung close above the ground, so low that people touched it. It drew away when a woman wiped a child's dirt on it with a pancake, or struck it with an oven rake. Then also the sun was hotter. There were three suns, or the sun wished to marry, and all creatures feared the children he would have, until the hedgehog or the serpent ended it. Below the earth is the lower world, to which heroes go down by a hole and from which an eagle carries them up, fed on their own flesh.",
+   "links": [
+    "sl-earth-diver",
+    "sl-sun-moon",
+    "sl-other-world",
+    "lt-creation"
+   ]
+  }
+ ]
+}

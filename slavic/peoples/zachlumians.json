@@ -1,0 +1,91 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "zachlumians",
+  "order": 80,
+  "name": "Zachlumians",
+  "native": "Zahumljani",
+  "family": "Slavic",
+  "branch": "South Slavic",
+  "centre": {
+   "lat": 43.05,
+   "lon": 17.95
+  },
+  "years": [
+   650,
+   1100
+  ],
+  "forms": [
+   "Zachloumoi (Constantine Porphyrogenitus), 'those behind the hill'",
+   "Zahumljani; Hum (the land)"
+  ],
+  "span": "Seventh to eleventh century",
+  "lands": "The coast and hinterland from Dubrovnik to the Neretva, with Ston and the valley of the Buna.",
+  "summary": "Constantine Porphyrogenitus explains that the Zachlumians are named from a hill, Chlum, 'behind' which they live, and that on it stand two towns, Bona and Chlum, above the river Bona. Their prince Michael, son of Višeta, ruled about 910 to 930 and was an ally of Symeon of Bulgaria. His family, the emperor says, came from the unbaptised people 'on the river Vistula, called Litziki'. They were baptised with the Serbs under Heraclius and again under Basil I. The source of the Buna, which bursts from a cave under a cliff at Blagaj below their old fortress, has been a holy place under every faith of the land. No writer describes their old worship.",
+  "witnesses": [
+   "Constantine Porphyrogenitus, De administrando imperio 33 (c. 950)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 912",
+    "year": 912,
+    "text": "Michael of Zachlumia is first named."
+   },
+   {
+    "when": "925",
+    "year": 925,
+    "text": "Michael attends the church council of Split."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      18.5,
+      43.1
+     ],
+     [
+      18.1,
+      42.65
+     ],
+     [
+      17.41,
+      42.91
+     ],
+     [
+      17.74,
+      42.84
+     ],
+     [
+      17.51,
+      42.97
+     ],
+     [
+      17.65,
+      43.05
+     ],
+     [
+      17.6,
+      43.3
+     ],
+     [
+      18.3,
+      43.5
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Zachlumians is named in the sources. The gods of their kin are told on the page of the South Slavs.",
+   "festival": "No feast of the Zachlumians is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "site": "No holy place of the Zachlumians is named in the sources.",
+   "rite": "No rite of the Zachlumians is described in the sources. The rites of their kin are told on the page of the South Slavs.",
+   "lore": "No old account of how the Zachlumians pictured the world has come down. What their kin told is on the page of the South Slavs."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

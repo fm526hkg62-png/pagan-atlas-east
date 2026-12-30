@@ -1,0 +1,167 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "krivichs",
+  "order": 64,
+  "name": "Krivichs",
+  "native": "Kriviči",
+  "family": "Slavic",
+  "branch": "East Slavic",
+  "centre": {
+   "lat": 55.2,
+   "lon": 31.8
+  },
+  "years": [
+   700,
+   1200
+  ],
+  "forms": [
+   "Krivichi (Primary Chronicle)",
+   "Kribitzoi (Constantine Porphyrogenitus)",
+   "krievi (the Latvian word for all Russians to this day)"
+  ],
+  "span": "From the eighth century to the twelfth century",
+  "lands": "The headwaters of the Dnieper, the Western Dvina and the Volga, round Smolensk, Izborsk and Pskov.",
+  "summary": "The Krivichs were the largest of the eastern tribes. They sat 'on the upper reaches of the Volga, the Dvina and the Dnieper', at the portages where the routes from the Baltic to the Black Sea and the Caspian cross. They lived among Baltic peoples and took much from them. Some have guessed at a link between their name and Krivė, the high priest of the Prussians. They built long barrows for the ashes of many dead, and at Gnezdovo near Smolensk lies the largest field of mounds in the Slavic lands, some three thousand of them. Their Latvian neighbours still call Russia Krievija.",
+  "witnesses": [
+   "The Primary Chronicle (c. 1113).",
+   "Excavations at Gnezdovo since 1874."
+  ],
+  "timeline": [
+   {
+    "when": "8th century",
+    "year": 750,
+    "text": "Long barrows are raised from Pskov to Smolensk."
+   },
+   {
+    "when": "882",
+    "year": 882,
+    "text": "Oleg takes Smolensk."
+   },
+   {
+    "when": "10th century",
+    "year": 950,
+    "text": "The great mounds of Gnezdovo are built."
+   },
+   {
+    "when": "1162",
+    "year": 1162,
+    "text": "The Krivichs are named for the last time."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      28.9,
+      58.3
+     ],
+     [
+      29.5,
+      57.5
+     ],
+     [
+      31.0,
+      57.0
+     ],
+     [
+      33.0,
+      57.2
+     ],
+     [
+      35.0,
+      56.8
+     ],
+     [
+      34.5,
+      55.5
+     ],
+     [
+      33.5,
+      54.3
+     ],
+     [
+      32.0,
+      54.0
+     ],
+     [
+      31.0,
+      54.0
+     ],
+     [
+      30.7,
+      54.7
+     ],
+     [
+      30.8,
+      55.7
+     ],
+     [
+      29.5,
+      56.2
+     ],
+     [
+      28.0,
+      56.0
+     ],
+     [
+      27.6,
+      57.9
+     ],
+     [
+      27.8,
+      58.4
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Krivichs is named in the sources. The gods of their kin are told on the page of the East Slavs of Rus.",
+   "festival": "No feast of the Krivichs is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "rite": "No rite of the Krivichs is described in the sources. The rites of their kin are told on the page of the East Slavs of Rus.",
+   "lore": "No old account of how the Krivichs pictured the world has come down. What their kin told is on the page of the East Slavs of Rus."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    900,
+    1010
+   ],
+   "recorded": "excavated from 1874",
+   "sources": [
+    "archaeology: the mounds of Gnezdovo"
+   ],
+   "scholarship": [
+    "Avdusin & Pushkina 1988",
+    "Franklin & Shepard 1996",
+    "Petrukhin 1995"
+   ],
+   "id": "kr-gnezdovo",
+   "name": "The mounds of Gnezdovo",
+   "forms": [
+    "Gnëzdovo",
+    "Gnyozdovo"
+   ],
+   "line": "Three thousand mounds beside the Dnieper portage, where Slavs, Balts and Norse burnt their dead with boats, arms and amulets.",
+   "text": "Gnezdovo lies on the Dnieper twelve kilometres below Smolensk, at the start of the portage to the Dvina. Round two strongholds spread a cemetery that once counted between three and four thousand mounds, most of the tenth century. Nearly all cover cremations. The dead were burnt on the spot or nearby, often in a boat, as the iron rivets show, and the ashes gathered in a pot with a share of the feast. Great mounds held paired burials of a man and woman with swords bent and thrust into the ground, cauldrons with the bones and hide of a goat or ram, and drinking horns. Among the grave goods are iron neck rings hung with small Thor's hammers, Slavic temple rings, crescent pendants and Baltic brooches. A pot from one mound bears the oldest inscription in Cyrillic found in Rus, a single word scratched before about 950.",
+   "place": {
+    "name": "Gnezdovo near Smolensk",
+    "lat": 54.783,
+    "lon": 31.88,
+    "exact": true
+   },
+   "links": [
+    "sl-funeral",
+    "ru-ship-funeral",
+    "no-mjollnir",
+    "sj-black-grave"
+   ]
+  }
+ ]
+}

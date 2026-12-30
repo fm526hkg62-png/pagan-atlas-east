@@ -1,0 +1,293 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "ilmen-slovenes",
+  "order": 65,
+  "name": "Slovenes of Novgorod",
+  "native": "Slověne",
+  "family": "Slavic",
+  "branch": "East Slavic",
+  "centre": {
+   "lat": 58.4,
+   "lon": 31.6
+  },
+  "years": [
+   700,
+   1250
+  ],
+  "forms": [
+   "Slověne (Primary Chronicle; the one eastern tribe that kept the common name)",
+   "as-Ṣaqāliba of the north (Arabic writers)",
+   "Slovenes of Novgorod, Ilmen Slavs"
+  ],
+  "span": "From the eighth century to the growth of Novgorod the Great in the eleventh century",
+  "lands": "The basin of Lake Ilmen, the Volkhov, the Lovat and the Msta, round Novgorod and Ladoga.",
+  "summary": "The northernmost Slavs kept the plain name Slovenes. They settled among Finnic peoples round Lake Ilmen, raised tall steep mounds called sopki over their dead, and with the Chud, the Krivichs and the Ves sent across the sea for a prince in 862. Novgorod grew where the Volkhov leaves the lake. On a low island at the outflow stood Peryn, the sanctuary of Perun. In 989 the bishop had the god cut down and thrown into the river, and as it drifted under the great bridge it cast its club among the townsmen. A wizard nearly won the town back in the 1070s. In the wet ground of Novgorod wooden house spirits, carved staffs and charms on birch bark have been preserved.",
+  "witnesses": [
+   "The Primary Chronicle; the Novgorod First Chronicle under 989 and 1071.",
+   "Adam Olearius, Travels (1647), on the fire at Peryn.",
+   "Excavations at Peryn by Valentin Sedov (1951-1952) and at Novgorod since 1932."
+  ],
+  "timeline": [
+   {
+    "when": "8th century",
+    "year": 750,
+    "text": "Staraya Ladoga is founded, and sopki are raised along the Volkhov."
+   },
+   {
+    "when": "862",
+    "year": 862,
+    "text": "The Slovenes and their neighbours call in Rurik."
+   },
+   {
+    "when": "980",
+    "year": 980,
+    "text": "Dobrynya sets up Perun above the Volkhov."
+   },
+   {
+    "when": "989",
+    "year": 989,
+    "text": "Perun is cut down and thrown into the river."
+   },
+   {
+    "when": "c. 1071",
+    "year": 1071,
+    "text": "A wizard raises Novgorod against the bishop."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      31.0,
+      59.9
+     ],
+     [
+      31.48,
+      59.91
+     ],
+     [
+      31.54,
+      60.08
+     ],
+     [
+      32.02,
+      60.24
+     ],
+     [
+      32.29,
+      60.13
+     ],
+     [
+      32.62,
+      60.25
+     ],
+     [
+      33.0,
+      60.2
+     ],
+     [
+      35.0,
+      59.0
+     ],
+     [
+      35.0,
+      58.0
+     ],
+     [
+      33.0,
+      57.2
+     ],
+     [
+      31.0,
+      57.0
+     ],
+     [
+      29.5,
+      57.5
+     ],
+     [
+      28.9,
+      58.3
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Slovenes of Novgorod is named in the sources. The gods of their kin are told on the page of the East Slavs of Rus.",
+   "festival": "No feast of the Slovenes of Novgorod is described in the sources. The year of their kin is told on the page of the Slavs."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    850,
+    990
+   ],
+   "recorded": "13th-14th century; excavated 1951-1952",
+   "sources": [
+    "novgorod1 under 989",
+    "archaeology: Peryn"
+   ],
+   "scholarship": [
+    "Sedov 1953",
+    "Rusanova & Timoshchuk 1993",
+    "Słupecki 1994"
+   ],
+   "id": "ns-peryn",
+   "name": "Peryn",
+   "forms": [
+    "Perynь, Peryn (the hill and later monastery)"
+   ],
+   "line": "The sanctuary of Perun on a pine-grown island where the Volkhov leaves Lake Ilmen, ringed by a ditch of eight petals.",
+   "text": "Peryn is a low hill among pines on the left bank of the Volkhov, four kilometres south of Novgorod, and in spring the flood makes it an island. Valentin Sedov excavated it in 1951 and 1952. He found a level round platform 21 metres across, with a post hole 60 centimetres wide at its exact centre, where the image stood. Round the platform ran a ditch not in a plain circle but in eight bays like the petals of a flower, each with a hearth on its floor. In the eastern bay the fire had burnt without break, for the charcoal lay thick. The ditch had been filled in at one time, and the post cut down. Two more rings of the same kind lay beside it. Adam Olearius, who passed in the 1630s, was told that the god of fire had stood there with a thunder stone in his hand and that an oak fire was kept before him day and night, on pain of death.",
+   "contested": "Some archaeologists have read the three rings as the ploughed-down ditches of burial mounds of the sopka kind. The place name, the chronicle and the fires in the bays support Sedov's reading as the shrine of Perun.",
+   "place": {
+    "name": "Peryn, at the outflow of the Volkhov from Lake Ilmen",
+    "lat": 58.473,
+    "lon": 31.273,
+    "exact": true
+   },
+   "links": [
+    "sl-perun",
+    "ns-volkhov",
+    "mo-pohansko",
+    "py-perun-hill",
+    "sl-fire"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    980,
+    1080
+   ],
+   "recorded": "13th-14th century",
+   "sources": [
+    "novgorod1"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982"
+   ],
+   "id": "ns-volkhov",
+   "name": "Perun thrown into the Volkhov",
+   "forms": [
+    "Perunъ; palitsa (his club)"
+   ],
+   "line": "In 989 the god of Novgorod was cut down and floated away, and he threw his club on to the bridge as a legacy of strife.",
+   "text": "The Novgorod chronicle says: 'Archbishop Akim came to Novgorod and destroyed the places of offering, and cut down Perun and ordered him dragged to the Volkhov. They bound him with ropes and dragged him through the mud, beating him with rods, and he commanded that no one take him in anywhere.' Early next morning a potter from the Pidba stream, bringing pots to town, saw Perun drift to the bank. He pushed him off with a pole and said, 'You, little Perun, have eaten and drunk your fill. Now swim away.' A later telling adds that as he passed under the great bridge he flung his club on to it and said, 'Let the men of Novgorod remember me by this.' Until modern times the two halves of the town met on that bridge to fight with fists and clubs, and travellers were shown the place where the thunder god had left his weapon.",
+   "place": {
+    "name": "The great bridge over the Volkhov, Novgorod",
+    "lat": 58.521,
+    "lon": 31.279,
+    "exact": true
+   },
+   "links": [
+    "ns-peryn",
+    "py-fall",
+    "sl-perun"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    980,
+    1080
+   ],
+   "recorded": "13th-14th century",
+   "sources": [
+    "novgorod1",
+    "pvl under 1071"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982"
+   ],
+   "id": "ns-volkhv",
+   "name": "The wizard of Novgorod",
+   "forms": [
+    "vъlkhvъ"
+   ],
+   "line": "A wizard who spoke as a god and promised to walk across the river drew the whole town to his side against the bishop.",
+   "text": "Under Prince Gleb, in the 1070s, a wizard appeared in Novgorod. 'He spoke to the people, making himself out a god, and deceived many, nearly the whole town, for he said, I know everything, and he blasphemed the Christian faith, saying, I shall cross the Volkhov before you all.' There was tumult, and people wished to kill the bishop. The bishop took the cross and put on his vestments and said, 'Whoever believes the wizard, let him follow him. Whoever believes, let him come to the cross.' The town split in two: Prince Gleb and his retinue stood by the bishop, 'and all the people went and stood behind the wizard'. Gleb hid an axe under his cloak, went up and asked, 'Do you know what will happen today?' 'I shall work great wonders.' Gleb struck him down, and the people went home. Novgorod executed wizards again in 1227.",
+   "place": {
+    "name": "Novgorod",
+    "lat": 58.522,
+    "lon": 31.275,
+    "exact": false
+   },
+   "links": [
+    "ru-volkhvy",
+    "sl-wizards"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    900,
+    1900
+   ],
+   "recorded": "byliny recorded 18th-19th century",
+   "sources": [
+    "byliny",
+    "novgorod1"
+   ],
+   "scholarship": [
+    "Propp 1958",
+    "Ivanov & Toporov 1974"
+   ],
+   "id": "ns-sadko",
+   "name": "Sadko and the Sea Tsar",
+   "kind": "tale",
+   "forms": [
+    "Sadko; Morskoi Tsar ('the Sea Tsar'), Vodyanoi Tsar"
+   ],
+   "line": "A poor gusli player of Novgorod played on the shore of Ilmen, and the lord of the waters made him rich and later called him under the sea.",
+   "text": "Sadko had nothing but his gusli of maple. Three days he played alone on the shore of Lake Ilmen, until the water stirred and the Sea Tsar rose and thanked him. He told Sadko to wager his head against the shops of the merchants that there were fish with golden fins in the lake. Sadko won and became the richest man in Novgorod. Years later his thirty ships stood still on the blue sea, for he had paid no tribute to the Tsar. Lots were cast, his own sank, and he went down on an oak plank with his gusli. In the palace below he played, the Sea Tsar danced, and the sea above rose in storm and drowned ships, until Sadko broke the strings on the advice of St Nicholas. Offered a bride from the Tsar's daughters, he chose the last, Chernava, and woke on the bank of the river Chernava at Novgorod. The chronicle records that Sotko Sytinich built a stone church there in 1167.",
+   "links": [
+    "sl-vodyanoy",
+    "rs-byliny",
+    "sl-veles"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    750,
+    1000
+   ],
+   "recorded": "excavated 19th-20th century",
+   "sources": [
+    "archaeology: the sopki of the Volkhov and Lovat"
+   ],
+   "scholarship": [
+    "Sedov 1982",
+    "Petrukhin 1995"
+   ],
+   "id": "ns-sopki",
+   "name": "The sopki",
+   "forms": [
+    "sopka, sopki ('poured hills')"
+   ],
+   "line": "Tall steep mounds on the river banks, ringed with boulders, that hold the ashes of many generations.",
+   "text": "Along the Volkhov, the Lovat, the Msta and the shores of Ilmen stand some five hundred steep-sided mounds from three to ten metres high, always in a commanding place above the water. They are the mark of the Slovenes. Each has a ring of large boulders at its foot, and many were built in stages, with layers of ash, stone settings and small stone pavements between. The burnt bones of the dead were brought from a pyre elsewhere and laid in the upper layers or on the top, a few at a time over many years, with almost no goods, and the bones of horses and birds lie in the body of the mound. The largest, by Staraya Ladoga, is called Oleg's Grave. The people treated them as holy into modern times, set chapels and crosses on them, and did not plough them.",
+   "place": {
+    "name": "The sopka called Oleg's Grave, Staraya Ladoga",
+    "lat": 60.012,
+    "lon": 32.303,
+    "exact": true
+   },
+   "links": [
+    "sl-funeral",
+    "ru-oleg",
+    "kr-gnezdovo"
+   ]
+  }
+ ]
+}

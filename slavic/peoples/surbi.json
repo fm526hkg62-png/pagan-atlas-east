@@ -1,0 +1,214 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "surbi",
+  "order": 27,
+  "name": "Sorbs of the Saale",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Sorbian",
+  "centre": {
+   "lat": 51.3,
+   "lon": 12.3
+  },
+  "years": [
+   600,
+   1150
+  ],
+  "forms": [
+   "Surbi (Fredegar)",
+   "Sorabi (Frankish annals, Einhard)",
+   "Colodici, Siusli, Chutici, Neletici (the small districts among them)"
+  ],
+  "span": "From Dervan's alliance with Samo in 631 to the German settlement of the twelfth century",
+  "lands": "Between the Saale and the Mulde, round today's Leipzig, Merseburg, Zeitz and Altenburg.",
+  "summary": "The first Sorbs to be named lived between the Saale and the Mulde, on the frontier of the Frankish kingdom, which fortified the river against them as the 'Sorbian March'. Their land was a patchwork of small districts, the Colodici, Siusli, Chutici and others, each with its stronghold. In 968 it was divided among the new dioceses of Merseburg, Zeitz and Meissen. The fourth bishop of Merseburg, Thietmar, a Saxon noble who had learnt some Slavic, wrote down what his own parishioners still did about 1015. Not far from his cathedral his predecessor had cut down a grove honoured as a god. In the villages a staff with an iron ring was carried from house to house and greeted by name. Leipzig, 'the place of lime trees', keeps a Sorbian name.",
+  "witnesses": [
+   "Fredegar, Chronicle IV.68 (c. 660).",
+   "Royal Frankish Annals for 782, 806 and 816.",
+   "Thietmar of Merseburg, Chronicon VI.37, VII.69 (1012-1018)."
+  ],
+  "timeline": [
+   {
+    "when": "631",
+    "year": 631,
+    "text": "Dervan and his Sorbs leave the Franks for Samo."
+   },
+   {
+    "when": "806",
+    "year": 806,
+    "text": "Charles the Younger defeats the Sorbs, and Miliduch falls."
+   },
+   {
+    "when": "968",
+    "year": 968,
+    "text": "Bishoprics are founded at Merseburg, Zeitz and Meissen."
+   },
+   {
+    "when": "1004-1009",
+    "year": 1006,
+    "text": "Bishop Wigbert fells the grove Zutibure."
+   },
+   {
+    "when": "c. 1017",
+    "year": 1017,
+    "text": "Thietmar writes of the staff Hennil."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      11.7,
+      51.9
+     ],
+     [
+      12.7,
+      51.85
+     ],
+     [
+      12.9,
+      51.8
+     ],
+     [
+      12.9,
+      51.42
+     ],
+     [
+      12.97,
+      51.4
+     ],
+     [
+      12.92,
+      50.92
+     ],
+     [
+      13.1,
+      50.9
+     ],
+     [
+      13.1,
+      50.85
+     ],
+     [
+      12.91,
+      50.8
+     ],
+     [
+      12.9,
+      50.75
+     ],
+     [
+      12.1,
+      50.6
+     ],
+     [
+      11.9,
+      51.0
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Sorbs of the Saale is named in the sources. The gods of their kin are told on the page of the Sorbs.",
+   "festival": "No feast of the Sorbs of the Saale is described in the sources. The year of their kin is told on the page of the Sorbs.",
+   "lore": "No old account of how the Sorbs of the Saale pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    700,
+    1010
+   ],
+   "recorded": "1012-1018",
+   "sources": [
+    "thietmar VI.37"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Słupecki 1994",
+    "Herrmann 1985"
+   ],
+   "id": "su-zutibure",
+   "name": "The holy grove Zutibure",
+   "forms": [
+    "Zutibure (Thietmar)",
+    "Svęty bor, 'the holy pinewood' (the Slavic form)",
+    "Schkeitbar (the village today)"
+   ],
+   "line": "A wood near Lützen that the people honoured as a god and had never harmed, until a bishop cut it down.",
+   "text": "Thietmar writes of his predecessor Wigbert, bishop of Merseburg from 1004 to 1009, that by constant preaching he drew his flock away from the empty error of their superstition. 'The grove called Zutibure, which the people who lived round it honoured in all things as a god and which from of old had never been violated, he tore up by the roots and built in it a church to the holy martyr Romanus.' The name is Slavic for 'holy wood'. The village of Schkeitbar south-west of Leipzig keeps it, and its church stands on the ground of the grove. It is the plainest statement in any early source that among the Slavs a wood itself, without temple or image, was the god's body and was kept untouched for generations.",
+   "quotes": [
+    {
+     "src": "thietmar",
+     "at": "Chronicon VI.37",
+     "lang": "Latin",
+     "orig": "lucum Zutibure dictum, ab accolis ut Deum in omnibus honoratum et ab evo antiquo numquam violatum, radicitus eruens, sancto martiri Romano in eo ecclesiam construxit",
+     "en": "the grove called Zutibure, honoured in all things as a god by those who lived near it and from ancient times never violated, he tore up by the roots and built in it a church to the holy martyr Romanus",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "Schkeitbar near Lützen",
+    "lat": 51.27,
+    "lon": 12.2,
+    "exact": true
+   },
+   "links": [
+    "wg-prove-grove",
+    "dm-glomuzi",
+    "su-hennil"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    900,
+    1050
+   ],
+   "recorded": "1012-1018",
+   "sources": [
+    "thietmar VII.69"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Gieysztor 1982",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "su-hennil",
+   "name": "The staff Hennil",
+   "forms": [
+    "Hennil (Thietmar)"
+   ],
+   "line": "A staff with a hand and an iron ring at its top was led from house to house and greeted, 'Watch, Hennil, watch.'",
+   "text": "Thietmar says of the country people of his diocese that they seldom come to church and care little for the visits of their pastors. 'They honour household gods and sacrifice to them, hoping they will profit them much.' He had heard of a certain staff, at the top of which was a hand holding an iron ring. The shepherd of the village carried it round to every house, and at the door its bearer greeted it, 'Watch, Hennil, watch!', for so it was called in the peasants' tongue. Then they feasted richly and believed themselves safe in its keeping. The staff with a hand is a herdsman's sign, and the round from house to house with a meal at each is the form of the spring and winter rounds kept in the villages of this country ever since. Hennil would then be the keeper of the herds and the morning watch.",
+   "contested": "The name has been read as Slavic and as German, and some take the custom for one of the Saxon settlers. Thietmar tells it in a passage about the Slavic peasants of his diocese and says the word was in their speech. Thietmar does not say which people kept the custom. He tells it of the villagers of his diocese, where Slavs and Saxons lived side by side, and he tells it beside a story from the village of Silivellun. Some scholars take Hennil for a Slavic word, others for a German one, and the question is open.",
+   "quotes": [
+    {
+     "src": "thietmar",
+     "at": "Chronicon VII.69",
+     "lang": "Latin",
+     "orig": "Vigila, Hennil, vigila! Sic enim rustica vocabatur lingua",
+     "en": "Watch, Hennil, watch! For so it was called in the peasants' tongue",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "Villages of the diocese of Merseburg",
+    "lat": 51.36,
+    "lon": 12.0,
+    "exact": false
+   },
+   "links": [
+    "sl-domovoy",
+    "sl-george",
+    "su-zutibure"
+   ]
+  }
+ ]
+}

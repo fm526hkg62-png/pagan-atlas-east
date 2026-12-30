@@ -1,0 +1,299 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "veleti",
+  "order": 12,
+  "name": "Veleti and Lutici",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Polabian",
+  "centre": {
+   "lat": 53.75,
+   "lon": 13.6
+  },
+  "years": [
+   780,
+   1170
+  ],
+  "forms": [
+   "Wilzi, Welatabi (Frankish annals, Einhard)",
+   "Liutici, Leutici (from the late tenth century; Thietmar, Adam, Helmold)"
+  ],
+  "span": "From Charlemagne's campaign of 789 to the Wendish Crusade and the Saxon conquest of the 1160s",
+  "lands": "From the Warnow to the Oder and from the Baltic coast to the lakes of the Havel, in today's Mecklenburg and Vorpommern.",
+  "summary": "The Franks called them Wilzi and they called themselves Welatabi. From the late tenth century they appear as the Lutici, 'the fierce ones', a league of four tribes, the Kessinians and Circipanians north of the river Peene and the Tollensians and Redarians south of it. They had no prince. Thietmar says that all things were decided in assembly by common voice, and what bound them was the temple of Riedegost in the land of the Redarians, where the banners were kept and the lots were cast. In 983 they led the great rising that drove the German church back across the Elbe for a century and a half. Twenty years later the Christian king Henry II marched to war against Christian Poland with the Lutici behind their idols at his side, to the horror of the missionary Bruno of Querfurt.",
+  "witnesses": [
+   "Einhard, Life of Charlemagne 12; Royal Frankish Annals for 789.",
+   "Thietmar of Merseburg, Chronicon VI.22-25, VII.64, VIII.5 (1012-1018).",
+   "Bruno of Querfurt, letter to Henry II (1008).",
+   "Adam of Bremen, Gesta II.21-22, III.22 (c. 1075).",
+   "Helmold of Bosau, Chronica Slavorum I.2, 21 (c. 1167-1172)."
+  ],
+  "timeline": [
+   {
+    "when": "789",
+    "year": 789,
+    "text": "Charlemagne marches to the Peene, and Dragovit, king of the Wilzi, submits."
+   },
+   {
+    "when": "955",
+    "year": 955,
+    "text": "Otto I defeats the Slavs on the Recknitz."
+   },
+   {
+    "when": "983",
+    "year": 983,
+    "text": "The Lutici rise, destroy Havelberg and Brandenburg and restore the old worship."
+   },
+   {
+    "when": "1003-1005",
+    "year": 1004,
+    "text": "Henry II makes a pact with the Lutici, and they march with him behind their gods."
+   },
+   {
+    "when": "1057",
+    "year": 1057,
+    "text": "The four tribes fight each other over the lordship of the temple."
+   },
+   {
+    "when": "1068",
+    "year": 1068,
+    "text": "Bishop Burchard of Halberstadt raids the land and rides home on the sacred horse."
+   },
+   {
+    "when": "1108",
+    "year": 1108,
+    "text": "The Magdeburg letter calls for a crusade against them."
+   },
+   {
+    "when": "1147",
+    "year": 1147,
+    "text": "The Wendish Crusade besieges Demmin and Szczecin."
+   }
+  ],
+  "absences": {
+   "festival": "No feast of the Lutici is described by name. The feasts of the Baltic Slavs that are described are on the pages of the Rani, the Wolinians and the Hevelli.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Kessinians, the Circipanians and the Tollensians.",
+   "lore": "The tales and pictures of the world that are recorded stand on the page of the Redarians, one of the peoples beneath this one."
+  },
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      11.9,
+      53.8
+     ],
+     [
+      11.9,
+      54.16
+     ],
+     [
+      12.09,
+      54.19
+     ],
+     [
+      12.14,
+      54.12
+     ],
+     [
+      12.41,
+      54.37
+     ],
+     [
+      12.37,
+      54.31
+     ],
+     [
+      12.41,
+      54.27
+     ],
+     [
+      12.53,
+      54.35
+     ],
+     [
+      12.75,
+      54.3
+     ],
+     [
+      13.3,
+      53.95
+     ],
+     [
+      13.7,
+      53.9
+     ],
+     [
+      13.9,
+      53.7
+     ],
+     [
+      13.8,
+      53.2
+     ],
+     [
+      13.3,
+      53.1
+     ],
+     [
+      12.6,
+      53.15
+     ],
+     [
+      12.3,
+      53.3
+     ],
+     [
+      12.39,
+      53.7
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "kessinians",
+   "circipanians",
+   "tollensians",
+   "redarians"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    950,
+    1150
+   ],
+   "recorded": "1108; c. 1125",
+   "sources": [
+    "magdeburg"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Gieysztor 1982",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "vl-pripegala",
+   "name": "Pripegala",
+   "forms": [
+    "Pripegala (the Magdeburg letter)"
+   ],
+   "line": "A god of the heathens beyond the Elbe, named in a call to arms of 1108.",
+   "text": "In 1108 a letter went out in the name of the archbishop of Magdeburg and the princes of eastern Saxony, calling on the Christians of the west to take up arms against the heathen Slavs. It says that their fanatics cry at their feasts, 'Our Pripegala wants heads', cut off Christian heads before his altars, hold up bowls of blood and howl, 'Let us keep a day of joy, Christ is beaten and Pripegala the most victorious has won.' The writer likens him to Priapus and to Beelphegor. The letter is a piece of war preaching and paints as black as it can. The name is real enough and has been read as 'Pribyglav', a personal name, or set beside the Slavic word for burning heat.",
+   "contested": "The author was a cleric, perhaps Flemish, who wanted to stir a crusade, and nothing else confirms the rites he describes. Most scholars accept that a god of this name was honoured among the Lutici or their neighbours and set aside the rest.",
+   "links": [
+    "rd-john",
+    "rd-zuarasici"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    950,
+    1150
+   ],
+   "recorded": "c. 1125",
+   "sources": [
+    "william"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Gieysztor 1982",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "vl-fortune",
+   "name": "The horn of Fortune",
+   "forms": [
+    "Fortuna (William of Malmesbury)"
+   ],
+   "line": "The Lutici set a horn of drink in the hand of an image each year and read the coming harvest from it.",
+   "text": "William of Malmesbury, writing in England about 1125 of the peoples the emperor Henry III had subdued, says that the Vindelici worship Fortune. They set her image in the most honoured place and put a horn in its right hand, filled with the drink made of honey and water that the Greeks call hydromel. On the last day of November they sit round in a circle and taste it. If they find the horn full they cheer loudly, for the year to come will answer their wishes with a full horn. If not, they groan. The custom is the one Saxo describes at Arkona two generations later, where the image was Svantevit and the horn held wine. William had it from someone who knew the Baltic coast, and it shows the rite in use among the Lutici before Arkona became the chief temple.",
+   "links": [
+    "ra-harvest-feast",
+    "ra-svantevit"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    950,
+    1150
+   ],
+   "recorded": "1012-1018",
+   "sources": [
+    "thietmar VI.25"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Lübke 2001",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "place": {
+    "name": "The land of the Lutici, between Peene and Tollense",
+    "lat": 53.75,
+    "lon": 13.3,
+    "exact": false
+   },
+   "id": "vl-assembly",
+   "name": "The assembly of one voice",
+   "forms": [
+    "placitum (Thietmar)"
+   ],
+   "line": "The Lutici had no ruler, and decided in assembly, where every voice had to agree.",
+   "text": "Thietmar writes that over all those who are together called Liutici no single lord presides. They settle what is needful by taking counsel in assembly, and all must agree for a thing to be done. If one of the men of the land speaks against the decision in the assembly he is beaten with rods. If he resists it openly outside, he loses all he has by fire and plunder, or pays a sum set according to his standing. When they make peace they cut off the top of their hair and a tuft of grass and give their right hands on it. The assembly sat under the eyes of the gods. Before any campaign they greeted the temple at Riedegost, and on returning they honoured it with the gifts owed, and the lots and the horse showed what offering the gods would have.",
+   "quotes": [
+    {
+     "src": "thietmar",
+     "at": "Chronicon VI.25",
+     "lang": "Latin",
+     "orig": "His autem omnibus, qui communiter Liutici vocantur, dominus specialiter non presidet ullus. Unanimi consilio ad placitum suimet necessaria discucientes, in rebus efficiendis omnes concordant",
+     "en": "Over all these, who together are called Liutici, no single lord presides. Discussing what is needful in their assembly by common counsel, they all agree on what is to be done",
+     "checked": false
+    }
+   ],
+   "links": [
+    "rd-riedegost",
+    "rd-horse-oracle"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    950,
+    1150
+   ],
+   "recorded": "1012-1018",
+   "sources": [
+    "thietmar VI.22-23",
+    "thietmar VII.64",
+    "bruno"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Lübke 2001",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "place": {
+    "name": "The land of the Lutici, between Peene and Tollense",
+    "lat": 53.75,
+    "lon": 13.3,
+    "exact": false
+   },
+   "id": "vl-banners",
+   "name": "The gods who march to war",
+   "forms": [
+    "vexilla (Thietmar)"
+   ],
+   "line": "The Lutici went to war behind the banners of their gods, which were carried from the temple on foot.",
+   "text": "The banners of the gods were kept in the temple at Riedegost and never moved, Thietmar says, unless they were needed for a campaign, and then they were carried by men on foot. In 1005 the Lutici joined the army of Henry II against Bolesław of Poland 'following their gods who went before them'. On the campaign of 1017 a stone thrown by a follower of Margrave Hermann tore the image of a goddess painted on a banner. Her servants complained to the emperor and were paid twelve pounds in compensation. On the way home, crossing the flooded Mulde near Wurzen, they lost a second image of a goddess with fifty chosen warriors. Many then wanted to leave the emperor's service, and it took the persuasion of their leaders in assembly to hold them to the pact.",
+   "links": [
+    "rd-riedegost",
+    "ra-stanitsa",
+    "vl-assembly"
+   ]
+  }
+ ]
+}

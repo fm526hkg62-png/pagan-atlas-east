@@ -1,0 +1,227 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "hutsuls",
+  "order": 72,
+  "name": "Hutsuls",
+  "native": "Hutsuly",
+  "family": "Slavic",
+  "branch": "East Slavic",
+  "centre": {
+   "lat": 48.2,
+   "lon": 24.7
+  },
+  "years": [
+   1400,
+   1950
+  ],
+  "forms": [
+   "Hutsuly"
+  ],
+  "span": "From the settlement of the high Carpathians in the fourteenth to sixteenth centuries to the folk record of the early twentieth century",
+  "lands": "The Eastern Carpathians on the upper Prut and the two Cheremosh rivers, round Verkhovyna, Kosiv and Rakhiv.",
+  "summary": "The Hutsuls are herders and woodsmen of the highest Ukrainian Carpathians, who spend the summer with their flocks on the mountain pastures. Each house stands alone on its slope. Volodymyr Shukhevych described their life in five volumes from 1899, and Mykhailo Kotsiubynsky drew on it for his story Shadows of Forgotten Ancestors. Here a fire kindled by wood on wood burns all summer at the herders' hut, weather men turn the hail with a knife, the forest man Chuhaister dances with those he meets, and the world, people say, was made by God and his rival Aridnyk together and will last as long as Easter eggs are painted. The beliefs they share with other Ukrainians are on the page of the Ukrainians.",
+  "witnesses": [
+   "Volodymyr Shukhevych, Hutsulshchyna (1899-1908).",
+   "Antin Onyshchuk, Materials on Hutsul Demonology (1909).",
+   "Stanisław Vincenz, On the High Uplands (1936)."
+  ],
+  "timeline": [
+   {
+    "when": "15th century",
+    "year": 1450,
+    "text": "Herding villages are recorded on the upper Prut and Cheremosh."
+   },
+   {
+    "when": "1899-1908",
+    "year": 1902,
+    "text": "Shukhevych publishes Hutsulshchyna."
+   }
+  ],
+  "territory": {
+   "around": 1850,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      25.3,
+      48.5
+     ],
+     [
+      25.4,
+      48.0
+     ],
+     [
+      24.6,
+      47.85
+     ],
+     [
+      24.0,
+      48.1
+     ],
+     [
+      24.2,
+      48.8
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Hutsuls is described in the sources. The year of their kin is told on the page of the Ukrainians.",
+   "site": "No holy place of the Hutsuls is named in the sources. Holy places of their kin are told on the page of the Ukrainians."
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1400,
+    1950
+   ],
+   "recorded": "folk record c. 1900",
+   "sources": [
+    "ukrainianfolk"
+   ],
+   "scholarship": [
+    "Shukhevych 1899-1908",
+    "Onyshchuk 1909",
+    "Hnatiuk 1904-1912"
+   ],
+   "id": "hu-chuhaister",
+   "name": "Chuhaister",
+   "forms": [
+    "Chuhaister, Chuhaistyr; lisovyi did ('forest grandfather')"
+   ],
+   "line": "A tall hairy man of the forest who hunts and eats the nyavky and asks people only for a dance.",
+   "text": "Chuhaister was once a man, cursed by a neighbour to wander the woods until the end of the world. He is as tall as a spruce, covered in white or black hair, and wears no clothes. He does no harm to people. His prey is the nyavky, the forest girls who lure and kill shepherds. He lies in wait for them, tears them in two and roasts them on a spit at a herder's fire. Coming upon a man in the woods he says politely, 'Do not be afraid, come and dance with me', and whirls him round until his shoes fall to pieces, then lets him go with thanks. A herder who plays the pipe for him is safe for good. He comes to the fire to warm himself and should be greeted and left alone.",
+   "links": [
+    "ua-mavka",
+    "sl-leshy"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1400,
+    1950
+   ],
+   "recorded": "folk record c. 1900",
+   "sources": [
+    "ukrainianfolk"
+   ],
+   "scholarship": [
+    "Shukhevych 1899-1908",
+    "Onyshchuk 1909",
+    "Hnatiuk 1904-1912"
+   ],
+   "id": "hu-molfar",
+   "name": "The molfar and the cloud turner",
+   "forms": [
+    "mol'far (the sorcerer); hradivnyk, khmarnyk, burivnyk (he who turns hail and cloud)"
+   ],
+   "line": "A man of knowledge who heals, harms and finds what is lost, and who stands against the hail cloud with a knife and a rod.",
+   "text": "The molfar has his power from birth or from a pact, and it sits in an object, the molfa, which he may pass on before death. He heals with herbs and words, turns away or sends sickness, and finds thieves. The hradivnyk has one task. At Christmas Eve he goes naked round his house with the twelve dishes and invites the storm spirits to supper, and since they do not come, he forbids them his fields for the year. He keeps a stick with which he once parted a frog from a snake. When the black cloud comes he goes out to the boundary with the stick, a knife or a scythe, makes crosses toward it, speaks to the dead souls and the storm drivers who drag it, and orders it to the rocks and the deep woods 'where no cock crows'. The cloud splits and goes round. If he fails, it falls on him.",
+   "place": {
+    "name": "The mountain farms round Verkhovyna",
+    "lat": 48.15,
+    "lon": 24.82,
+    "exact": false
+   },
+   "links": [
+    "pl-planetnik",
+    "sr-zduhac",
+    "sl-wizards"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1400,
+    1950
+   ],
+   "recorded": "folk record c. 1900",
+   "sources": [
+    "ukrainianfolk"
+   ],
+   "scholarship": [
+    "Shukhevych 1899-1908",
+    "Tolstoy 1995"
+   ],
+   "id": "hu-living-fire",
+   "name": "The living fire of the high pasture",
+   "forms": [
+    "zhyva vatra; polonyns'kyi khid (the going up to the pasture)"
+   ],
+   "line": "When the flocks go up in May the head herder kindles fire by wood on wood, and it burns without break until autumn.",
+   "text": "On the day the sheep are driven to the polonyna the head herder, the vatah, goes ahead alone. At the hut he lays a horseshoe in the doorway and makes fire in the old way, by turning a dry stick in a split log until it smokes and catches. This is the living fire. He prays over it, lights the hearth and throws a brand into the spring where the flocks will drink. The sheep are driven between or over the embers when they arrive, and each owner's milk is measured that day to fix his share of cheese. The fire must not go out all summer, nor be given away, nor used to light a pipe by a stranger. When the herders leave in autumn they do not put it out. It is left to die by itself, and the place where it burnt is never trodden on.",
+   "place": {
+    "name": "The mountain pastures of the Chornohora range",
+    "lat": 48.1,
+    "lon": 24.55,
+    "exact": false
+   },
+   "links": [
+    "sl-fire",
+    "sl-george",
+    "sl-veles"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1400,
+    1950
+   ],
+   "recorded": "folk record c. 1900",
+   "sources": [
+    "ukrainianfolk"
+   ],
+   "scholarship": [
+    "Shukhevych 1899-1908",
+    "Tomicki 1976"
+   ],
+   "id": "hu-aridnyk",
+   "name": "God, Aridnyk and the making of the world",
+   "kind": "cosmos",
+   "forms": [
+    "Aridnyk, Irod, Triiuda (names of the adversary)"
+   ],
+   "line": "At the beginning there was only water, God and Aridnyk, who dived for the clay of which the earth was made.",
+   "text": "In the beginning there were no mountains, only water, and over it God walked, and Aridnyk floated as a lump of foam. God asked who he was and took him for a brother. Wishing for land, God sent him to the bottom to bring clay in God's name. Aridnyk took it in his own, and it washed out of his fist. The third time he took it in God's name and hid a little in his mouth. God made a cake of the clay and it grew into the earth. The clay in Aridnyk's mouth grew too, and when he spat it out it became the mountains and rocks. Aridnyk made the first fire, the cart, the mill, the house and the fiddle, and God stole or finished each and gave it to people. Aridnyk is chained to a rock. All year he gnaws the chain, and each Easter, when the eggs are painted and the people greet one another, it grows whole again.",
+   "links": [
+    "sl-earth-diver",
+    "ru-volkhvy",
+    "hu-pysanka"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1400,
+    1950
+   ],
+   "recorded": "folk record c. 1900",
+   "sources": [
+    "ukrainianfolk"
+   ],
+   "scholarship": [
+    "Shukhevych 1899-1908",
+    "Tomicki 1976"
+   ],
+   "id": "hu-pysanka",
+   "name": "The painted egg that holds the world",
+   "kind": "object",
+   "forms": [
+    "pysanka (the egg written with wax); krashanka (the plain dyed egg)"
+   ],
+   "line": "Eggs written with wax in signs of sun, star, deer and tree, on whose yearly making the chaining of evil depends.",
+   "text": "In Lent the women write eggs. A fine metal tube on a stick is filled with melted wax, the lines that are to stay white are drawn, the egg goes into yellow dye, more lines are drawn, and so on through red to black, and at the end the wax is wiped off by the fire. The signs have names, the sun, the star, the cross with broken arms, the endless wave, deer, horses, the pine branch, the forty triangles. The women work in silence when the children sleep and say a prayer for each egg. Pysanky are given at Easter to kin, to a sweetheart, to the priest, laid on graves, buried in the field and kept in the house against fire and lightning. Far away, the Hutsuls say, a monster lies chained to a cliff. Each year his servants count the pysanky. When there are many, his chains tighten. When there are few, they loosen, and when none are written the world will end.",
+   "links": [
+    "hu-aridnyk",
+    "ua-rakhmany",
+    "bh-pomlazka"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "slovenes",
+  "order": 77,
+  "name": "Slovenes",
+  "native": "Slovenci",
+  "family": "Slavic",
+  "branch": "South Slavic",
+  "centre": {
+   "lat": 46.1,
+   "lon": 14.8
+  },
+  "years": [
+   1100,
+   1950
+  ],
+  "forms": [
+   "Slovenci (Slovene)",
+   "Sclavi, Winidi (medieval Latin and German); Windische, Krainer (older German)"
+  ],
+  "span": "From the settlement of the sixth century to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The south-eastern Alps and their forelands, from the Soča and the Karst to the Mura and the edge of Pannonia.",
+  "summary": "The Slovenes are the Slavs of the south-eastern Alps, heirs of the Carantanians and of the Slavs of Carniola. They lived for a thousand years under German lords and the patriarchs of Aquileia, and they kept their language. As late as 1331 the inquisitor of Cividale led a crusade to Kobarid on the Soča, where the people honoured a tree and the spring at its root. Valvasor described the customs of Carniola in 1689, and the collectors of the nineteenth century gathered the tales of Kresnik, the shining fighter born with a caul, of the chamois with golden horns on Triglav, and of horned and furred Kurent who drives out the winter with bells.",
+  "witnesses": [
+   "The Freising Manuscripts (c. 1000), the oldest Slovene texts, with a formula renouncing offerings.",
+   "Records of the church of Cividale for 1331.",
+   "Johann Weikhard von Valvasor, The Glory of the Duchy of Carniola (1689).",
+   "Josip Pajek (1884), Ivan Trdina and Jakob Kelemina (1930), collections of tales and beliefs."
+  ],
+  "timeline": [
+   {
+    "when": "c. 590",
+    "year": 590,
+    "text": "Slavs settle the upper Sava and Drava."
+   },
+   {
+    "when": "c. 1000",
+    "year": 1000,
+    "text": "The Freising Manuscripts are written."
+   },
+   {
+    "when": "1331",
+    "year": 1331,
+    "text": "The tree and spring at Kobarid are destroyed."
+   },
+   {
+    "when": "1689",
+    "year": 1689,
+    "text": "Valvasor describes the customs of Carniola."
+   },
+   {
+    "when": "1868",
+    "year": 1868,
+    "text": "The tale of Zlatorog is first printed."
+   }
+  ],
+  "territory": {
+   "around": 1850,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      13.7,
+      46.55
+     ],
+     [
+      15.6,
+      46.7
+     ],
+     [
+      16.4,
+      46.7
+     ],
+     [
+      16.3,
+      46.4
+     ],
+     [
+      15.2,
+      45.45
+     ],
+     [
+      13.6,
+      45.5
+     ],
+     [
+      13.81,
+      45.61
+     ],
+     [
+      13.53,
+      45.78
+     ],
+     [
+      13.4,
+      46.3
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "slovenefolk"
+   ],
+   "scholarship": [
+    "Kropej 2012",
+    "Kelemina 1930",
+    "Šmitek 2004"
+   ],
+   "id": "sn-kresnik",
+   "name": "Kresnik",
+   "forms": [
+    "Kresnik, Krsnik, Šentjanževec"
+   ],
+   "line": "A shining prince of the golden mountain who fights the serpent for rain and cattle, and a man born with a caul who fights witches in his sleep.",
+   "text": "Styrian tales tell of Kresnik, son of the lord of the sunny mountain, who has golden hair and golden hands. He drives a golden chariot or rides a horse of the dawn. He frees his sister or bride, Vesina or Marjetica, from the serpent king who holds her and the cattle in a rock, and when they fight in the clouds as two eagles, two bulls or two fiery wheels, golden wheat falls on the fields. Each district also has its living kresnik. He is born with a caul, the twelfth brother or the son of a kresnik, and at night his spirit goes out as a fly, a dog or a red ox to fight the vedomci and witches at crossroads for the year's harvest. Where the kresnik wins there is plenty. His name is one with kres, the midsummer fire, and with the verb for striking sparks, and he is taken to be the Slovene form of the thunderer.",
+   "links": [
+    "sl-perun",
+    "sl-thunder-myth",
+    "hr-krsnik",
+    "sr-zduhac"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "slovenefolk"
+   ],
+   "scholarship": [
+    "Kropej 2012",
+    "Kelemina 1930",
+    "Šmitek 2004"
+   ],
+   "id": "sn-kurent",
+   "name": "Kurent",
+   "forms": [
+    "Kurent, Korant; kurenti, koranti (the maskers)"
+   ],
+   "line": "The merry god of wine and feasting in the tales, and at Shrovetide a sheepskin-clad figure with horns and cow bells who chases the winter.",
+   "text": "In the tales Kurent is a jovial power who gave people the vine and buckwheat. When the flood came, one man saved himself by climbing the vine that was Kurent's staff and reached to heaven, and Kurent spared him on his promise to honour both plants. He can charm anyone with his fiddle, and he sits in the moon. At Shrovetide the young men of the Ptuj plain put on his shape. Each wears a huge coat of sheepskin, a belt of five heavy cow bells on chains, red or green leggings, and a tall mask of leather and fur with a long red tongue, a beaked nose, whiskers of broom straw, feathers or horns, and ribbons. He carries a club tipped with hedgehog skin. Bands of kurenti run leaping from farm to farm so that the bells thunder. They drive off the winter and bring luck, girls give them handkerchiefs, and the housewife breaks a pot at their feet.",
+   "place": {
+    "name": "Markovci and the Ptuj plain",
+    "lat": 46.39,
+    "lon": 15.93,
+    "exact": true
+   },
+   "links": [
+    "sl-shrovetide",
+    "bu-kukeri",
+    "hr-zvoncari",
+    "pl-turon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "slovenefolk"
+   ],
+   "scholarship": [
+    "Kropej 2012",
+    "Kelemina 1930",
+    "Šmitek 2004"
+   ],
+   "id": "sn-zlatorog",
+   "name": "Zlatorog",
+   "forms": [
+    "Zlatorog ('goldhorn')"
+   ],
+   "line": "The white chamois with golden horns who guards the gardens of the white women high on Triglav.",
+   "text": "High under Triglav, in the valley of the lakes, lay a mountain garden kept by the white women, kind beings who helped the poor of the valley and women in childbirth. Their white goats grazed the ledges, led by Zlatorog, a buck with golden horns, which are the key to the treasure under Mount Bogatin guarded by a serpent with many heads. A hunter of Trenta, stung when his girl was courted by a rich merchant, climbed to shoot him. From the blood of the wounded buck sprang the Triglav rose, red on the snow. He ate it, was whole, and turned on the hunter, whose eyes were dazzled by the horns, so that he fell into the Soča. Zlatorog in his rage tore up the garden with his horns, and the white women left for ever. The stony waste of the upper valley is what remains. Karl Deschmann printed the tale from the Soča shepherds in 1868.",
+   "links": [
+    "sl-other-world",
+    "sn-pehtra"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "slovenefolk"
+   ],
+   "scholarship": [
+    "Kropej 2012",
+    "Kelemina 1930",
+    "Šmitek 2004"
+   ],
+   "id": "sn-pehtra",
+   "name": "Pehtra baba",
+   "forms": [
+    "Pehtra baba, Pehtra, Pirta, Zlata baba"
+   ],
+   "line": "The wild old woman of the midwinter nights, who leads the souls over the mountains and checks the spinning.",
+   "text": "In the twelve nights, and above all on the eve of Epiphany, Pehtra baba goes about. In the mountains of Upper Carniola and Carinthia she is a tall woman with tangled hair, an iron nose and an axe or chain, who leads a train of small children's souls through the snow. She looks into every house to see that the flax is spun and the floor swept. For the tidy she leaves a golden thread or a coin. The belly of the lazy she slits open and fills with rubbish. A dish of dumplings is left on the table for her overnight. On her evening boys with bells and horns ran through the villages 'chasing Pehtra', and a masked Pehtra went from house to house with a broom. She is one with the Perchta of the German Alps, and she may wear a fair face or a foul one.",
+   "links": [
+    "sl-koliada",
+    "sl-baba-yaga",
+    "sl-mokosh"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "slovenefolk"
+   ],
+   "scholarship": [
+    "Kuret 1965",
+    "Kropej 2012",
+    "Belaj 1998"
+   ],
+   "id": "sn-zeleni-jurij",
+   "name": "Green George",
+   "forms": [
+    "Zeleni Jurij, Jurjevanje; Šentjurij"
+   ],
+   "when": "23 or 24 April",
+   "line": "A youth covered in green birch boughs is led through the village to music, and then thrown into the water.",
+   "text": "In White Carniola and Styria, on St George's day, the lads cut birch boughs in the wood and bind them round one of their number until he is a walking green cone, with only his feet showing. Pipers and a crowd lead him from house to house. The song says, 'We bring you Green George, Green George we lead. We feed him on butter and eggs.' It tells how he comes from a far green land across the red sea, riding a green horse, opens the earth with his key and brings the dew. At each house they are given eggs, bacon and wine. At the end the green covering, or a straw figure in its place, is thrown from the bridge into the river. Niko Kuret gathered the records of the custom. The herdsmen light the first fire of the year in the pasture on the same day and drive the cattle round it.",
+   "place": {
+    "name": "Črnomelj and Adlešiči, White Carniola",
+    "lat": 45.57,
+    "lon": 15.19,
+    "exact": true
+   },
+   "links": [
+    "sl-george",
+    "sl-jarilo",
+    "hr-jurjevo",
+    "pk-kust"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "1689; folk record 19th century",
+   "sources": [
+    "slovenefolk"
+   ],
+   "scholarship": [
+    "Kuret 1965",
+    "Kropej 2012",
+    "Belaj 1998"
+   ],
+   "id": "sn-kres",
+   "name": "Kres",
+   "forms": [
+    "kres (the fire and the feast); kresnice (the singing girls)"
+   ],
+   "when": "The eve of St John, 23 June",
+   "line": "Midsummer fires burn on every hill, and four girls in white go singing round the fields all night.",
+   "text": "On midsummer eve a pile of wood is burnt on each height, and from a hilltop in Carniola dozens of fires can be counted. Burning discs of wood are struck from a board out over the valley, each with a wish for a named girl. Fern is spread on the floors of the houses, since the kresnik is said to rest on it that night, and its seed makes a man understand the speech of animals. In White Carniola four or more girls, the kresnice, veiled in white cloths so that their faces are hidden, walk through the night round the village fields and from house to house, singing in two pairs that answer each other, without ever speaking or turning round. They sing of the sun and of the golden-haired young man, and ask rain and a good year. The feast bears the name of the fire and of Kresnik.",
+   "place": {
+    "name": "Villages of White Carniola and the hills of Carniola",
+    "lat": 45.65,
+    "lon": 15.2,
+    "exact": false
+   },
+   "links": [
+    "sl-kupala",
+    "sn-kresnik",
+    "sk-jan"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    600,
+    1331
+   ],
+   "recorded": "1331",
+   "sources": [
+    "cividale"
+   ],
+   "scholarship": [
+    "Šmitek 2004",
+    "Pleterski 2014",
+    "Kropej 2012"
+   ],
+   "id": "sn-kobarid",
+   "name": "The tree and spring of Kobarid",
+   "forms": [
+    "Caporetum (Latin), Kobarid"
+   ],
+   "line": "In 1331 the people of the upper Soča still honoured a tree and the spring at its roots, and a crusade was preached to cut it down.",
+   "text": "The record of the church of Cividale tells that on 16 August 1331 the inquisitor, the Franciscan Francesco of Chioggia, preached a crusade in the town against the 'countless Slavs' of the mountains round Kobarid, who 'honoured a certain tree and the spring that was at the roots of the tree as a god, giving to a created thing the worship due to the Creator'. Armed with the cross, the company marched up the valley. 'The said tree he caused to be cut down from the roots, and the spring to be blocked with stones.' Nearby, in the villages under Mount Matajur, people kept three-sided stone settings and a serpent stone into the twentieth century. They were the core of an old belief that was passed on in secret and first described to researchers in the 1960s.",
+   "quotes": [
+    {
+     "src": "cividale",
+     "at": "record for 16 August 1331",
+     "lang": "Latin",
+     "orig": "arborem quandam et fontem, qui erat ad radices arboris, venerabantur pro Deo",
+     "en": "they honoured as God a certain tree and the spring that was at the roots of the tree",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "Kobarid on the Soča",
+    "lat": 46.247,
+    "lon": 13.579,
+    "exact": false
+   },
+   "links": [
+    "su-zutibure",
+    "wg-prove-grove",
+    "bh-bretislav"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1050
+   ],
+   "recorded": "c. 1000",
+   "sources": [
+    "freising"
+   ],
+   "scholarship": [
+    "Šmitek 2004",
+    "Grafenauer 1952"
+   ],
+   "id": "sn-freising",
+   "name": "The renouncing of offerings in the Freising Manuscripts",
+   "forms": [
+    "Brižinski spomeniki (Slovene)",
+    "trebe (offerings), rote (oaths)"
+   ],
+   "line": "The oldest Slovene texts make the believer give up 'offerings' and 'oaths' in the words of the old religion.",
+   "text": "Three Slovene texts were copied about the year 1000 into a book of the bishop of Freising, who held lands in Carniola and Carinthia. They are a general confession and a sermon on sin and penance. The sermon lists the works of the devil which our forefathers did: 'These are the deeds of Satan: that we make offerings, slander our brother, steal, murder, give way to lust of the flesh, do not keep our oaths but break them.' The word for offering is treba, the same that the Moravian law and the Rus sermons use for gifts set before the old gods, and the oath is rota, the word of the treaties sworn by Perun. The priest who first shaped these formulas in the ninth century was speaking to people who still knew both from their own practice.",
+   "place": {
+    "name": "The Freising estates round Škofja Loka and in Carinthia",
+    "lat": 46.166,
+    "lon": 14.306,
+    "exact": false
+   },
+   "links": [
+    "mo-zakon",
+    "sl-offering",
+    "ru-oaths"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "slovenefolk"
+   ],
+   "scholarship": [
+    "Šmitek 2004",
+    "Kropej 2012"
+   ],
+   "id": "sn-faronika",
+   "name": "The fish Faronika and the world's beginning",
+   "kind": "cosmos",
+   "forms": [
+    "riba Faronika"
+   ],
+   "line": "The earth rests on a great fish, and it began as a grain of sand that fell from God's nail.",
+   "text": "A song from the Tolmin hills tells of the fish Faronika, who swims in the deep and carries the world on her back. Jesus calls to her across the sea and asks her not to strike with her tail nor turn on her back, for then the world would sink. She answers that she will, since the world has grown wicked. When she moves, the earth quakes, and when she dives it will be the end. A tale written down at Mengeš tells the beginning. 'There was nothing but God, the sun and the sea. The sun was hot, and God bathed. When he came up, a grain of sand was left under his nail. It fell out and stayed on the surface, for in those days everything stayed where it fell. That grain is our earth, and the sea floor is its home.' Janez Trdina printed it in 1858.",
+   "links": [
+    "sl-earth-diver",
+    "ss-world"
+   ]
+  }
+ ]
+}

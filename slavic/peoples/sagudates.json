@@ -1,0 +1,86 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "sagudates",
+  "order": 93,
+  "name": "Sagudates",
+  "native": "",
+  "family": "Slavic",
+  "branch": "South Slavic",
+  "centre": {
+   "lat": 40.6,
+   "lon": 22.4
+  },
+  "years": [
+   600,
+   950
+  ],
+  "forms": [
+   "Sagoudatai (Miracles of St Demetrius)"
+  ],
+  "span": "Seventh to ninth century",
+  "lands": "The plain west of Thessalonica, toward Veria.",
+  "summary": "The Sagudates are named in every list of the Slavs who settled round Thessalonica, in the great attack by land and sea of about 615 and again in the siege of 676 to 678. Their home was the plain west of the city. In 904 John Kameniates, describing his native Thessalonica, still knew villages of Sagudates and Draguvites in the plain, some paying tax to the city and some to the Bulgarians, living in peace and trading with the townsmen. No writer describes their worship.",
+  "witnesses": [
+   "Miracles of St Demetrius II.1 and II.4.",
+   "John Kameniates, On the Capture of Thessalonica 6 (after 904)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 615",
+    "year": 615,
+    "text": "The Sagudates take part in the attack on Thessalonica."
+   },
+   {
+    "when": "904",
+    "year": 904,
+    "text": "Their villages are named in the plain of Thessalonica."
+   }
+  ],
+  "territory": {
+   "around": 700,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      22.88,
+      40.65
+     ],
+     [
+      22.58,
+      40.47
+     ],
+     [
+      22.64,
+      40.39
+     ],
+     [
+      22.5,
+      40.3
+     ],
+     [
+      22.2,
+      40.45
+     ],
+     [
+      22.5,
+      40.75
+     ],
+     [
+      22.85,
+      40.75
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Sagudates is named in the sources. The gods of their kin are told on the page of the South Slavs.",
+   "festival": "No feast of the Sagudates is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "site": "No holy place of the Sagudates is named in the sources.",
+   "rite": "No rite of the Sagudates is described in the sources. The rites of their kin are told on the page of the South Slavs.",
+   "lore": "No old account of how the Sagudates pictured the world has come down. What their kin told is on the page of the South Slavs."
+  }
+ },
+ "entries": []
+}

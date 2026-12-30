@@ -1,0 +1,170 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "pyritzans",
+  "order": 23,
+  "name": "Pyritzans",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Lechitic",
+  "centre": {
+   "lat": 53.15,
+   "lon": 14.9
+  },
+  "years": [
+   800,
+   1150
+  ],
+  "forms": [
+   "Prissani (Bavarian Geographer, with seventy strongholds)",
+   "Pirissa, Pyritz (the town, in the Lives of Otto)"
+  ],
+  "span": "From the ninth century to the baptism at Pyrzyce in June 1124",
+  "lands": "The fertile plain south of Szczecin round Pyrzyce and Lake Miedwie.",
+  "summary": "The Pyritzans farmed the black earth south of the Oder mouth, the best corn land of Pomerania. They were the first people Otto of Bamberg met when he crossed the forest from Poland in June 1124. He came on their town on the day of a heathen feast, with four thousand people gathered from the whole district, and waited outside in the dark until it was over. Then he preached for a week, and they were baptised in great tubs sunk in the ground and screened with curtains, men apart from women. The spring where it was done is still called Saint Otto's well.",
+  "witnesses": [
+   "The Lives of Otto of Bamberg, Herbord II.14-18, Ebo II.5 (c. 1140-1160).",
+   "The Bavarian Geographer (c. 845)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 845",
+    "year": 845,
+    "text": "The Prissani are listed with seventy strongholds."
+   },
+   {
+    "when": "1124",
+    "year": 1124,
+    "text": "Otto arrives during the feast and baptises some seven thousand people over twenty days."
+   }
+  ],
+  "territory": {
+   "around": 1100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      14.3,
+      53.0
+     ],
+     [
+      14.45,
+      53.3
+     ],
+     [
+      14.3,
+      53.75
+     ],
+     [
+      14.59,
+      53.6
+     ],
+     [
+      15.0,
+      53.85
+     ],
+     [
+      15.09,
+      53.85
+     ],
+     [
+      15.1,
+      53.95
+     ],
+     [
+      15.29,
+      53.95
+     ],
+     [
+      15.3,
+      54.05
+     ],
+     [
+      15.49,
+      54.05
+     ],
+     [
+      15.5,
+      54.13
+     ],
+     [
+      15.9,
+      54.21
+     ],
+     [
+      15.91,
+      54.05
+     ],
+     [
+      16.1,
+      54.05
+     ],
+     [
+      16.11,
+      53.66
+     ],
+     [
+      16.3,
+      53.65
+     ],
+     [
+      16.31,
+      53.36
+     ],
+     [
+      16.5,
+      53.35
+     ],
+     [
+      16.5,
+      53.1
+     ],
+     [
+      14.6,
+      52.85
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Pyritzans is named in the sources. The gods of their kin are told on the page of the Pomeranians.",
+   "site": "No holy place of the Pyritzans is named in the sources. Holy places of their kin are told on the page of the Pomeranians.",
+   "rite": "No rite of the Pyritzans is described in the sources. The rites of their kin are told on the page of the Pomeranians.",
+   "lore": "No old account of how the Pyritzans pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "years": [
+    900,
+    1124
+   ],
+   "recorded": "c. 1159",
+   "sources": [
+    "ottolives"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Gieysztor 1982"
+   ],
+   "id": "pz-feast",
+   "name": "The feast at Pyrzyce",
+   "when": "Early June; in 1124 about the eighth of the month",
+   "line": "Four thousand people from the whole district were feasting, singing and shouting when the bishop arrived at dusk.",
+   "text": "Herbord tells that Otto's party came out of the forest toward Pyrzyce at the eleventh hour of the day. 'We saw from afar some four thousand people who had come together from the whole province. For it was some feast day of the heathens, and the wild people, keeping it with play, wantonness and song, struck us dumb with their loud shouting.' The travellers thought it unwise to walk into a crowd warm with drink and merriment, and spent the night in the open without a fire, hardly daring to speak. In the morning the duke's envoy went in to the elders. The feast fell in the first days of June, between Whitsun and Midsummer, the weeks of the green feast when the whole Slavic world gathers out of doors.",
+   "place": {
+    "name": "Pyrzyce",
+    "lat": 53.146,
+    "lon": 14.892,
+    "exact": true
+   },
+   "links": [
+    "wo-summer-feast",
+    "sl-rusalia",
+    "sl-kupala"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "wagrians",
+  "order": 6,
+  "name": "Wagrians",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Polabian",
+  "centre": {
+   "lat": 54.25,
+   "lon": 10.75
+  },
+  "years": [
+   780,
+   1170
+  ],
+  "forms": [
+   "Wagiri, Waigri (Adam of Bremen, Helmold)",
+   "Waari (Widukind)"
+  ],
+  "span": "From the eighth century to the German settlement of Wagria after 1143",
+  "lands": "Eastern Holstein between the Bay of Kiel, the river Trave and the Baltic, with the island of Fehmarn.",
+  "summary": "The Wagrians were the westernmost of the Obotrite tribes and of all the Slavs, the nearest neighbours of the Saxons and Danes. Their chief place was Starigard, 'the old stronghold', which the Germans called Oldenburg, a seat of princes with a hall and from 968 of a bishop. Their god was Prove, who had no image and was honoured in a grove of old oaks, where prince, priest and people sat in judgment every Monday. At Plön stood the image of Podaga. Helmold of Bosau was priest in their land and rode with his bishop when the grove was burnt in 1156, so the Wagrians are the Slavic people whose last heathen years are told by a witness who was there.",
+  "witnesses": [
+   "Helmold of Bosau, Chronica Slavorum I.52, 69, 83-84 (c. 1167-1172).",
+   "Adam of Bremen, Gesta II.21 (c. 1075).",
+   "Excavations at Oldenburg in Holstein (1973-1986)."
+  ],
+  "timeline": [
+   {
+    "when": "8th century",
+    "year": 750,
+    "text": "Starigard is fortified."
+   },
+   {
+    "when": "968",
+    "year": 968,
+    "text": "A bishopric is founded at Oldenburg."
+   },
+   {
+    "when": "983",
+    "year": 983,
+    "text": "The rising sweeps the church away, and horses are offered on the site."
+   },
+   {
+    "when": "1066",
+    "year": 1066,
+    "text": "Kruto, a heathen prince, takes power in Wagria and holds it for a generation."
+   },
+   {
+    "when": "1138-1143",
+    "year": 1140,
+    "text": "The Holsatians conquer Wagria, and settlers are called in from Flanders and Westphalia."
+   },
+   {
+    "when": "1156",
+    "year": 1156,
+    "text": "Bishop Gerold and Helmold burn the grove of Prove."
+   }
+  ],
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      10.18,
+      54.34
+     ],
+     [
+      10.22,
+      54.41
+     ],
+     [
+      10.32,
+      54.44
+     ],
+     [
+      10.73,
+      54.31
+     ],
+     [
+      11.1,
+      54.39
+     ],
+     [
+      11.1,
+      54.42
+     ],
+     [
+      11.01,
+      54.47
+     ],
+     [
+      11.12,
+      54.54
+     ],
+     [
+      11.3,
+      54.42
+     ],
+     [
+      11.14,
+      54.41
+     ],
+     [
+      11.08,
+      54.34
+     ],
+     [
+      11.07,
+      54.18
+     ],
+     [
+      10.79,
+      54.06
+     ],
+     [
+      10.85,
+      54.0
+     ],
+     [
+      10.75,
+      53.9
+     ],
+     [
+      10.32,
+      53.95
+     ],
+     [
+      10.26,
+      53.9
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Wagrians is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "rite": "No rite of the Wagrians is described in the sources. The rites of their kin are told on the page of the Obotrites.",
+   "lore": "No old account of how the Wagrians pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1160
+   ],
+   "recorded": "c. 1167-1172",
+   "sources": [
+    "helmold I.52",
+    "helmold I.69",
+    "helmold I.84"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Gieysztor 1982",
+    "Słupecki 1994"
+   ],
+   "id": "wg-prove",
+   "name": "Prove",
+   "forms": [
+    "Prove, deus Aldenburgensis terrae (Helmold)",
+    "Prone (a reading of some manuscripts)"
+   ],
+   "line": "The god of the land of Oldenburg, who had no image and was honoured among oaks as the keeper of law.",
+   "text": "Helmold names Prove three times as the god of the land of Oldenburg and says that he had a priest, Mike, and feasts and sacrifices of his own, but no image. His place was a grove of oaks, and there the people met with their prince and the priest every Monday, the second day of the week, to give judgment. The grove was a sanctuary where no blood might be shed and where a man in danger of death could not be touched. A god of oaks whose court kept oaths and law looks much like Perun, and one reading of the manuscripts gives his name as Prone, which would be Perun in Polabian speech. Others take Prove from the Slavic word pravo, law and right, which fits the court in his grove.",
+   "links": [
+    "wg-prove-grove",
+    "sl-perun",
+    "ob-radegast",
+    "pb-siwa"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1160
+   ],
+   "recorded": "c. 1167-1172",
+   "sources": [
+    "helmold I.84"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Gieysztor 1982",
+    "Słupecki 1994"
+   ],
+   "id": "wg-podaga",
+   "name": "Podaga",
+   "forms": [
+    "Podaga (Helmold)"
+   ],
+   "line": "The god whose image stood in a temple at Plön.",
+   "text": "Helmold, listing the forms of Slavic worship, says that some gods show their shapes in temples, 'like the image of Plön, whose name is Podaga', while others dwell in woods and groves, like Prove of Oldenburg, and have no likeness. That one line is all that is told of Podaga. Plön was a stronghold of the Wagrians on an island in the great lake, the Olsborg, taken by the Holsatians in 1139. The name has been set beside the Polish Pogoda, the giver of fair weather in Długosz's list, and beside the Slavic word for fire or burning. It shows that even a small district had a god with a house and a carved image of his own.",
+   "links": [
+    "wg-prove",
+    "pl-dlugosz-gods",
+    "sl-idols"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    750,
+    1160
+   ],
+   "recorded": "c. 1167-1172",
+   "sources": [
+    "helmold I.84"
+   ],
+   "scholarship": [
+    "Słupecki 1994",
+    "Rosik 2020",
+    "Gabriel 1984"
+   ],
+   "id": "wg-prove-grove",
+   "name": "The grove of Prove",
+   "forms": [
+    "lucus Prove"
+   ],
+   "line": "A fenced stand of ancient oaks in the land of Oldenburg, the court and sanctuary of the Wagrians.",
+   "text": "In January 1156 Helmold rode with Bishop Gerold from Oldenburg into the country. They were guests in the hall of the prince Pribislav, and went on to the house of a great man named Thessemar. On the way they came to a wood, the only one in that flat country, and among very old trees saw the oaks sacred to Prove. A courtyard surrounded them, fenced with carefully worked timber, with two gates. It was the sanctuary of the whole land, with its own priest, feasts and rites of sacrifice. Every Monday the people gathered there with the prince and the priest for judgment. Only the priest and those who came to sacrifice or fled from death might enter the court. The bishop leapt from his horse, broke the fronts of the gates, heaped the fence round the trees and set it alight, 'not without fear', Helmold admits, that the people would fall on them.",
+   "quotes": [
+    {
+     "src": "helmold",
+     "at": "Chronica Slavorum I.84",
+     "lang": "Latin",
+     "orig": "vidimus sacras quercus, quae dicatae fuerant deo terrae illius Proven, quas ambiebat atrium et sepes accuratior lignis constructa, continens duas portas",
+     "en": "we saw the sacred oaks which had been dedicated to the god of that land, Prove; a courtyard surrounded them and a fence carefully built of timber, with two gates",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "Wagria; the spot is not known",
+    "lat": 54.2,
+    "lon": 10.85,
+    "exact": false
+   },
+   "links": [
+    "wg-prove",
+    "ob-hospitality",
+    "wg-starigard",
+    "pr-romowe"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    750,
+    1160
+   ],
+   "recorded": "c. 1167-1172; excavated 1973-1986",
+   "sources": [
+    "archaeology: Oldenburg in Holstein, excavated 1973-1986",
+    "adam II.43",
+    "helmold I.12"
+   ],
+   "scholarship": [
+    "Słupecki 1994",
+    "Rosik 2020",
+    "Gabriel 1984"
+   ],
+   "id": "wg-starigard",
+   "name": "Starigard",
+   "forms": [
+    "Starigard, 'the old stronghold' (Slavic)",
+    "Aldinburg, Oldenburg (German), Brandehuse (Danish, in Adam)"
+   ],
+   "line": "The chief stronghold of the Wagrians, with a prince's hall, a bishop's church and offerings made over its ruins.",
+   "text": "The great rampart of Oldenburg still stands eighteen metres high above the town. Excavation from 1973 to 1986 found inside it a prince's court of the eighth to tenth centuries, with a hall more than twenty metres long, fine weapons and imports from the Frankish and Arab worlds. In the tenth century a timber church was built for the bishop, with rich graves of the prince's family inside it. After the rising of 983 the church was pulled down. On its site the excavators found a place of the old worship from the time of the heathen return, with horse skulls and the remains of offerings near a standing post. Adam of Bremen says that at Oldenburg, in a later rising after the death of Otto III, sixty priests were killed with crosses cut into their scalps.",
+   "place": {
+    "name": "Oldenburg in Holstein, the Wallanlage",
+    "lat": 54.292,
+    "lon": 10.883,
+    "exact": true
+   },
+   "links": [
+    "wg-prove-grove",
+    "wg-prove",
+    "wa-gross-raden"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "vistulans",
+  "order": 36,
+  "name": "Vistulans",
+  "native": "Wiślanie",
+  "family": "Slavic",
+  "branch": "West Slavic, Lechitic",
+  "centre": {
+   "lat": 50.0,
+   "lon": 20.3
+  },
+  "years": [
+   800,
+   1000
+  ],
+  "forms": [
+   "Wiślanie (Polish)",
+   "Vuislane (Bavarian Geographer), Wisle lond (King Alfred's Orosius)"
+  ],
+  "span": "Ninth and tenth centuries, and the later traditions of Kraków",
+  "lands": "The upper Vistula, round Kraków, Wiślica and the Nida.",
+  "summary": "The Vistulans held the rich loess land of the upper Vistula. The Life of Methodius, written soon after 885, tells of 'a pagan prince, very strong, sitting on the Vistula', who mocked the Christians. Methodius sent him word: 'It would be good for you, son, to be baptised of your own will in your own land, and not as a captive in a foreign one.' And so, it says, it came to pass. Their land went to Bohemia and about 990 to the Piasts. Kraków keeps their memory in two great mounds named for the founder Krak and his daughter Wanda, in the dragon of Wawel hill, and in the Easter feast of Rękawka, when food was thrown from Krak's mound.",
+  "witnesses": [
+   "Life of Methodius, chapter 11 (c. 885).",
+   "King Alfred's Orosius (c. 890); the Bavarian Geographer.",
+   "Wincenty Kadłubek, Chronica I.5-7 (c. 1200); Jan Długosz, Annales I.",
+   "Excavations of Krak's Mound (1934-1937)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 880",
+    "year": 880,
+    "text": "The prince 'on the Vistula' is defeated by Svatopluk of Moravia."
+   },
+   {
+    "when": "c. 990",
+    "year": 990,
+    "text": "Mieszko I takes Kraków from Bohemia."
+   },
+   {
+    "when": "c. 1200",
+    "year": 1200,
+    "text": "Kadłubek writes down the tales of Krak and Wanda."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      18.9,
+      50.2
+     ],
+     [
+      18.9,
+      50.7
+     ],
+     [
+      19.1,
+      50.72
+     ],
+     [
+      19.1,
+      51.4
+     ],
+     [
+      19.7,
+      51.4
+     ],
+     [
+      19.72,
+      51.3
+     ],
+     [
+      21.1,
+      51.3
+     ],
+     [
+      21.1,
+      51.01
+     ],
+     [
+      21.26,
+      51.0
+     ],
+     [
+      21.2,
+      50.89
+     ],
+     [
+      21.6,
+      50.2
+     ],
+     [
+      21.8,
+      49.4
+     ],
+     [
+      19.6,
+      49.2
+     ],
+     [
+      19.1,
+      49.35
+     ],
+     [
+      19.1,
+      50.18
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Vistulans is named in the sources. The gods of their kin are told on the page of the Poles.",
+   "rite": "No rite of the Vistulans is described in the sources. The rites of their kin are told on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    700,
+    1000
+   ],
+   "recorded": "c. 1200; excavated 1934-1937",
+   "sources": [
+    "archaeology: Krak's Mound and Wanda's Mound",
+    "kadlubek I.5-7",
+    "dlugosz Annales I"
+   ],
+   "scholarship": [
+    "Słupecki 1994",
+    "Buko 2008",
+    "Banaszkiewicz 1998"
+   ],
+   "id": "vs-krak-mound",
+   "name": "Krak's Mound and Wanda's Mound",
+   "forms": [
+    "Kopiec Krakusa, Kopiec Wandy",
+    "Cracow (the older English spelling of Kraków)"
+   ],
+   "line": "Two great mounds, one south-east of Wawel and one down the Vistula, raised to the founder of Kraków and to his daughter.",
+   "text": "Krak's Mound stands on a limestone hill south of the Vistula, sixteen metres high and sixty across. It was built with care, with a tall post at the centre and wattle fences running out from it like the spokes of a wheel to hold the earth. Near the base lay an Avar bronze belt fitting of the eighth century, and on the top had grown an oak some three hundred years old, cut down about the time of the conversion. No grave was found, since the dig did not reach the whole base. Nearly nine kilometres to the north-east, at Mogiła on the Vistula, stands the lower mound of Wanda. Seen from Krak's Mound the sun rises over Wanda's on about the second of May and the tenth of August, and seen from Wanda's it sets over Krak's on about the sixth of February and the fourth of November, the four mid-points between solstice and equinox.",
+   "place": {
+    "name": "Krak's Mound, Kraków",
+    "lat": 50.038,
+    "lon": 19.958,
+    "exact": true
+   },
+   "links": [
+    "vs-rekawka",
+    "vs-wanda",
+    "vs-dragon"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    900,
+    1900
+   ],
+   "recorded": "16th-19th century",
+   "sources": [
+    "polishfolk",
+    "dlugosz Annales I"
+   ],
+   "scholarship": [
+    "Gieysztor 1982",
+    "Kolberg 1857-1890"
+   ],
+   "id": "vs-rekawka",
+   "name": "Rękawka",
+   "forms": [
+    "Rękawka"
+   ],
+   "when": "The Tuesday after Easter",
+   "line": "On the third day of Easter food and coins were thrown down from Krak's Mound to the poor and the young.",
+   "text": "On the Tuesday after Easter the people of Kraków went out to Krak's Mound. The well-to-do stood on the top and threw down eggs, rolls, apples, gingerbread and coins, and boys, students and the poor scrambled for them on the slope, while others rolled eggs and climbed a greased pole. The name was explained by the tale that the people had carried the earth for their founder's grave in their sleeves, rękawy, but it is one with the Serbian and Czech words for a tomb, raka. The day falls in the week when Slavs from Russia to Serbia carry food to the graves and roll eggs on them for the dead. The feast was moved to the nearby church of St Benedict in the nineteenth century and is held there still.",
+   "place": {
+    "name": "Krak's Mound, Kraków",
+    "lat": 50.038,
+    "lon": 19.958,
+    "exact": true
+   },
+   "links": [
+    "vs-krak-mound",
+    "sl-ancestors",
+    "be-radunitsa"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    700,
+    1500
+   ],
+   "recorded": "c. 1200-1480",
+   "sources": [
+    "kadlubek I.5-7",
+    "dlugosz Annales I"
+   ],
+   "scholarship": [
+    "Banaszkiewicz 1998",
+    "Gieysztor 1982"
+   ],
+   "id": "vs-dragon",
+   "name": "The dragon of Wawel",
+   "kind": "tale",
+   "forms": [
+    "holophagus ('the whole-swallower'; Kadłubek)",
+    "smok wawelski"
+   ],
+   "line": "A dragon in the cave under Wawel hill took cattle each week, until it was fed a hide stuffed with burning sulphur.",
+   "text": "Kadłubek tells that in the folds of a certain rock lived a monster of dreadful savagery, to which a fixed number of cattle was owed each week, or it took as many people. Krak sent his two sons against it. Unable to win by force, they set out ox hides packed with burning sulphur in place of the cattle. The beast swallowed them and choked on the flames inside. Then the younger brother killed the elder for the glory and was driven out, and the city was founded on the dragon's rock and named Kraków. Later tellers gave the trick to Krak himself or to the cobbler Skuba, and had the dragon drink the Vistula until it burst. The cave, the Smocza Jama, opens at the foot of Wawel on the river. The fight of a founder with a serpent on the hill by the water is the Slavic thunder tale in a local dress.",
+   "links": [
+    "sl-thunder-myth",
+    "sl-zmey",
+    "vs-krak-mound"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    700,
+    1500
+   ],
+   "recorded": "c. 1200-1480",
+   "sources": [
+    "kadlubek I.5-7",
+    "dlugosz Annales I"
+   ],
+   "scholarship": [
+    "Banaszkiewicz 1998",
+    "Gieysztor 1982"
+   ],
+   "id": "vs-wanda",
+   "name": "Wanda",
+   "kind": "tale",
+   "forms": [
+    "Wanda, Vanda"
+   ],
+   "line": "Krak's daughter ruled alone, turned back a German army by her presence, and gave herself to the Vistula.",
+   "text": "After Krak's sons the people chose his daughter Wanda, who surpassed all in beauty and grace. Kadłubek says that a German tyrant came to seize the throne of a woman, but his army, struck as by a ray of the sun at the sight of her, refused to fight, and he fell on his sword with the words, 'Let Wanda rule the sea, the earth and the air, and offer to the immortal gods for her own.' From her, he adds, the river Vandalus has its name. In the later telling she vowed herself to the gods for the victory and leapt into the Vistula, and her body came to land at Mogiła, where the mound was raised. A maiden ruler given to the river, with a mound on its bank and a name close to the Polish word for water, woda, and the Lithuanian vanduo, stands near the water spirits of older belief.",
+   "links": [
+    "vs-krak-mound",
+    "sl-rusalka"
+   ]
+  }
+ ]
+}

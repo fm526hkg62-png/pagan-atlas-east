@@ -1,0 +1,764 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "poles",
+  "order": 31,
+  "name": "Poles",
+  "native": "Polacy",
+  "family": "Slavic",
+  "branch": "West Slavic, Lechitic",
+  "centre": {
+   "lat": 52.0,
+   "lon": 19.6
+  },
+  "years": [
+   900,
+   1950
+  ],
+  "forms": [
+   "Polacy (Polish)",
+   "Poloni, Polani (Latin, from about 1000)",
+   "Lechitae (Kadłubek), Lyakhi (Rus chronicles)"
+  ],
+  "span": "From the union of the tribes under the Piasts in the tenth century to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The basins of the Warta, the upper Oder and the Vistula, from the Sudetes and Carpathians to the Noteć and the Narew.",
+  "summary": "The Poles grew from the tribes between the Oder and the Bug that the Piast princes of Gniezno brought under one rule in the tenth century. Mieszko I was baptised in 966, and a rising of 1038 burnt churches across the land before the new faith held. No chronicler described a Polish temple, so the gods of the Poles come to us late, from the sermons and synod statutes of the fifteenth century, which forbid songs to Łada, Jasza and Nyja at Whitsun, and from the list that Jan Długosz set down about 1460. The villages kept the rest. Oskar Kolberg filled more than sixty volumes with their feasts, songs and beliefs after 1857. This page holds what all Poles shared, and the pages of the tribes tell of their own places, Gniezno and Lake Lednica of the Polans, the mounds of Kraków, Mount Ślęża of the Silesians.",
+  "witnesses": [
+   "Gallus Anonymus, Chronicle and Deeds of the Dukes of the Poles (c. 1115).",
+   "Wincenty Kadłubek, Chronica Polonorum (c. 1200).",
+   "Statutes of Polish synods and the sermons of Lucas of Great Koźmin (c. 1405-1420).",
+   "Jan Długosz, Annales I (c. 1455-1480).",
+   "Oskar Kolberg, Lud (1857-1890); Kazimierz Moszyński, Folk Culture of the Slavs (1929-1939)."
+  ],
+  "timeline": [
+   {
+    "when": "966",
+    "year": 966,
+    "text": "Mieszko I is baptised."
+   },
+   {
+    "when": "1038",
+    "year": 1038,
+    "text": "The rising against the church and the lords."
+   },
+   {
+    "when": "c. 1410",
+    "year": 1410,
+    "text": "Lucas of Koźmin preaches against the Whitsun songs to Łada and Jasza."
+   },
+   {
+    "when": "c. 1460",
+    "year": 1460,
+    "text": "Długosz writes his chapter on the gods of the Poles."
+   },
+   {
+    "when": "1857-1890",
+    "year": 1870,
+    "text": "Kolberg records the customs of every Polish province."
+   }
+  ],
+  "absences": {
+   "rite": "The rites that are recorded stand on the page of the Polans, one of the peoples beneath this one.",
+   "lore": "The tales and pictures of the world that are recorded stand on the pages of the peoples beneath this one, such as the Goplans and the Vistulans."
+  },
+  "territory": {
+   "around": 1850,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      14.5,
+      52.1
+     ],
+     [
+      14.6,
+      52.85
+     ],
+     [
+      18.0,
+      53.3
+     ],
+     [
+      18.9,
+      53.7
+     ],
+     [
+      19.5,
+      53.4
+     ],
+     [
+      21.0,
+      53.3
+     ],
+     [
+      22.3,
+      53.0
+     ],
+     [
+      23.0,
+      52.6
+     ],
+     [
+      22.98,
+      52.53
+     ],
+     [
+      23.6,
+      52.1
+     ],
+     [
+      24.0,
+      50.5
+     ],
+     [
+      23.0,
+      49.8
+     ],
+     [
+      22.7,
+      49.2
+     ],
+     [
+      21.68,
+      49.39
+     ],
+     [
+      19.6,
+      49.2
+     ],
+     [
+      17.6,
+      49.8
+     ],
+     [
+      17.3,
+      50.1
+     ],
+     [
+      16.3,
+      50.4
+     ],
+     [
+      16.2,
+      50.94
+     ],
+     [
+      15.3,
+      51.0
+     ],
+     [
+      15.3,
+      51.4
+     ],
+     [
+      15.0,
+      51.9
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "polans",
+   "goplans",
+   "mazovians",
+   "lendians",
+   "vistulans",
+   "slezanie",
+   "dziadoszanie",
+   "opolanie",
+   "golensizi"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    900,
+    1500
+   ],
+   "recorded": "c. 1405-1480",
+   "sources": [
+    "dlugosz Annales I",
+    "polishsynods"
+   ],
+   "scholarship": [
+    "Brückner 1918",
+    "Gieysztor 1982",
+    "Kolankiewicz 1999",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "pl-dlugosz-gods",
+   "name": "The gods of the Poles in Długosz",
+   "forms": [
+    "Jessa, Lyada, Dzydzilelya, Nya, Dzewana, Marzyana, Pogoda, Zywye (Długosz's spellings)"
+   ],
+   "line": "The canon of Kraków named eight gods of the old Poles and matched each with a god of Rome.",
+   "text": "In the first book of his Annals Jan Długosz writes that the Poles before their baptism honoured Jessa as Jupiter, Łada as Mars, the leader in war, Dzidzileyla as Venus, to whom they prayed for children, Nyja as Pluto, the keeper of souls, with a chief temple at Gniezno, Dziewanna as Diana, Marzanna as Ceres, to whom grain was offered, Pogoda as the giver of fair weather, and Żywie as the god of life. To these gods, he says, temples, images, groves and priests were given, and feasts with games were held at fixed times of the year, to which men and women of the villages came together with song and dance. One such gathering, he adds, was still kept in his day at Whitsun and was called the Stado, 'the herd'.",
+   "contested": "Aleksander Brückner argued in 1918 that most of the names were refrains of Whitsun songs which churchmen took for gods, and for decades the list was set aside. Later scholars have pointed out that the synod texts name Łada, Jasza and Nyja half a century before Długosz and call them idols, and that Marzanna and Dziewanna live in the spring custom, so that the list rests on real tradition even where its Roman labels are his own.",
+   "links": [
+    "pl-lada",
+    "pl-nyja",
+    "pl-marzanna",
+    "pl-dziewanna",
+    "pl-stado",
+    "ru-vladimir-gods"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    900,
+    1500
+   ],
+   "recorded": "c. 1405-1480",
+   "sources": [
+    "dlugosz Annales I",
+    "polishsynods"
+   ],
+   "scholarship": [
+    "Brückner 1918",
+    "Gieysztor 1982",
+    "Kolankiewicz 1999",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "pl-lada",
+   "name": "Łada, Jasza and Lela",
+   "forms": [
+    "Lado, Yassa, Nya (sermons of Lucas of Koźmin, c. 1405); Lado, Yleli, Yassa, Nya (synod statute, early fifteenth century)",
+    "Lada, Jessa, Lel, Polel (later writers)"
+   ],
+   "line": "The names called out in the Whitsun dances, which the preachers of 1400 knew as old idols.",
+   "text": "About 1405 the Kraków preacher Lucas of Great Koźmin warned his hearers against the dances of Whitsun: 'I remember reading in my youth in a chronicle that there were idols in Poland, and from that come the dances in which girls go with swords as if to be offered to demons, and the young men with sticks, and they clap and call Lado, Yassa', and some copies add Nia. A synod statute of the early fifteenth century forbids the same clapping and singing in which 'the names of idols are invoked, Lado, Yleli, Yassa, Nya'. One manuscript writes the last name Tya, by a slip of the pen. Jasza stands first in Długosz's list as the highest god. The cry 'Łado, Łado' and 'Lelum, polelum' rings through wedding and midsummer songs of Poles, Ukrainians, Serbs and Croats, and sixteenth-century writers made of Lel and Polel a pair of divine twins.",
+   "contested": "Whether Łada and Lela were gods or only song refrains that came to be taken for names is the oldest quarrel in the study of Polish belief. The texts of the early fifteenth century are firm that the clergy of the time took them for idols.",
+   "quotes": [
+    {
+     "src": "polishsynods",
+     "at": "Statuta provincialia breviter, c. 1420",
+     "lang": "Latin",
+     "orig": "prohibeatis plausus et cantalenas, in quibus invocantur nomina ydolorum Lado, Yleli, Yassa, Nya, que consueverunt fieri tempore festi Penthecosten",
+     "en": "forbid the clapping and the songs in which the names of the idols Lado, Yleli, Yassa, Nya are invoked, which are customary at the feast of Pentecost",
+     "checked": false
+    }
+   ],
+   "links": [
+    "pl-dlugosz-gods",
+    "pl-stado",
+    "sl-kupala"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    900,
+    1500
+   ],
+   "recorded": "c. 1405-1480",
+   "sources": [
+    "dlugosz Annales I",
+    "polishsynods"
+   ],
+   "scholarship": [
+    "Brückner 1918",
+    "Gieysztor 1982",
+    "Kolankiewicz 1999",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "pl-nyja",
+   "name": "Nyja",
+   "forms": [
+    "Nya (Długosz), Nyja, Tya (sermons)"
+   ],
+   "line": "The keeper of souls after death, with a chief shrine at Gniezno.",
+   "text": "Długosz calls Nyja the Pluto of the Poles. People asked him, he says, to lead them after death to better seats in the lower world, and his chief temple stood in the city of Gniezno, to which they came from every side. The name belongs with the old Slavic word nav, 'the dead', and with the Polish verb nyć, 'to fade, to pine away'. The dead of the Rus chronicle who rode through Polotsk in 1092 are called navye, and the place of the dead in Ukrainian belief is nava. Nyja is thus the one figure of the Polish list who answers to a word for the otherworld found across the Slavic lands.",
+   "links": [
+    "pl-dlugosz-gods",
+    "pn-gniezno",
+    "pc-navje",
+    "sl-other-world"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    900,
+    1500
+   ],
+   "recorded": "c. 1405-1480",
+   "sources": [
+    "dlugosz Annales I",
+    "polishsynods"
+   ],
+   "scholarship": [
+    "Brückner 1918",
+    "Gieysztor 1982",
+    "Kolankiewicz 1999",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "pl-marzanna",
+   "name": "Marzanna",
+   "forms": [
+    "Marzyana (Długosz), Marzanna, Marzaniok, Śmiercicha"
+   ],
+   "line": "The lady of winter and death, whose straw image is drowned each spring.",
+   "text": "Długosz makes Marzanna the Ceres of the Poles and tells in another place how her rite began. When Mieszko ordered the idols to be broken and drowned in 966, he writes, the breaking and drowning were acted every year after on the fourth Sunday of Lent, and 'in some Polish villages they set images of Dziewanna and Marzanna on a long pole and throw and sink them in the marshes'. A synod at Poznań had forbidden the custom in 1420: 'Do not allow that on the Sunday called Laetare the superstitious custom be kept of carrying out a certain image which they call Death and sinking it in a pool.' The straw figure in a white shift is still carried out of Polish villages on the first day of spring, set alight and thrown into the river, and no one may look back on the way home.",
+   "links": [
+    "sl-morana",
+    "sl-death-carrying",
+    "pl-dziewanna",
+    "pl-gaik"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    900,
+    1500
+   ],
+   "recorded": "c. 1405-1480",
+   "sources": [
+    "dlugosz Annales I",
+    "polishsynods"
+   ],
+   "scholarship": [
+    "Brückner 1918",
+    "Gieysztor 1982",
+    "Kolankiewicz 1999",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "pl-dziewanna",
+   "name": "Dziewanna",
+   "forms": [
+    "Dzewana (Długosz), Dziewanna, Dziewonia"
+   ],
+   "line": "The maiden of the woods, drowned in spring beside Marzanna.",
+   "text": "Długosz names Dziewanna the Diana of the Poles, a maiden and lady of the forests whom women and girls honoured with wreaths. He sets her image beside Marzanna's on the pole carried to the water in Lent. Her name means 'the maiden', and it is also the Polish name of the mullein, the tall plant with a spike of yellow flowers that stands on dry banks at midsummer and was used for healing and for foretelling the winter. Among the Sorbs of Lusatia a huntress Dźiwica rode through the woods at noon and by moonlight with her hounds and frightened those who stayed late in the forest, which gives the maiden of Długosz a living sister in folk belief.",
+   "links": [
+    "pl-marzanna",
+    "pl-dlugosz-gods",
+    "sl-leshy"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Pełka 1987",
+    "Baranowski 1981"
+   ],
+   "id": "pl-boginki",
+   "name": "Boginki and mamuny",
+   "forms": [
+    "boginka, bogunka ('little goddess'); mamuna, mamona; dziwożona (Podhale)"
+   ],
+   "line": "Wild women of rivers and thickets who steal newborn children and leave their own in the cradle.",
+   "text": "The boginki live by streams, in ravines and hollow willows, and are seen at night beating their washing with wooden bats so that the valley rings. They are ugly, with long breasts thrown over their shoulders, and they lie in wait for women in childbed. If mother and child are left alone before the baptism, the boginka takes the baby and leaves her own, a changeling with a great head and thin legs that eats without end and never learns to walk or speak. To get her own child back the mother must carry the changeling to the rubbish heap and beat it with a birch rod until the boginka, hearing its cries, comes to exchange them. A red ribbon on the child's wrist, a red cap, and St John's wort in the bed keep her off. In the Tatra foothills the same being is the dziwożona, who lives in caves and wears a red cap with a sprig of fern.",
+   "links": [
+    "sl-rusalka",
+    "sl-unquiet-dead",
+    "ua-mavka"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Pełka 1987",
+    "Baranowski 1981"
+   ],
+   "id": "pl-topielec",
+   "name": "Topielec, the drowner",
+   "forms": [
+    "topielec, utopiec, topnik, wodnik"
+   ],
+   "line": "The spirit of a drowned man, who pulls bathers and horses under in ponds and mill races.",
+   "text": "Every deep pool, clay pit and mill pond has its topielec. He is the soul of one who drowned there or of an unbaptised or cursed child, and he waits to drown another so that he may be free. He is thin and tall with a big head, green hair and cold wet hands, or he shows himself as a child crying on the bank, a fish that speaks or a horse that carries its rider into the water. In Silesia the utopiec is a small man in red who comes to the inn, keeps a household under water, and trades and quarrels with the miller and the fisherman. He is strongest at new moon and on midsummer eve, before which no one should bathe. A person saved from drowning is said to anger the water, which will take another in his place.",
+   "links": [
+    "sl-vodyanoy",
+    "sb-wodny-muz",
+    "sl-unquiet-dead"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Pełka 1987",
+    "Baranowski 1981"
+   ],
+   "id": "pl-skrzat",
+   "name": "Skrzat and the household snake",
+   "forms": [
+    "skrzat, skrzak, krasnoludek; plonek, latawiec, kłobuk (Warmia and Masuria)"
+   ],
+   "line": "The spirit that brings the house wealth, kept and fed in the loft, in the shape of a bird, a small man or a snake.",
+   "text": "A skrzat is hatched from the egg of a black hen carried seven days under the arm, or taken in as a wet chicken found in a storm. It lives in the loft or behind the stove and is fed scrambled eggs and millet, and in return it flies out at night as a fiery streak and brings grain, butter and money from other people's stores. In Masuria it is the kłobuk, which looks like a draggled hen. A word in a prayer of about 1500 already scolds those who 'feed skrzaty'. Beside it stands the house snake, which lives under the threshold and drinks milk from the children's bowl. Kill it, and the farm goes to ruin. On Thursday evenings a share of supper was left on the table for the 'poor little ones', and old people called them ubożęta, a name a fifteenth-century sermon gives to the spirits for whom food was left.",
+   "links": [
+    "sl-domovoy",
+    "sb-zmij",
+    "sa-kaukai",
+    "kb-krosnieta"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Pełka 1987",
+    "Baranowski 1981"
+   ],
+   "id": "pl-strzyga",
+   "name": "Strzyga and upiór",
+   "forms": [
+    "strzyga, strzygoń (the male); upiór, wupi"
+   ],
+   "line": "A person born with two souls and two rows of teeth, of whom one soul stays to walk after death.",
+   "text": "A child born with teeth, or with a second row of them, or one who talks to himself and walks in sleep, has two souls. Only one of them is christened. When he dies the other stays in the body, which lies red and limp in the grave, and at night it climbs the church tower and whoever of its own age hears its call dies. It sucks blood or breathes into the mouth of sleepers, and it may come home, chop wood and lie with its wife. To give it rest the body was turned face down, a sickle was laid across the neck, a flint or a slip of paper with the name of Jesus put under the tongue, or the head cut off and set between the feet. Graves prepared in these ways have been found in medieval and later cemeteries all over Poland, at Drawsko with sickles across the throats.",
+   "links": [
+    "sl-unquiet-dead",
+    "kb-wieszczi",
+    "sr-vampire"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Pełka 1987",
+    "Baranowski 1981"
+   ],
+   "id": "pl-planetnik",
+   "name": "Płanetnik, the cloud leader",
+   "forms": [
+    "płanetnik, chmurnik, obłocznik"
+   ],
+   "line": "A man taken up into the clouds, who hauls them on ropes and steers the hail away from his village.",
+   "text": "When a storm gathers, certain men feel it in their bones and are drawn up into the sky. There they drag the heavy clouds with ropes like barges, in fog up to their waists, and fight the dragons and bad spirits that would spill hail on the corn. Others stand on the village boundary and turn the cloud by gestures. A płanetnik who falls to earth is a tired stranger in wet linen clothes with a broad hat, who asks for milk from a black cow and an egg from a black hen. Those who give it are spared the hail, and he tells them where it will fall. Children who die unbaptised and people who were hanged or drowned also go into the clouds. The belief runs along the whole Carpathian arc and the Balkans, where the same men are the zduhaći of the Serbs.",
+   "links": [
+    "sr-zduhac",
+    "sl-perun",
+    "sl-zmey"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 15th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Kolberg 1857-1890",
+    "Gieysztor 1982"
+   ],
+   "id": "pl-turon",
+   "name": "The turoń and the carol walkers",
+   "forms": [
+    "turoń; kolędnicy ('carol walkers'); koza ('the goat'), also led round"
+   ],
+   "when": "From St Stephen's day (26 December) to Epiphany",
+   "line": "A horned beast with snapping jaws is led from house to house in midwinter, falls dead and is brought back to life.",
+   "text": "Between Christmas and the Three Kings a band of young men goes round the farms with a star and a turoń. The turoń is a man bent under a blanket or a sheepskin turned inside out, who holds a pole with a carved head, with real horns, a red tongue and a lower jaw that snaps on a string. He stamps, butts the girls and chases the children. In the middle of the room he falls down as if dead. The walkers rub him with straw, blow into him, pour vodka into his jaws and light a fire of straw under his nose, and with a song he leaps up again. Then the band wishes the house corn 'like a wood' and the hosts give sausage and coin. The name keeps that of the tur, the wild ox of the Polish forests, of which the last died in 1627. Goat, bear, horse and stork go the rounds in the same way.",
+   "place": {
+    "name": "Villages of Lesser Poland and Silesia",
+    "lat": 50.0,
+    "lon": 20.5,
+    "exact": false
+   },
+   "links": [
+    "sl-koliada",
+    "bu-kukeri",
+    "sn-kurent"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 15th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Kolberg 1857-1890",
+    "Gieysztor 1982"
+   ],
+   "id": "pl-gaik",
+   "name": "The drowning of Marzanna and the green bough",
+   "forms": [
+    "topienie Marzanny; gaik, maik, nowe latko ('the little grove', 'the new summer')"
+   ],
+   "when": "The fourth Sunday of Lent, now the first day of spring",
+   "line": "Winter is carried out of the village as a straw woman and drowned, and summer is carried in as a green tree.",
+   "text": "The young people make a figure of straw on a pole, dress it in a white shift, a kerchief and beads, and carry it through every yard of the village and then out to the boundary, to a pond or river. There it is torn apart, set on fire and thrown in. They sing, 'Death is twisting on the fences, looking for trouble', and run home without looking back, for the last to arrive will die within the year. On the way back, or the next day, the girls carry a small pine or a green bough hung with ribbons, eggshells and paper flowers and sing at each house that they have taken death out and bring the new summer in. Synods of 1420 forbade the custom, and it is kept in Silesia and Lesser Poland still.",
+   "place": {
+    "name": "Villages of Upper Silesia and Lesser Poland",
+    "lat": 50.3,
+    "lon": 18.7,
+    "exact": false
+   },
+   "links": [
+    "pl-marzanna",
+    "sl-death-carrying",
+    "sl-morana"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 15th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Kolberg 1857-1890",
+    "Gieysztor 1982"
+   ],
+   "id": "pl-stado",
+   "name": "The Stado of Whitsun",
+   "forms": [
+    "Stado ('the herd'; Długosz); Zielone Świątki ('the Green Holidays')"
+   ],
+   "when": "Whitsun, in May or June",
+   "line": "The spring gathering of whole districts with song, dance and games, kept on the old holy hills.",
+   "text": "Długosz writes that the feasts of the old gods were held at fixed times in the chief places, that crowds of both sexes were bidden to them from villages and farms, and that they were kept with shameless songs and gestures, clapping and calling on the gods. 'The rite of these games', he goes on, 'has not yet died out among the Poles after five hundred years of Christianity. They repeat it every year at Whitsun, and it is called in their tongue Stado, because herds of people gather to it.' The Whitsun dances on Łysa Góra are recorded in the same century. At the Green Holidays houses and gates are still dressed with birch boughs and sweet flag, the cattle are wreathed, and in Kuyavia the herdsmen chose a king and led an ox crowned with flowers round the village.",
+   "place": {
+    "name": "Łysa Góra and other gathering hills",
+    "lat": 50.859,
+    "lon": 21.053,
+    "exact": false
+   },
+   "links": [
+    "pl-lysa-gora",
+    "pl-lada",
+    "sl-rusalia",
+    "pl-dlugosz-gods"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 15th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Kolberg 1857-1890",
+    "Gieysztor 1982"
+   ],
+   "id": "pl-sobotka",
+   "name": "Sobótka",
+   "forms": [
+    "sobótka ('the little Saturday'); kupalnocka (Mazovia), palinocka"
+   ],
+   "when": "The eve of St John, 23 June",
+   "line": "Midsummer fires on hills and river banks, leaping couples, wreaths on the water and the fern flower.",
+   "text": "On the shortest night fires of wood kindled by rubbing are lit on hills, at crossroads and by rivers. Girls in white, girdled with mugwort, dance in a ring and sing, and couples leap the flames hand in hand, since those whose hands hold fast will marry. Herbs are thrown into the fire against witches and hail. The girls set wreaths with a candle on the stream and the lads wade to catch them. At midnight the fern flowers for an instant in the wood, and whoever takes the flower sees every treasure underground. A monk of Łysa Góra complained about 1470 of the crowds on the hill, and Marcin of Urzędów, in his herbal printed in 1595, wrote of women who wore mugwort and hung it on the houses 'and danced all night round the fire, praying to the devil'. Jan Kochanowski made the feast the frame of his Song of St John's Eve.",
+   "place": {
+    "name": "River banks and hills throughout Poland; Czarnolas in Kochanowski's poem",
+    "lat": 51.42,
+    "lon": 21.7,
+    "exact": false
+   },
+   "links": [
+    "sl-kupala",
+    "lt-rasos",
+    "pl-stado"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 15th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Kolberg 1857-1890",
+    "Gieysztor 1982"
+   ],
+   "id": "pl-dyngus",
+   "name": "Śmigus-dyngus",
+   "forms": [
+    "śmigus, dyngus, lany poniedziałek ('wet Monday'), oblewanka"
+   ],
+   "when": "Easter Monday",
+   "line": "On Easter Monday the young drench each other with water and whip each other with willow.",
+   "text": "Before dawn on Easter Monday the young men go from house to house, pull the girls from bed and pour buckets of well water over them, or carry them to the trough or the pond. The girl who stays dry is shamed, for she will not marry that year. On Tuesday the girls repay it. With the water goes the switch, a plaited willow or juniper twig, with which legs are whipped 'for health'. Then the band is given eggs and cake, and that buying off is the dyngus. A synod of the diocese of Poznań in 1420 forbade the people 'to trouble one another on the second and third day of Easter, which is commonly called dyngus'. Fields were sprinkled the same morning with blessed water and palm twigs set at their corners.",
+   "place": {
+    "name": "Villages throughout Poland",
+    "lat": 52.0,
+    "lon": 19.5,
+    "exact": false
+   },
+   "links": [
+    "sl-george",
+    "sb-easter"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 15th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Kolberg 1857-1890",
+    "Gieysztor 1982"
+   ],
+   "id": "pl-dziady",
+   "name": "Zaduszki and the feeding of souls",
+   "forms": [
+    "zaduszki, dziady ('forefathers'); przewody (in spring)"
+   ],
+   "when": "The eve of 2 November, and again in spring",
+   "line": "On the nights of the dead the souls come home to eat, and bread is given to beggars in their name.",
+   "text": "On the eve of All Souls the dead come from the churchyard to the houses where they lived. The door is left on the latch and the stove warm, a bench is set by it, and bread, groats and honey are left on the table through the night. No one may throw out water or spin, for fear of wetting or tangling a soul. Special small loaves, one for each of the family's dead, are baked and given at the church gate to the old beggars, who are asked to pray for each by name and are the stand-ins of the forefathers. Fires were lit on graves and at crossroads to warm the souls, and above all on the graves of suicides. In the east of the country the feast was held four times a year with a full meal for the dead, as among the Belarusians, and it is that rite which Mickiewicz set in his drama.",
+   "place": {
+    "name": "Villages of Podlasie and the eastern borderlands",
+    "lat": 52.7,
+    "lon": 23.0,
+    "exact": false
+   },
+   "links": [
+    "sl-ancestors",
+    "be-dziady",
+    "lt-velines"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 15th-20th century",
+   "sources": [
+    "polishfolk"
+   ],
+   "scholarship": [
+    "Moszyński 1934",
+    "Kolberg 1857-1890",
+    "Gieysztor 1982"
+   ],
+   "id": "pl-dozynki",
+   "name": "Dożynki, the harvest home",
+   "forms": [
+    "dożynki, wyżynki, okrężne; przepiórka ('the quail', the last tuft)"
+   ],
+   "when": "August, when the last rye is cut",
+   "line": "The last ears are left as 'the quail', and the best reaper carries the harvest crown to the farm.",
+   "text": "The reapers leave a last tuft of corn standing in the field. It is called the quail or the beard, and it is weeded, plaited in three, bound with ribbon and weighted with a stone on which bread and salt are laid. A girl is pulled round it by the feet to 'plough' the ground for next year. From the last cut ears the women make a crown like a dome, with nuts, apples and rowan, and the best woman reaper wears or carries it to the farmer at the head of a singing procession. He meets it at the gate, water is poured over the bearer for rain, and he gives the feast and leads the first dance. The crown hangs in the hall until the sowing, when its grains are the first into the ground.",
+   "place": {
+    "name": "Villages throughout Poland",
+    "lat": 52.2,
+    "lon": 20.8,
+    "exact": false
+   },
+   "links": [
+    "sl-last-sheaf",
+    "sb-kokot"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    800,
+    1500
+   ],
+   "recorded": "12th-15th century; excavated 20th century",
+   "sources": [
+    "archaeology: the stone rampart of Łysa Góra",
+    "dlugosz"
+   ],
+   "scholarship": [
+    "Słupecki 1994",
+    "Gąssowski 1979",
+    "Gieysztor 1982"
+   ],
+   "id": "pl-lysa-gora",
+   "name": "Łysa Góra",
+   "forms": [
+    "Łysa Góra, Łysiec ('the bald mountain'); Święty Krzyż ('Holy Cross')"
+   ],
+   "line": "The bare summit of the Holy Cross Mountains, ringed by a stone wall, where three gods were said to be honoured.",
+   "text": "The second summit of the Świętokrzyskie hills, 594 metres high, is girdled by a rampart of loose quartzite blocks about a kilometre and a half round, in two arcs with gaps between. It is mostly dated to the eighth to tenth century, was never finished and holds no houses. In the twelfth century a Benedictine abbey with a relic of the Cross was set on the top. The abbey's own tradition, written down in the sixteenth century, says that a temple of three idols, Łada, Boda and Leli, stood there before, 'to which the simple people came together on the first of May to offer prayers and gifts'. Crowds still gathered on the hill at Whitsun in the fifteenth century, to the abbot's anger. Later the mountain became the best known meeting place of Polish witches.",
+   "place": {
+    "name": "Łysa Góra, Holy Cross Mountains",
+    "lat": 50.859,
+    "lon": 21.053,
+    "exact": true
+   },
+   "links": [
+    "pl-stado",
+    "pl-lada",
+    "sz-sleza"
+   ],
+   "contested": "The date and the purpose of the rampart are debated. Most excavators took it for the fence of a holy place of the eighth to tenth century, while others doubt that it can be dated closely or that it was built for worship."
+  }
+ ]
+}

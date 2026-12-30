@@ -1,0 +1,99 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "volhynians",
+  "order": 56,
+  "name": "Volhynians, Dulebes and Buzhans",
+  "native": "Volynjane, Dulěbi, Bužane",
+  "family": "Slavic",
+  "branch": "East Slavic",
+  "centre": {
+   "lat": 50.8,
+   "lon": 25.2
+  },
+  "years": [
+   600,
+   1150
+  ],
+  "forms": [
+   "Volynjane, earlier Duleby and Buzhane (Primary Chronicle)",
+   "Walīnānā (al-Masʿūdī)",
+   "Busani (Bavarian Geographer, with 231 strongholds)"
+  ],
+  "span": "From the sixth century to the eleventh century",
+  "lands": "Volhynia, on the upper Western Bug, the Styr and the Horyn, round Volyn, Cherven and Volodymyr.",
+  "summary": "The chronicle says that the Dulebs lived along the Bug, 'where the Volhynians are now'. It keeps their memory of the Avars, who yoked Duleb women to their wagons, and who vanished so wholly that a proverb said, 'They perished like the Avars.' Al-Masʿūdī heard about 943 that the Walīnānā had once been the root people of all the Slavs, whose king Mājak the others obeyed before they fell apart. The Dulebs of Bohemia bear the same name. Their chief town Volodymyr is first named in 988, when Vladimir set a son there. No account of their own worship was written down.",
+  "witnesses": [
+   "The Primary Chronicle (c. 1113).",
+   "Al-Masʿūdī, Meadows of Gold (c. 943).",
+   "The Bavarian Geographer (c. 845)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 600",
+    "year": 600,
+    "text": "The Avars oppress the Dulebs."
+   },
+   {
+    "when": "907",
+    "year": 907,
+    "text": "Dulebs march with Oleg against Constantinople."
+   },
+   {
+    "when": "988",
+    "year": 988,
+    "text": "Volodymyr is first named, when Vladimir sets a son there."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      26.0,
+      51.5
+     ],
+     [
+      27.2,
+      51.0
+     ],
+     [
+      27.4,
+      50.3
+     ],
+     [
+      26.0,
+      49.8
+     ],
+     [
+      24.6,
+      50.0
+     ],
+     [
+      24.0,
+      50.5
+     ],
+     [
+      23.9,
+      51.0
+     ],
+     [
+      24.5,
+      51.6
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Volhynians is named in the sources. The gods of their kin are told on the page of the East Slavs of Rus.",
+   "festival": "No feast of the Volhynians is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "site": "No holy place of the Volhynians is named in the sources. Holy places of their kin are told on the page of the East Slavs of Rus.",
+   "rite": "No rite of the Volhynians is described in the sources. The rites of their kin are told on the page of the East Slavs of Rus.",
+   "lore": "No old account of how the Volhynians pictured the world has come down. What their kin told is on the page of the East Slavs of Rus."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

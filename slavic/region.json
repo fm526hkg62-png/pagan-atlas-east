@@ -1,0 +1,2714 @@
+{
+ "schema": "atlas-region-pack/1",
+ "id": "slavic",
+ "name": "The Slavic lands",
+ "note": "The Slavic peoples from the Elbe and the Baltic coast to the Volga and from Lake Ladoga to the Peloponnese, each tribe and people on a page of its own, with the Venedi, Sclaveni and Antes before them and the folk religion that the villages kept into the nineteenth and twentieth centuries.",
+ "families": {
+  "Slavic": "Indo-European, Slavic branch",
+  "Prehistoric": "Before any language is recorded"
+ },
+ "eras": [
+  {
+   "id": "prehistory",
+   "name": "Prehistory",
+   "years": [
+    -3000,
+    0
+   ]
+  },
+  {
+   "id": "antiquity",
+   "name": "Venedi and the first reports",
+   "years": [
+    1,
+    500
+   ]
+  },
+  {
+   "id": "expansion",
+   "name": "The Slavic expansion",
+   "years": [
+    500,
+    800
+   ]
+  },
+  {
+   "id": "tribes",
+   "name": "Tribes, strongholds and temples",
+   "years": [
+    800,
+    1000
+   ]
+  },
+  {
+   "id": "conversion",
+   "name": "Conversion and the last temples",
+   "years": [
+    1000,
+    1250
+   ]
+  },
+  {
+   "id": "persistence",
+   "name": "Persistence under Christianity",
+   "years": [
+    1250,
+    1800
+   ]
+  },
+  {
+   "id": "ethnographic",
+   "name": "The ethnographic record",
+   "years": [
+    1800,
+    1950
+   ]
+  }
+ ],
+ "categories": {
+  "god": "Gods",
+  "festival": "Festivals",
+  "site": "Sacred Sites",
+  "rite": "Mysteries and Rites",
+  "lore": "Cosmos and Lore"
+ },
+ "lore_kinds": {
+  "cosmos": "The shape of the world",
+  "otherworld": "The land of the dead",
+  "object": "Sacred objects and signs",
+  "tale": "Founders, heroes and tales"
+ },
+ "sources": "sources.json",
+ "peoples": [
+  {
+   "id": "venedi",
+   "name": "Venedi",
+   "native": "",
+   "family": "Slavic",
+   "branch": "Early Slavic, as most scholars hold",
+   "centre": {
+    "lat": 52.3,
+    "lon": 21.6
+   },
+   "years": [
+    1,
+    550
+   ],
+   "file": "peoples/venedi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "sclaveni",
+   "name": "Sclaveni",
+   "native": "Slověne",
+   "family": "Slavic",
+   "branch": "Early Slavic",
+   "centre": {
+    "lat": 44.6,
+    "lon": 26.2
+   },
+   "years": [
+    500,
+    800
+   ],
+   "file": "peoples/sclaveni.json",
+   "counts": {
+    "god": 1,
+    "rite": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "antes",
+   "name": "Antes",
+   "native": "",
+   "family": "Slavic",
+   "branch": "Early Slavic",
+   "centre": {
+    "lat": 48.3,
+    "lon": 31.5
+   },
+   "years": [
+    350,
+    620
+   ],
+   "file": "peoples/antes.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "slavs",
+   "name": "Slavs",
+   "native": "Slověne",
+   "family": "Slavic",
+   "branch": "Common Slavic",
+   "centre": {
+    "lat": 52.9,
+    "lon": 23.9
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/slavs.json",
+   "counts": {
+    "god": 20,
+    "festival": 8,
+    "rite": 4,
+    "lore": 7
+   },
+   "covers": [
+    "obotrites",
+    "veleti",
+    "rani",
+    "ukrani",
+    "hevelli",
+    "sprevane",
+    "pomeranians",
+    "sorbs",
+    "poles",
+    "bohemians",
+    "moravians",
+    "slovaks",
+    "east-slavs",
+    "south-slavs"
+   ]
+  },
+  {
+   "id": "obotrites",
+   "name": "Obotrites",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 54.05,
+    "lon": 11.7
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/obotrites.json",
+   "counts": {
+    "god": 3,
+    "rite": 1
+   },
+   "covers": [
+    "wagrians",
+    "polabians",
+    "reregi",
+    "warnabi",
+    "linones",
+    "drevani"
+   ]
+  },
+  {
+   "id": "wagrians",
+   "name": "Wagrians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 54.25,
+    "lon": 10.75
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/wagrians.json",
+   "counts": {
+    "god": 2,
+    "site": 2
+   }
+  },
+  {
+   "id": "polabians",
+   "name": "Polabians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.6,
+    "lon": 10.8
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/polabians.json",
+   "counts": {
+    "god": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "reregi",
+   "name": "Reregi, the Obotrites proper",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.8,
+    "lon": 11.5
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/reregi.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "warnabi",
+   "name": "Warnabi",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.6,
+    "lon": 12.0
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/warnabi.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "linones",
+   "name": "Linones",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.1,
+    "lon": 11.6
+   },
+   "years": [
+    780,
+    1150
+   ],
+   "file": "peoples/linones.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "drevani",
+   "name": "Drevani of the Wendland",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 52.95,
+    "lon": 11.05
+   },
+   "years": [
+    800,
+    1760
+   ],
+   "file": "peoples/drevani.json",
+   "counts": {
+    "festival": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "veleti",
+   "name": "Veleti and Lutici",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.75,
+    "lon": 13.6
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/veleti.json",
+   "counts": {
+    "god": 2,
+    "rite": 2
+   },
+   "covers": [
+    "kessinians",
+    "circipanians",
+    "tollensians",
+    "redarians"
+   ]
+  },
+  {
+   "id": "kessinians",
+   "name": "Kessinians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 54.0,
+    "lon": 12.3
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/kessinians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "circipanians",
+   "name": "Circipanians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.9,
+    "lon": 12.85
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/circipanians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "tollensians",
+   "name": "Tollensians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.75,
+    "lon": 13.25
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/tollensians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "redarians",
+   "name": "Redarians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.4,
+    "lon": 13.2
+   },
+   "years": [
+    780,
+    1170
+   ],
+   "file": "peoples/redarians.json",
+   "counts": {
+    "god": 2,
+    "site": 1,
+    "rite": 2,
+    "lore": 1
+   }
+  },
+  {
+   "id": "rani",
+   "name": "Rani of Rügen",
+   "native": "Rujani",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 54.45,
+    "lon": 13.4
+   },
+   "years": [
+    800,
+    1170
+   ],
+   "file": "peoples/rani.json",
+   "counts": {
+    "god": 4,
+    "festival": 1,
+    "site": 3,
+    "rite": 3,
+    "lore": 2
+   }
+  },
+  {
+   "id": "ukrani",
+   "name": "Ukrani",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 53.3,
+    "lon": 14.0
+   },
+   "years": [
+    900,
+    1170
+   ],
+   "file": "peoples/ukrani.json",
+   "counts": {}
+  },
+  {
+   "id": "hevelli",
+   "name": "Hevelli",
+   "native": "Stodorani",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 52.5,
+    "lon": 12.6
+   },
+   "years": [
+    800,
+    1160
+   ],
+   "file": "peoples/hevelli.json",
+   "counts": {
+    "god": 1,
+    "festival": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "sprevane",
+   "name": "Sprevane",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Polabian",
+   "centre": {
+    "lat": 52.4,
+    "lon": 13.7
+   },
+   "years": [
+    800,
+    1160
+   ],
+   "file": "peoples/sprevane.json",
+   "counts": {}
+  },
+  {
+   "id": "pomeranians",
+   "name": "Pomeranians",
+   "native": "Pomorzanie",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 54.0,
+    "lon": 16.4
+   },
+   "years": [
+    800,
+    1150
+   ],
+   "file": "peoples/pomeranians.json",
+   "counts": {
+    "god": 2,
+    "site": 3,
+    "rite": 1
+   },
+   "covers": [
+    "wolinians",
+    "pyritzans",
+    "slovincians",
+    "kashubians"
+   ]
+  },
+  {
+   "id": "wolinians",
+   "name": "Wolinians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 53.85,
+    "lon": 14.65
+   },
+   "years": [
+    800,
+    1150
+   ],
+   "file": "peoples/wolinians.json",
+   "counts": {
+    "site": 1,
+    "festival": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "pyritzans",
+   "name": "Pyritzans",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 53.15,
+    "lon": 14.9
+   },
+   "years": [
+    800,
+    1150
+   ],
+   "file": "peoples/pyritzans.json",
+   "counts": {
+    "festival": 1
+   }
+  },
+  {
+   "id": "slovincians",
+   "name": "Slovincians",
+   "native": "Słowińcy",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 54.7,
+    "lon": 17.3
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/slovincians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "kashubians",
+   "name": "Kashubians",
+   "native": "Kaszëbi",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 54.3,
+    "lon": 18.0
+   },
+   "years": [
+    1000,
+    1950
+   ],
+   "file": "peoples/kashubians.json",
+   "counts": {
+    "god": 3,
+    "festival": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "sorbs",
+   "name": "Sorbs",
+   "native": "Serbja, Serby",
+   "family": "Slavic",
+   "branch": "West Slavic, Sorbian",
+   "centre": {
+    "lat": 51.45,
+    "lon": 13.5
+   },
+   "years": [
+    600,
+    1950
+   ],
+   "file": "peoples/sorbs.json",
+   "counts": {
+    "god": 5,
+    "festival": 4
+   },
+   "covers": [
+    "surbi",
+    "daleminzi",
+    "milceni",
+    "lusici"
+   ]
+  },
+  {
+   "id": "surbi",
+   "name": "Sorbs of the Saale",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Sorbian",
+   "centre": {
+    "lat": 51.3,
+    "lon": 12.3
+   },
+   "years": [
+    600,
+    1150
+   ],
+   "file": "peoples/surbi.json",
+   "counts": {
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "daleminzi",
+   "name": "Daleminzi",
+   "native": "Glomaci",
+   "family": "Slavic",
+   "branch": "West Slavic, Sorbian",
+   "centre": {
+    "lat": 51.2,
+    "lon": 13.3
+   },
+   "years": [
+    800,
+    1100
+   ],
+   "file": "peoples/daleminzi.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "milceni",
+   "name": "Milceni and the Upper Sorbs",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Sorbian",
+   "centre": {
+    "lat": 51.2,
+    "lon": 14.4
+   },
+   "years": [
+    800,
+    1950
+   ],
+   "file": "peoples/milceni.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "lusici",
+   "name": "Lusici and the Lower Sorbs",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Sorbian",
+   "centre": {
+    "lat": 51.8,
+    "lon": 14.3
+   },
+   "years": [
+    800,
+    1950
+   ],
+   "file": "peoples/lusici.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "poles",
+   "name": "Poles",
+   "native": "Polacy",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 52.0,
+    "lon": 19.6
+   },
+   "years": [
+    900,
+    1950
+   ],
+   "file": "peoples/poles.json",
+   "counts": {
+    "god": 10,
+    "festival": 7,
+    "site": 1
+   },
+   "covers": [
+    "polans",
+    "goplans",
+    "mazovians",
+    "lendians",
+    "vistulans",
+    "slezanie",
+    "dziadoszanie",
+    "opolanie",
+    "golensizi"
+   ]
+  },
+  {
+   "id": "polans",
+   "name": "Polans",
+   "native": "Polanie",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 52.5,
+    "lon": 17.3
+   },
+   "years": [
+    800,
+    1050
+   ],
+   "file": "peoples/polans.json",
+   "counts": {
+    "rite": 1,
+    "site": 2
+   }
+  },
+  {
+   "id": "goplans",
+   "name": "Goplans",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 52.65,
+    "lon": 18.4
+   },
+   "years": [
+    800,
+    1000
+   ],
+   "file": "peoples/goplans.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "mazovians",
+   "name": "Mazovians",
+   "native": "Mazowszanie",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 52.7,
+    "lon": 20.9
+   },
+   "years": [
+    800,
+    1950
+   ],
+   "file": "peoples/mazovians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "lendians",
+   "name": "Lendians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 50.6,
+    "lon": 22.9
+   },
+   "years": [
+    800,
+    1050
+   ],
+   "file": "peoples/lendians.json",
+   "counts": {}
+  },
+  {
+   "id": "vistulans",
+   "name": "Vistulans",
+   "native": "Wiślanie",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 50.0,
+    "lon": 20.3
+   },
+   "years": [
+    800,
+    1000
+   ],
+   "file": "peoples/vistulans.json",
+   "counts": {
+    "site": 1,
+    "festival": 1,
+    "lore": 2
+   }
+  },
+  {
+   "id": "slezanie",
+   "name": "Silesians of Mount Ślęża",
+   "native": "Ślężanie",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 50.9,
+    "lon": 16.8
+   },
+   "years": [
+    800,
+    1050
+   ],
+   "file": "peoples/slezanie.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "dziadoszanie",
+   "name": "Dziadoszanie",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 51.7,
+    "lon": 16.0
+   },
+   "years": [
+    800,
+    1050
+   ],
+   "file": "peoples/dziadoszanie.json",
+   "counts": {}
+  },
+  {
+   "id": "opolanie",
+   "name": "Opolanie",
+   "native": "Opolanie",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 50.7,
+    "lon": 18.0
+   },
+   "years": [
+    800,
+    1050
+   ],
+   "file": "peoples/opolanie.json",
+   "counts": {}
+  },
+  {
+   "id": "golensizi",
+   "name": "Golensizi",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Lechitic",
+   "centre": {
+    "lat": 50.0,
+    "lon": 18.1
+   },
+   "years": [
+    800,
+    1050
+   ],
+   "file": "peoples/golensizi.json",
+   "counts": {}
+  },
+  {
+   "id": "bohemians",
+   "name": "Bohemians",
+   "native": "Čechové",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 49.5,
+    "lon": 15.0
+   },
+   "years": [
+    600,
+    1950
+   ],
+   "file": "peoples/bohemians.json",
+   "counts": {
+    "god": 7,
+    "festival": 4,
+    "rite": 2,
+    "lore": 3
+   },
+   "covers": [
+    "czechs",
+    "lucane",
+    "lemuzi",
+    "litomerici",
+    "decane",
+    "pshovane",
+    "charvati",
+    "zlicane",
+    "doudlebi"
+   ]
+  },
+  {
+   "id": "czechs",
+   "name": "Czechs of the Vltava",
+   "native": "Čechové",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 50.0,
+    "lon": 14.35
+   },
+   "years": [
+    600,
+    1100
+   ],
+   "file": "peoples/czechs.json",
+   "counts": {
+    "site": 3
+   }
+  },
+  {
+   "id": "lucane",
+   "name": "Lučané",
+   "native": "Lučané",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 50.3,
+    "lon": 13.5
+   },
+   "years": [
+    700,
+    1000
+   ],
+   "file": "peoples/lucane.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "lemuzi",
+   "name": "Lemuzi",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 50.6,
+    "lon": 13.85
+   },
+   "years": [
+    700,
+    1000
+   ],
+   "file": "peoples/lemuzi.json",
+   "counts": {}
+  },
+  {
+   "id": "litomerici",
+   "name": "Litoměřici",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 50.55,
+    "lon": 14.15
+   },
+   "years": [
+    700,
+    1000
+   ],
+   "file": "peoples/litomerici.json",
+   "counts": {}
+  },
+  {
+   "id": "decane",
+   "name": "Děčané",
+   "native": "",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 50.8,
+    "lon": 14.25
+   },
+   "years": [
+    700,
+    1000
+   ],
+   "file": "peoples/decane.json",
+   "counts": {}
+  },
+  {
+   "id": "pshovane",
+   "name": "Pšované",
+   "native": "Pšované",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 50.4,
+    "lon": 14.65
+   },
+   "years": [
+    700,
+    1000
+   ],
+   "file": "peoples/pshovane.json",
+   "counts": {}
+  },
+  {
+   "id": "charvati",
+   "name": "Croats of Bohemia",
+   "native": "Charváti",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 50.4,
+    "lon": 15.8
+   },
+   "years": [
+    700,
+    1000
+   ],
+   "file": "peoples/charvati.json",
+   "counts": {}
+  },
+  {
+   "id": "zlicane",
+   "name": "Zličané",
+   "native": "Zličané",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 49.95,
+    "lon": 15.25
+   },
+   "years": [
+    700,
+    1000
+   ],
+   "file": "peoples/zlicane.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "doudlebi",
+   "name": "Doudlebi",
+   "native": "Doudlebi",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech",
+   "centre": {
+    "lat": 48.9,
+    "lon": 14.5
+   },
+   "years": [
+    700,
+    1000
+   ],
+   "file": "peoples/doudlebi.json",
+   "counts": {}
+  },
+  {
+   "id": "moravians",
+   "name": "Moravians",
+   "native": "Moravané",
+   "family": "Slavic",
+   "branch": "West Slavic, Czech and Moravian",
+   "centre": {
+    "lat": 49.1,
+    "lon": 17.1
+   },
+   "years": [
+    600,
+    1950
+   ],
+   "file": "peoples/moravians.json",
+   "counts": {
+    "site": 3,
+    "rite": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "slovaks",
+   "name": "Slavs of Nitra and the Slovaks",
+   "native": "Slováci",
+   "family": "Slavic",
+   "branch": "West Slavic, Slovak",
+   "centre": {
+    "lat": 48.6,
+    "lon": 19.2
+   },
+   "years": [
+    600,
+    1950
+   ],
+   "file": "peoples/slovaks.json",
+   "counts": {
+    "god": 3,
+    "festival": 4
+   }
+  },
+  {
+   "id": "east-slavs",
+   "name": "East Slavs of Rus",
+   "native": "Rus",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 53.9,
+    "lon": 33.6
+   },
+   "years": [
+    800,
+    1950
+   ],
+   "file": "peoples/east-slavs.json",
+   "counts": {
+    "god": 5,
+    "rite": 5,
+    "site": 1,
+    "lore": 2
+   },
+   "covers": [
+    "polyane",
+    "drevlians",
+    "volhynians",
+    "white-croats",
+    "ulichs",
+    "tivertsi",
+    "severians",
+    "radimichs",
+    "dregovichi",
+    "polochans",
+    "krivichs",
+    "ilmen-slovenes",
+    "vyatichi",
+    "russians",
+    "pomors",
+    "belarusians",
+    "polesians",
+    "ukrainians",
+    "hutsuls",
+    "boykos",
+    "lemkos"
+   ]
+  },
+  {
+   "id": "polyane",
+   "name": "Polyane",
+   "native": "Poljane",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 50.2,
+    "lon": 30.6
+   },
+   "years": [
+    800,
+    1150
+   ],
+   "file": "peoples/polyane.json",
+   "counts": {
+    "site": 1,
+    "rite": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "drevlians",
+   "name": "Drevlians",
+   "native": "Derevljane",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 51.0,
+    "lon": 28.6
+   },
+   "years": [
+    800,
+    1150
+   ],
+   "file": "peoples/drevlians.json",
+   "counts": {
+    "rite": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "volhynians",
+   "name": "Volhynians, Dulebes and Buzhans",
+   "native": "Volynjane, Dulěbi, Bužane",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 50.8,
+    "lon": 25.2
+   },
+   "years": [
+    600,
+    1150
+   ],
+   "file": "peoples/volhynians.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "white-croats",
+   "name": "White Croats of the Carpathians",
+   "native": "Chorvati",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 49.3,
+    "lon": 24.2
+   },
+   "years": [
+    600,
+    1150
+   ],
+   "file": "peoples/white-croats.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "ulichs",
+   "name": "Ulichs",
+   "native": "Uliči",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 47.9,
+    "lon": 30.6
+   },
+   "years": [
+    800,
+    1100
+   ],
+   "file": "peoples/ulichs.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "tivertsi",
+   "name": "Tivertsi",
+   "native": "Tiverci",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 47.6,
+    "lon": 28.6
+   },
+   "years": [
+    800,
+    1100
+   ],
+   "file": "peoples/tivertsi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "severians",
+   "name": "Severians",
+   "native": "Sěvera",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 51.6,
+    "lon": 33.2
+   },
+   "years": [
+    800,
+    1150
+   ],
+   "file": "peoples/severians.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "radimichs",
+   "name": "Radimichs",
+   "native": "Radimiči",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 53.1,
+    "lon": 31.2
+   },
+   "years": [
+    800,
+    1200
+   ],
+   "file": "peoples/radimichs.json",
+   "counts": {
+    "festival": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "dregovichi",
+   "name": "Dregovichi",
+   "native": "Dregoviči",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 52.7,
+    "lon": 27.9
+   },
+   "years": [
+    800,
+    1200
+   ],
+   "file": "peoples/dregovichi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "polochans",
+   "name": "Polochans",
+   "native": "Poločane",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 55.5,
+    "lon": 28.7
+   },
+   "years": [
+    800,
+    1200
+   ],
+   "file": "peoples/polochans.json",
+   "counts": {
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "krivichs",
+   "name": "Krivichs",
+   "native": "Kriviči",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 55.2,
+    "lon": 31.8
+   },
+   "years": [
+    700,
+    1200
+   ],
+   "file": "peoples/krivichs.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "ilmen-slovenes",
+   "name": "Slovenes of Novgorod",
+   "native": "Slověne",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 58.4,
+    "lon": 31.6
+   },
+   "years": [
+    700,
+    1250
+   ],
+   "file": "peoples/ilmen-slovenes.json",
+   "counts": {
+    "site": 2,
+    "rite": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "vyatichi",
+   "name": "Vyatichi",
+   "native": "Vjatiči",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 54.4,
+    "lon": 36.6
+   },
+   "years": [
+    800,
+    1250
+   ],
+   "file": "peoples/vyatichi.json",
+   "counts": {
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "russians",
+   "name": "Russians",
+   "native": "Russkie",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 57.2,
+    "lon": 40.8
+   },
+   "years": [
+    1250,
+    1950
+   ],
+   "file": "peoples/russians.json",
+   "counts": {
+    "god": 7,
+    "festival": 4,
+    "rite": 3,
+    "site": 1,
+    "lore": 3
+   }
+  },
+  {
+   "id": "pomors",
+   "name": "Pomors and the Russian North",
+   "native": "Pomory",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 64.3,
+    "lon": 41.0
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/pomors.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "belarusians",
+   "name": "Belarusians",
+   "native": "Belarusy",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 54.1,
+    "lon": 29.4
+   },
+   "years": [
+    1250,
+    1950
+   ],
+   "file": "peoples/belarusians.json",
+   "counts": {
+    "god": 2,
+    "festival": 4,
+    "rite": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "polesians",
+   "name": "Polesians",
+   "native": "Paleshuki",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 51.95,
+    "lon": 27.0
+   },
+   "years": [
+    1250,
+    1950
+   ],
+   "file": "peoples/polesians.json",
+   "counts": {
+    "festival": 2
+   }
+  },
+  {
+   "id": "ukrainians",
+   "name": "Ukrainians",
+   "native": "Ukraintsi",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 49.2,
+    "lon": 32.6
+   },
+   "years": [
+    1250,
+    1950
+   ],
+   "file": "peoples/ukrainians.json",
+   "counts": {
+    "god": 3,
+    "festival": 4,
+    "rite": 1,
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "hutsuls",
+   "name": "Hutsuls",
+   "native": "Hutsuly",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 48.2,
+    "lon": 24.7
+   },
+   "years": [
+    1400,
+    1950
+   ],
+   "file": "peoples/hutsuls.json",
+   "counts": {
+    "god": 2,
+    "rite": 1,
+    "lore": 2
+   }
+  },
+  {
+   "id": "boykos",
+   "name": "Boykos",
+   "native": "Boiky",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 49.05,
+    "lon": 23.1
+   },
+   "years": [
+    1400,
+    1950
+   ],
+   "file": "peoples/boykos.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "lemkos",
+   "name": "Lemkos",
+   "native": "Lemky",
+   "family": "Slavic",
+   "branch": "East Slavic",
+   "centre": {
+    "lat": 49.45,
+    "lon": 21.5
+   },
+   "years": [
+    1400,
+    1950
+   ],
+   "file": "peoples/lemkos.json",
+   "counts": {}
+  },
+  {
+   "id": "south-slavs",
+   "name": "South Slavs",
+   "native": "Južni Sloveni",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 43.9,
+    "lon": 19.0
+   },
+   "years": [
+    550,
+    1950
+   ],
+   "file": "peoples/south-slavs.json",
+   "counts": {
+    "god": 3,
+    "rite": 1,
+    "lore": 1
+   },
+   "covers": [
+    "carantanians",
+    "croats",
+    "narentines",
+    "zachlumians",
+    "travunians",
+    "dukljans",
+    "bosnians",
+    "serbs",
+    "timochani",
+    "seven-tribes",
+    "severi-balkan",
+    "smolyani",
+    "strymonites",
+    "rhynchines",
+    "sagudates",
+    "draguvites",
+    "berziti",
+    "vajunites",
+    "belegezites",
+    "melingoi",
+    "ezeritai",
+    "slovenes",
+    "montenegrins",
+    "bulgarians",
+    "macedonians"
+   ]
+  },
+  {
+   "id": "carantanians",
+   "name": "Carantanians",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 46.7,
+    "lon": 14.3
+   },
+   "years": [
+    600,
+    1100
+   ],
+   "file": "peoples/carantanians.json",
+   "counts": {
+    "site": 1,
+    "rite": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "slovenes",
+   "name": "Slovenes",
+   "native": "Slovenci",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 46.1,
+    "lon": 14.8
+   },
+   "years": [
+    1100,
+    1950
+   ],
+   "file": "peoples/slovenes.json",
+   "counts": {
+    "god": 4,
+    "festival": 2,
+    "site": 1,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "croats",
+   "name": "Croats",
+   "native": "Hrvati",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 44.6,
+    "lon": 15.7
+   },
+   "years": [
+    630,
+    1950
+   ],
+   "file": "peoples/croats.json",
+   "counts": {
+    "god": 2,
+    "festival": 3,
+    "site": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "narentines",
+   "name": "Narentines",
+   "native": "Neretljani",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 43.2,
+    "lon": 17.3
+   },
+   "years": [
+    650,
+    1100
+   ],
+   "file": "peoples/narentines.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "zachlumians",
+   "name": "Zachlumians",
+   "native": "Zahumljani",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 43.05,
+    "lon": 17.95
+   },
+   "years": [
+    650,
+    1100
+   ],
+   "file": "peoples/zachlumians.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "travunians",
+   "name": "Travunians",
+   "native": "Travunjani",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 42.65,
+    "lon": 18.4
+   },
+   "years": [
+    650,
+    1100
+   ],
+   "file": "peoples/travunians.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "dukljans",
+   "name": "Dukljans",
+   "native": "Dukljani",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 42.4,
+    "lon": 19.2
+   },
+   "years": [
+    650,
+    1100
+   ],
+   "file": "peoples/dukljans.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "montenegrins",
+   "name": "Montenegrins",
+   "native": "Crnogorci",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 42.8,
+    "lon": 19.3
+   },
+   "years": [
+    1400,
+    1950
+   ],
+   "file": "peoples/montenegrins.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "bosnians",
+   "name": "Bosnians",
+   "native": "Bošnjani",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 44.2,
+    "lon": 17.9
+   },
+   "years": [
+    900,
+    1950
+   ],
+   "file": "peoples/bosnians.json",
+   "counts": {
+    "festival": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "serbs",
+   "name": "Serbs",
+   "native": "Srbi",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 43.7,
+    "lon": 20.6
+   },
+   "years": [
+    630,
+    1950
+   ],
+   "file": "peoples/serbs.json",
+   "counts": {
+    "god": 5,
+    "festival": 2,
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "timochani",
+   "name": "Timochani",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 43.9,
+    "lon": 22.3
+   },
+   "years": [
+    600,
+    900
+   ],
+   "file": "peoples/timochani.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "seven-tribes",
+   "name": "Seven Tribes of the Danube",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 43.5,
+    "lon": 25.4
+   },
+   "years": [
+    600,
+    900
+   ],
+   "file": "peoples/seven-tribes.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "severi-balkan",
+   "name": "Severi of the Balkan passes",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 43.0,
+    "lon": 27.1
+   },
+   "years": [
+    600,
+    900
+   ],
+   "file": "peoples/severi-balkan.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "bulgarians",
+   "name": "Bulgarians",
+   "native": "Bălgari",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 42.6,
+    "lon": 25.3
+   },
+   "years": [
+    900,
+    1950
+   ],
+   "file": "peoples/bulgarians.json",
+   "counts": {
+    "god": 3,
+    "festival": 5,
+    "rite": 2
+   }
+  },
+  {
+   "id": "smolyani",
+   "name": "Smolyani",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 41.6,
+    "lon": 24.6
+   },
+   "years": [
+    650,
+    1100
+   ],
+   "file": "peoples/smolyani.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "strymonites",
+   "name": "Strymonites",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 41.1,
+    "lon": 23.5
+   },
+   "years": [
+    600,
+    1000
+   ],
+   "file": "peoples/strymonites.json",
+   "counts": {}
+  },
+  {
+   "id": "rhynchines",
+   "name": "Rhynchines",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 40.7,
+    "lon": 23.6
+   },
+   "years": [
+    600,
+    900
+   ],
+   "file": "peoples/rhynchines.json",
+   "counts": {}
+  },
+  {
+   "id": "sagudates",
+   "name": "Sagudates",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 40.6,
+    "lon": 22.4
+   },
+   "years": [
+    600,
+    950
+   ],
+   "file": "peoples/sagudates.json",
+   "counts": {}
+  },
+  {
+   "id": "draguvites",
+   "name": "Draguvites",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 40.8,
+    "lon": 22.3
+   },
+   "years": [
+    600,
+    1000
+   ],
+   "file": "peoples/draguvites.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "berziti",
+   "name": "Berziti",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 41.3,
+    "lon": 21.2
+   },
+   "years": [
+    600,
+    1000
+   ],
+   "file": "peoples/berziti.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "macedonians",
+   "name": "Macedonians",
+   "native": "Makedonci",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 41.6,
+    "lon": 21.7
+   },
+   "years": [
+    1000,
+    1950
+   ],
+   "file": "peoples/macedonians.json",
+   "counts": {
+    "festival": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "vajunites",
+   "name": "Vajunites",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 39.7,
+    "lon": 20.6
+   },
+   "years": [
+    600,
+    1100
+   ],
+   "file": "peoples/vajunites.json",
+   "counts": {}
+  },
+  {
+   "id": "belegezites",
+   "name": "Belegezites",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 39.4,
+    "lon": 22.5
+   },
+   "years": [
+    600,
+    1000
+   ],
+   "file": "peoples/belegezites.json",
+   "counts": {}
+  },
+  {
+   "id": "melingoi",
+   "name": "Melingoi",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 36.95,
+    "lon": 22.35
+   },
+   "years": [
+    700,
+    1450
+   ],
+   "file": "peoples/melingoi.json",
+   "counts": {}
+  },
+  {
+   "id": "ezeritai",
+   "name": "Ezeritai",
+   "native": "",
+   "family": "Slavic",
+   "branch": "South Slavic",
+   "centre": {
+    "lat": 36.8,
+    "lon": 22.6
+   },
+   "years": [
+    700,
+    1450
+   ],
+   "file": "peoples/ezeritai.json",
+   "counts": {}
+  }
+ ],
+ "labels": [
+  {
+   "kind": "sea",
+   "name": "Mare Suebicum",
+   "modern": "Baltic Sea",
+   "lat": 55.3,
+   "lon": 16.5,
+   "years": [
+    1,
+    400
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "sea",
+   "name": "Sinus Venedicus",
+   "modern": "Gulf of Gdańsk",
+   "lat": 54.6,
+   "lon": 19.1,
+   "years": [
+    100,
+    400
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "sea",
+   "name": "Mare Barbarum",
+   "modern": "Baltic Sea",
+   "lat": 54.9,
+   "lon": 14.6,
+   "years": [
+    1000,
+    1200
+   ],
+   "source": "adam"
+  },
+  {
+   "kind": "sea",
+   "name": "Varyazhskoe more",
+   "modern": "Baltic Sea",
+   "lat": 58.6,
+   "lon": 21.0,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "sea",
+   "name": "Russkoe more",
+   "modern": "Black Sea",
+   "lat": 43.5,
+   "lon": 32.5,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "sea",
+   "name": "Pontos Euxeinos",
+   "modern": "Black Sea",
+   "lat": 42.6,
+   "lon": 30.5,
+   "years": [
+    500,
+    900
+   ],
+   "source": "procopius"
+  },
+  {
+   "kind": "sea",
+   "name": "Surozhskoe more",
+   "modern": "Sea of Azov",
+   "lat": 46.0,
+   "lon": 36.6,
+   "years": [
+    1100,
+    1500
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "Studenoe more",
+   "modern": "White Sea",
+   "lat": 65.6,
+   "lon": 38.0,
+   "years": [
+    1200,
+    1700
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "Mare Dalmaticum",
+   "modern": "Adriatic Sea",
+   "lat": 43.0,
+   "lon": 15.4,
+   "years": [
+    600,
+    1300
+   ],
+   "source": "thomasspalato"
+  },
+  {
+   "kind": "river",
+   "name": "Albis; Laba",
+   "modern": "Elbe",
+   "lat": 53.05,
+   "lon": 11.5,
+   "years": [
+    1,
+    1300
+   ],
+   "source": "thietmar"
+  },
+  {
+   "kind": "river",
+   "name": "Sala",
+   "modern": "Saale",
+   "lat": 51.4,
+   "lon": 11.95,
+   "years": [
+    600,
+    1200
+   ],
+   "source": "fredegar"
+  },
+  {
+   "kind": "river",
+   "name": "Habola",
+   "modern": "Havel",
+   "lat": 52.6,
+   "lon": 12.4,
+   "years": [
+    900,
+    1200
+   ],
+   "source": "thietmar"
+  },
+  {
+   "kind": "river",
+   "name": "Odora; Viadua",
+   "modern": "Oder",
+   "lat": 52.6,
+   "lon": 14.6,
+   "years": [
+    100,
+    1300
+   ],
+   "source": "adam"
+  },
+  {
+   "kind": "river",
+   "name": "Pene",
+   "modern": "Peene",
+   "lat": 53.9,
+   "lon": 13.3,
+   "years": [
+    1000,
+    1200
+   ],
+   "source": "adam"
+  },
+  {
+   "kind": "river",
+   "name": "Vistula; Visla",
+   "modern": "Vistula",
+   "lat": 52.6,
+   "lon": 19.5,
+   "years": [
+    1,
+    1300
+   ],
+   "source": "jordanes"
+  },
+  {
+   "kind": "river",
+   "name": "Wltawa",
+   "modern": "Vltava",
+   "lat": 49.6,
+   "lon": 14.25,
+   "years": [
+    1000,
+    1300
+   ],
+   "source": "cosmas"
+  },
+  {
+   "kind": "river",
+   "name": "Marus; Morava",
+   "modern": "Morava",
+   "lat": 48.9,
+   "lon": 17.2,
+   "years": [
+    1,
+    1300
+   ]
+  },
+  {
+   "kind": "river",
+   "name": "Danubius; Istros; Dunai",
+   "modern": "Danube",
+   "lat": 44.0,
+   "lon": 26.0,
+   "years": [
+    1,
+    1300
+   ],
+   "source": "procopius"
+  },
+  {
+   "kind": "river",
+   "name": "Danastris; Dnestr",
+   "modern": "Dniester",
+   "lat": 48.5,
+   "lon": 27.6,
+   "years": [
+    500,
+    1300
+   ],
+   "source": "jordanes"
+  },
+  {
+   "kind": "river",
+   "name": "Danapris; Dnepr; Slavutich",
+   "modern": "Dnieper",
+   "lat": 49.2,
+   "lon": 32.2,
+   "years": [
+    500,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Bug",
+   "modern": "Western Bug",
+   "lat": 51.6,
+   "lon": 23.6,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Pripet",
+   "modern": "Pripyat",
+   "lat": 52.05,
+   "lon": 27.5,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Desna",
+   "modern": "Desna",
+   "lat": 51.9,
+   "lon": 32.9,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Sozh",
+   "modern": "Sozh",
+   "lat": 53.0,
+   "lon": 31.0,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Dvina",
+   "modern": "Western Dvina (Daugava)",
+   "lat": 55.4,
+   "lon": 29.4,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Volkhov",
+   "modern": "Volkhov",
+   "lat": 59.3,
+   "lon": 31.9,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "novgorod1"
+  },
+  {
+   "kind": "river",
+   "name": "Lovot",
+   "modern": "Lovat",
+   "lat": 57.2,
+   "lon": 31.0,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Oka",
+   "modern": "Oka",
+   "lat": 54.5,
+   "lon": 37.3,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Volga; Itil",
+   "modern": "Volga",
+   "lat": 57.6,
+   "lon": 40.0,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "river",
+   "name": "Don; Tanais",
+   "modern": "Don",
+   "lat": 51.0,
+   "lon": 39.3,
+   "years": [
+    1,
+    1300
+   ],
+   "source": "igor"
+  },
+  {
+   "kind": "river",
+   "name": "Savus; Sava",
+   "modern": "Sava",
+   "lat": 45.1,
+   "lon": 17.5,
+   "years": [
+    1,
+    1300
+   ]
+  },
+  {
+   "kind": "river",
+   "name": "Dravus; Drava",
+   "modern": "Drava",
+   "lat": 46.4,
+   "lon": 16.0,
+   "years": [
+    1,
+    1300
+   ],
+   "source": "conversio"
+  },
+  {
+   "kind": "river",
+   "name": "Arenta; Neretva",
+   "modern": "Neretva",
+   "lat": 43.2,
+   "lon": 17.7,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "dai"
+  },
+  {
+   "kind": "river",
+   "name": "Strymon; Struma",
+   "modern": "Struma",
+   "lat": 41.5,
+   "lon": 23.3,
+   "years": [
+    500,
+    1300
+   ],
+   "source": "demetrius"
+  },
+  {
+   "kind": "river",
+   "name": "Axios; Vardar",
+   "modern": "Vardar",
+   "lat": 41.4,
+   "lon": 22.2,
+   "years": [
+    500,
+    1300
+   ]
+  },
+  {
+   "kind": "lake",
+   "name": "Ilmer",
+   "modern": "Lake Ilmen",
+   "lat": 58.27,
+   "lon": 31.3,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "lake",
+   "name": "Nevo",
+   "modern": "Lake Ladoga",
+   "lat": 60.6,
+   "lon": 31.6,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "lake",
+   "name": "Chudskoe ozero",
+   "modern": "Lake Peipus",
+   "lat": 58.6,
+   "lon": 27.5,
+   "years": [
+    1000,
+    1500
+   ],
+   "source": "novgorod1"
+  },
+  {
+   "kind": "lake",
+   "name": "Lacus Mursianus",
+   "modern": "uncertain; a lake or marsh near the middle Danube",
+   "lat": 45.6,
+   "lon": 18.7,
+   "years": [
+    500,
+    600
+   ],
+   "source": "jordanes"
+  },
+  {
+   "kind": "lake",
+   "name": "Tolenzsee",
+   "modern": "Tollensesee",
+   "lat": 53.5,
+   "lon": 13.2,
+   "years": [
+    1000,
+    1200
+   ],
+   "source": "thietmar"
+  },
+  {
+   "kind": "lake",
+   "name": "Gopło",
+   "modern": "Lake Gopło",
+   "lat": 52.6,
+   "lon": 18.35,
+   "years": [
+    900,
+    1300
+   ]
+  },
+  {
+   "kind": "island",
+   "name": "Rugia; Ruja; Rana",
+   "modern": "Rügen",
+   "lat": 54.4,
+   "lon": 13.4,
+   "years": [
+    1000,
+    1300
+   ],
+   "source": "helmold"
+  },
+  {
+   "kind": "island",
+   "name": "Fembre",
+   "modern": "Fehmarn",
+   "lat": 54.47,
+   "lon": 11.15,
+   "years": [
+    1000,
+    1200
+   ],
+   "source": "adam"
+  },
+  {
+   "kind": "island",
+   "name": "Julin; Jumne",
+   "modern": "Wolin",
+   "lat": 53.9,
+   "lon": 14.6,
+   "years": [
+    1000,
+    1200
+   ],
+   "source": "adam"
+  },
+  {
+   "kind": "island",
+   "name": "Khortitsa; nēsos tou Hagiou Geōrgiou",
+   "modern": "Khortytsia",
+   "lat": 47.82,
+   "lon": 35.1,
+   "years": [
+    900,
+    1200
+   ],
+   "source": "dai"
+  },
+  {
+   "kind": "island",
+   "name": "Brazza, Pharos, Kourkoura, Meleta",
+   "modern": "Brač, Hvar, Korčula, Mljet",
+   "lat": 43.1,
+   "lon": 16.9,
+   "years": [
+    900,
+    1100
+   ],
+   "source": "dai"
+  },
+  {
+   "kind": "coast",
+   "name": "Pomorze",
+   "modern": "Pomerania, 'the land by the sea'",
+   "lat": 54.2,
+   "lon": 16.0,
+   "years": [
+    1000,
+    1300
+   ],
+   "source": "gallus"
+  },
+  {
+   "kind": "coast",
+   "name": "Pagania",
+   "modern": "Makarska coast",
+   "lat": 43.3,
+   "lon": 17.0,
+   "years": [
+    800,
+    1050
+   ],
+   "source": "dai"
+  },
+  {
+   "kind": "coast",
+   "name": "Pomor'e",
+   "modern": "White Sea coast",
+   "lat": 64.4,
+   "lon": 37.5,
+   "years": [
+    1200,
+    1900
+   ]
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "archaeology": {
+  "author": "Archaeology",
+  "title": "Excavation and finds",
+  "date": "",
+  "lang": "",
+  "kind": "archaeology",
+  "note": "Excavated temples, cult places, graves and idols, named with each entry."
+ },
+ "tacitus": {
+  "author": "Tacitus",
+  "title": "Germania",
+  "date": "98 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Places the Venedi between the Peucini and the Fenni and counts them with the settled peoples."
+ },
+ "pliny": {
+  "author": "Pliny the Elder",
+  "title": "Natural History",
+  "date": "c. 77 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Names the Venedi on the Vistula."
+ },
+ "ptolemy": {
+  "author": "Claudius Ptolemy",
+  "title": "Geography",
+  "date": "c. 150 CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Calls the Venedae one of the greatest peoples of Sarmatia, along the Venedic Gulf."
+ },
+ "jordanes": {
+  "author": "Jordanes",
+  "title": "Getica",
+  "date": "c. 551",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Says the populous race of the Venethi is now called Sclaveni and Antes, and tells of the Antean king Boz."
+ },
+ "procopius": {
+  "author": "Procopius of Caesarea",
+  "title": "History of the Wars",
+  "date": "c. 550",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The first description of the religion of the Sclaveni and Antes: one god of lightning, rivers and nymphs."
+ },
+ "maurice": {
+  "author": "Emperor Maurice (attributed)",
+  "title": "Strategikon",
+  "date": "c. 600",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "A soldier's account of how the Sclaveni and Antes live, fight and keep faith."
+ },
+ "demetrius": {
+  "author": "Anonymous and Archbishop John of Thessalonica",
+  "title": "Miracles of Saint Demetrius",
+  "date": "c. 610-690",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Names the Slavic tribes that settled round Thessalonica and besieged it."
+ },
+ "fredegar": {
+  "author": "Fredegar",
+  "title": "Chronicle",
+  "date": "c. 660",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Tells of Samo's kingdom of the Wends and of Dervan, duke of the Sorbs."
+ },
+ "dai": {
+  "author": "Constantine VII Porphyrogenitus",
+  "title": "De administrando imperio",
+  "date": "c. 950",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The emperor's handbook: the Rus sacrifices on the Dnieper, the origins of Croats and Serbs, the unbaptised Pagani."
+ },
+ "geographer": {
+  "author": "The Bavarian Geographer",
+  "title": "Descriptio civitatum et regionum ad septentrionalem plagam Danubii",
+  "date": "c. 845",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A list of the Slavic tribes north of the Danube with the number of their strongholds."
+ },
+ "arfranks": {
+  "author": "Anonymous",
+  "title": "Royal Frankish Annals",
+  "date": "741-829",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Franks' dealings with Obotrites, Wilzi, Sorbs, Bohemians and Timochani."
+ },
+ "alfred": {
+  "author": "King Alfred's circle",
+  "title": "The Old English Orosius",
+  "date": "c. 890",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "A description of the peoples of the north with the Wends, Moravians and the land of the Vistula."
+ },
+ "ibnrusta": {
+  "author": "Ibn Rusta",
+  "title": "Book of Precious Gems",
+  "date": "c. 903-913",
+  "lang": "Arabic",
+  "kind": "chronicle",
+  "note": "Tells of the fire worship of the Slavs, their harvest prayer and the burning of the dead."
+ },
+ "ibnfadlan": {
+  "author": "Ahmad ibn Fadlan",
+  "title": "Risala",
+  "date": "922",
+  "lang": "Arabic",
+  "kind": "chronicle",
+  "note": "Eyewitness of the Rus merchants praying to wooden posts and burning a chieftain in his ship on the Volga."
+ },
+ "masudi": {
+  "author": "al-Mas'udi",
+  "title": "Meadows of Gold",
+  "date": "c. 947",
+  "lang": "Arabic",
+  "kind": "chronicle",
+  "note": "Describes temples of the Slavs on mountains and the tribes with their kings."
+ },
+ "ibrahim": {
+  "author": "Ibrahim ibn Ya'qub",
+  "title": "Account of the Slavic lands",
+  "date": "c. 965",
+  "lang": "Arabic",
+  "kind": "chronicle",
+  "note": "A traveller from Spain at Prague, among the Obotrites and in Mieszko's land."
+ },
+ "leodeacon": {
+  "author": "Leo the Deacon",
+  "title": "History",
+  "date": "c. 990",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Eyewitness report of the rites of Sviatoslav's men at Dorostolon in 971."
+ },
+ "widukind": {
+  "author": "Widukind of Corvey",
+  "title": "Res gestae Saxonicae",
+  "date": "c. 968-973",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Saxon wars with the Slavs east of the Elbe."
+ },
+ "thietmar": {
+  "author": "Thietmar of Merseburg",
+  "title": "Chronicon",
+  "date": "1012-1018",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A bishop on the Slavic border: the temple of Riedegost, the spring Glomuzi, Mount Ślęża and the customs of the Lutici."
+ },
+ "bruno": {
+  "author": "Bruno of Querfurt",
+  "title": "Letter to King Henry II",
+  "date": "1008",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A missionary's protest at the king's alliance with the pagan Lutici, naming Zuarasiz."
+ },
+ "adam": {
+  "author": "Adam of Bremen",
+  "title": "Gesta Hammaburgensis ecclesiae pontificum",
+  "date": "c. 1075",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Describes Rethra with its nine gates, Jumne at the Oder mouth and the peoples of the coast."
+ },
+ "helmold": {
+  "author": "Helmold of Bosau",
+  "title": "Chronica Slavorum",
+  "date": "c. 1167-1172",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A priest in Wagria: Prove's grove, Siwa, Radigast, the black god, Svantevit and the feasts of the Wends."
+ },
+ "saxo": {
+  "author": "Saxo Grammaticus",
+  "title": "Gesta Danorum",
+  "date": "c. 1200",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The fullest account of a Slavic temple: Arkona, its image, priest and harvest feast, and the gods of Charenza."
+ },
+ "knytlinga": {
+  "author": "Anonymous",
+  "title": "Knýtlinga saga",
+  "date": "c. 1250",
+  "lang": "Old Norse",
+  "kind": "later",
+  "note": "Names further gods of Rügen: Rinvit, Turupit, Puruvit, Pizamar and Tjarnaglofi."
+ },
+ "ottolives": {
+  "author": "Monk of Prüfening, Ebo and Herbord",
+  "title": "Lives of Otto of Bamberg",
+  "date": "c. 1140-1160",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The mission to Pomerania in 1124 and 1128: the temples of Szczecin, Triglav, Gerovit and the holy oak."
+ },
+ "william": {
+  "author": "William of Malmesbury",
+  "title": "Gesta regum Anglorum",
+  "date": "c. 1125",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Reports the Lutici honouring Fortune with a horn of drink."
+ },
+ "magdeburg": {
+  "author": "Archbishop Adelgot's circle",
+  "title": "The Magdeburg letter",
+  "date": "1108",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A call to arms against the pagans beyond the Elbe that names their god Pripegala."
+ },
+ "cosmas": {
+  "author": "Cosmas of Prague",
+  "title": "Chronica Boemorum",
+  "date": "c. 1119-1125",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Czech origin legends and the customs that Duke Břetislav II forbade in 1092."
+ },
+ "homiliary": {
+  "author": "Anonymous",
+  "title": "Homiliary of Opatovice",
+  "date": "12th century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Sermons from Bohemia that scold offerings at springs and trees, masks and soothsaying."
+ },
+ "christian": {
+  "author": "Christian the monk",
+  "title": "Life and Passion of Saint Wenceslas and Saint Ludmila",
+  "date": "c. 992-994",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The oldest telling of the Czech beginnings and of the heathen shrines Ludmila and Wenceslas put down."
+ },
+ "gallus": {
+  "author": "Gallus Anonymus",
+  "title": "Gesta principum Polonorum",
+  "date": "c. 1113-1116",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The first Polish chronicle: Popiel and the mice, Piast and the hair-cutting feast of his son."
+ },
+ "kadlubek": {
+  "author": "Wincenty Kadłubek",
+  "title": "Chronica Polonorum",
+  "date": "c. 1190-1208",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Tells of Krak and the dragon of Wawel and of Wanda."
+ },
+ "dlugosz": {
+  "author": "Jan Długosz",
+  "title": "Annales seu cronicae incliti regni Poloniae",
+  "date": "1455-1480",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Gives the Poles a pantheon under Roman names and describes the drowning of Marzanna."
+ },
+ "polishsynods": {
+  "author": "Polish bishops and preachers",
+  "title": "Synodal statutes and sermons (Statuta provincialia breviter, Lucas of Wielki Koźmin, the Postil of Koźmińczyk)",
+  "date": "c. 1405-1420",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Forbid the Whitsun songs that call on Lado, Yleli, Yassa and Nya."
+ },
+ "pvl": {
+  "author": "Monks of the Kyiv Caves Monastery",
+  "title": "Primary Chronicle (Tale of Bygone Years)",
+  "date": "c. 1113",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "The tribes of Rus, their customs, the oaths by Perun and Volos, Vladimir's gods and their fall."
+ },
+ "novgorod1": {
+  "author": "Anonymous",
+  "title": "Novgorod First Chronicle",
+  "date": "13th-14th century",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "The casting down of Perun at Novgorod and the wizards of 1071 and 1227."
+ },
+ "igor": {
+  "author": "Anonymous",
+  "title": "The Tale of Igor's Campaign",
+  "date": "c. 1185-1187",
+  "lang": "Old East Slavic",
+  "kind": "later",
+  "note": "A heroic poem that calls the winds Stribog's grandsons and the Rus the grandsons of Dazhbog."
+ },
+ "sermons": {
+  "author": "Anonymous churchmen of Rus'",
+  "title": "Sermons against the pagans (Sermon of a Certain Lover of Christ; Sermon of Saint Gregory on how the pagans bowed to idols; Sermon of Saint John Chrysostom)",
+  "date": "11th-14th century",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "Scold the doubly faithful who still feed Rod and the Rozhanitsy, the vily, Mokosh, Sim and Rgl, and pray to fire under the drying barn."
+ },
+ "malalas": {
+  "author": "Anonymous translator",
+  "title": "Slavic translation of John Malalas, in the Hypatian Chronicle under 1114",
+  "date": "10th-12th century",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "Glosses Hephaestus as Svarog and the Sun as his son Dazhbog."
+ },
+ "kirik": {
+  "author": "Kirik of Novgorod and Bishop Nifont",
+  "title": "Questions of Kirik",
+  "date": "c. 1130-1156",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "A priest's questions on penance that mention bread, cheese and mead set out for Rod and the Rozhanitsy."
+ },
+ "stoglav": {
+  "author": "Church council of Moscow",
+  "title": "Stoglav (The Hundred Chapters)",
+  "date": "1551",
+  "lang": "Russian",
+  "kind": "chronicle",
+  "note": "Condemns the Rusalii, the Midsummer night at the rivers and the wailing at the graves on Trinity Saturday."
+ },
+ "gustyn": {
+  "author": "Anonymous",
+  "title": "Gustyn Chronicle",
+  "date": "17th century (oldest copy 1670)",
+  "lang": "Ruthenian",
+  "kind": "later",
+  "note": "A late Ukrainian chronicle that describes Kupalo and Koliada as idols and their feasts."
+ },
+ "synopsis": {
+  "author": "Innokentii Gizel (attributed)",
+  "title": "Kievan Synopsis",
+  "date": "1674",
+  "lang": "Church Slavonic",
+  "kind": "later",
+  "note": "A learned history that adds Lado, Lel and Kupalo to the gods of Kyiv."
+ },
+ "thomasspalato": {
+  "author": "Thomas the Archdeacon",
+  "title": "Historia Salonitana",
+  "date": "c. 1266",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "The coming of the Slavs to Dalmatia as the churchmen of Split remembered it."
+ },
+ "dukljanin": {
+  "author": "The Priest of Duklja",
+  "title": "Chronicle of the Priest of Duklja",
+  "date": "12th-14th century",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "A legendary history of the South Slavic princes."
+ },
+ "conversio": {
+  "author": "Anonymous of Salzburg",
+  "title": "Conversio Bagoariorum et Carantanorum",
+  "date": "c. 870",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "How the Carantanians were baptised, and how they rose against it."
+ },
+ "freising": {
+  "author": "Anonymous",
+  "title": "Freising manuscripts",
+  "date": "c. 1000",
+  "lang": "Old Slovene",
+  "kind": "chronicle",
+  "note": "The oldest Slovene text: a confession that renounces offerings and soothsaying."
+ },
+ "schwabenspiegel": {
+  "author": "Anonymous; John of Viktring; Ottokar's Rhymed Chronicle",
+  "title": "Accounts of the installation of the dukes of Carinthia",
+  "date": "c. 1275-1340",
+  "lang": "Middle High German and Latin",
+  "kind": "chronicle",
+  "note": "Describe the peasant on the Prince's Stone who questions the new duke in Slovene."
+ },
+ "cividale": {
+  "author": "Franciscus de Clugia, inquisitor",
+  "title": "Report on the crusade to Kobarid",
+  "date": "1331",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Records the felling of a sacred tree and the stopping of a spring worshipped by the Slavs of Kobarid."
+ },
+ "zakon": {
+  "author": "Capitulary and penitential writers",
+  "title": "Frankish and Byzantine penitentials for the Slavs (Law for the People; the Zakon Sudnyj Ljudem)",
+  "date": "9th-10th century",
+  "lang": "Old Church Slavonic",
+  "kind": "chronicle",
+  "note": "Punish sacrifices and oaths in the heathen manner in Moravia and Bulgaria."
+ },
+ "presbyter": {
+  "author": "Cosmas the Priest",
+  "title": "Sermon against the Bogomils",
+  "date": "c. 970",
+  "lang": "Old Church Slavonic",
+  "kind": "chronicle",
+  "note": "Scolds the Bulgarians for games, songs, fortune-telling and Rusalii."
+ },
+ "nomocanon": {
+  "author": "Churchmen of Serbia and Bulgaria",
+  "title": "Nomocanons, penitentials and Tsar Dušan's Code",
+  "date": "13th-14th century",
+  "lang": "Church Slavonic",
+  "kind": "chronicle",
+  "note": "Forbid the Rusalii and Koleda, the digging up and burning of the dead as vampires, and the driving of clouds."
+ },
+ "chalkokondyles": {
+  "author": "Laonikos Chalkokondyles and Byzantine officials",
+  "title": "Histories; the Chronicle of Monemvasia; the Chronicle of Morea",
+  "date": "10th-15th century",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The Slavs of the Peloponnese, their tribute and their long independence on Taygetos."
+ },
+ "parum": {
+  "author": "Johann Parum Schultze",
+  "title": "Chronicle of the Wendland",
+  "date": "c. 1725-1740",
+  "lang": "German and Polabian",
+  "kind": "ethnography",
+  "note": "A village headman of the Drawehn writes down the last Polabian words and customs."
+ },
+ "hennig": {
+  "author": "Christian Hennig von Jessen",
+  "title": "Vocabularium Venedicum",
+  "date": "c. 1705",
+  "lang": "German and Polabian",
+  "kind": "ethnography",
+  "note": "A pastor's word list of the Wendland with notes on the cross tree and the crown tree."
+ },
+ "afanasyev": {
+  "author": "Aleksandr Afanasyev",
+  "title": "Russian Folk Tales; The Poetic Outlook of the Slavs on Nature",
+  "date": "1855-1869",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The great collection of Russian tales and beliefs."
+ },
+ "russianfolk": {
+  "author": "Collectors: Dal, Sakharov, Tereshchenko, Maksimov, Zelenin, the Tenishev bureau",
+  "title": "Russian folk belief and custom",
+  "date": "19th-early 20th century",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "House, bath, forest and water spirits, the feasts of the year and the unquiet dead as villagers described them."
+ },
+ "byliny": {
+  "author": "Singers of Olonets and the White Sea; collectors Rybnikov, Hilferding, Markov",
+  "title": "Byliny (Russian epic songs)",
+  "date": "collected 1860-1900",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Epic songs of Kyiv and Novgorod kept alive in the far north: Sadko, Volkh, Mikula."
+ },
+ "ukrainianfolk": {
+  "author": "Collectors: Chubynsky, Hnatiuk, Shukhevych, Kolberg",
+  "title": "Ukrainian folk belief and custom",
+  "date": "19th-early 20th century",
+  "lang": "Ukrainian",
+  "kind": "ethnography",
+  "note": "Carols, Kupalo songs, the mavky and the wizards of the Carpathians."
+ },
+ "belarusianfolk": {
+  "author": "Collectors: Shein, Romanov, Nikiforovsky, Federowski, Bahdanovich, Moszyński",
+  "title": "Belarusian and Polesian folk belief and custom",
+  "date": "19th-early 20th century",
+  "lang": "Belarusian",
+  "kind": "ethnography",
+  "note": "Dziady, the calling of spring, the Kupalle night and the rusalka's week in the most old-fashioned corner of the Slavic world."
+ },
+ "polishfolk": {
+  "author": "Oskar Kolberg, Kazimierz Moszyński and others",
+  "title": "Polish folk belief and custom (Lud; Kultura ludowa Słowian)",
+  "date": "19th-early 20th century",
+  "lang": "Polish",
+  "kind": "ethnography",
+  "note": "The demons, feasts and customs of the Polish village region by region."
+ },
+ "kashubfolk": {
+  "author": "Florian Ceynowa, Friedrich Lorentz, Aleksander Hilferding, Bernard Sychta",
+  "title": "Kashubian and Slovincian folk belief",
+  "date": "19th-20th century",
+  "lang": "Kashubian and German",
+  "kind": "ethnography",
+  "note": "The spirits and customs of the last Pomeranian Slavs."
+ },
+ "sorbfolk": {
+  "author": "Jan Arnošt Smoler, Adolf Černý, Wilibald von Schulenburg, Edmund Veckenstedt",
+  "title": "Sorbian folk belief and custom",
+  "date": "19th century",
+  "lang": "Sorbian and German",
+  "kind": "ethnography",
+  "note": "The noon lady, the water man, the dragon of plenty and the bird wedding."
+ },
+ "czechfolk": {
+  "author": "Karel Jaromír Erben, Čeněk Zíbrt, František Bartoš, Pavol Dobšinský",
+  "title": "Czech, Moravian and Slovak folk belief and custom",
+  "date": "19th century",
+  "lang": "Czech and Slovak",
+  "kind": "ethnography",
+  "note": "The carrying out of Death, the water man, the noon witch and the songs of Midsummer."
+ },
+ "vuk": {
+  "author": "Vuk Stefanović Karadžić",
+  "title": "Serbian folk songs, tales and the Serbian Dictionary",
+  "date": "1814-1852",
+  "lang": "Serbian",
+  "kind": "ethnography",
+  "note": "The songs of the vile and the customs of the Serbian year, explained word by word."
+ },
+ "southfolk": {
+  "author": "Collectors: Milićević, Čajkanović, Krauss, Kukuljević, Zečević, Schneeweis",
+  "title": "Serbian, Croatian, Bosnian and Montenegrin folk belief and custom",
+  "date": "19th-early 20th century",
+  "lang": "Serbo-Croatian and German",
+  "kind": "ethnography",
+  "note": "The slava, the Yule log, the rain maidens, the weather fighters and the returning dead."
+ },
+ "bulgarianfolk": {
+  "author": "Collectors: the Miladinov brothers, Rakovski, Marinov, Arnaudov, Shapkarev",
+  "title": "Bulgarian and Macedonian folk belief and custom",
+  "date": "19th-early 20th century",
+  "lang": "Bulgarian",
+  "kind": "ethnography",
+  "note": "The samodivi, the dragons, the masked kukeri, the fire dancers and the clay figure German."
+ },
+ "slovenefolk": {
+  "author": "Collectors: Valvasor, Trdina, Pajek, Kelemina, Trstenjak",
+  "title": "Slovene folk belief and custom",
+  "date": "1689; 19th-early 20th century",
+  "lang": "Slovene and German",
+  "kind": "ethnography",
+  "note": "Kresnik, Green George, the goldhorn and the fates."
+ },
+ "tractatus": {
+  "author": "Henry of Antwerp",
+  "title": "Tractatus de captione urbis Brandenburg",
+  "date": "c. 1180",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "How Brandenburg passed from its last Slavic prince to the margraves, with the three-headed idol on the hill."
+ },
+ "holesov": {
+  "author": "Jan of Holešov",
+  "title": "Treatise on Christmas Eve, known as Largum sero",
+  "date": "c. 1400",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A Benedictine of Břevnov explains the Czech Christmas Eve customs: the fast, the gifts, the long white loaf, the cut fruit and the carols."
+ }
+}

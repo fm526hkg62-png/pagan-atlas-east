@@ -1,0 +1,213 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "hevelli",
+  "order": 19,
+  "name": "Hevelli",
+  "native": "Stodorani",
+  "family": "Slavic",
+  "branch": "West Slavic, Polabian",
+  "centre": {
+   "lat": 52.5,
+   "lon": 12.6
+  },
+  "years": [
+   800,
+   1160
+  ],
+  "forms": [
+   "Heveldi, Hevelli (German writers, 'people of the Havel')",
+   "Stodorani (their own name; Thietmar, Cosmas)",
+   "Hehfeldi (Bavarian Geographer, with eight strongholds)"
+  ],
+  "span": "From the eighth century to the death of their last prince Pribislav-Henry in 1150 and the founding of the March of Brandenburg in 1157",
+  "lands": "The lakes and marshes of the middle Havel, from Spandau by Brandenburg to Rathenow. Havelberg, at the mouth of the river, lay in the district of their neighbours the Nieletici.",
+  "summary": "The Hevelli, who called themselves Stodorani, held the water country of the Havel. Their stronghold Brenna, on an island in the river, became Brandenburg. King Henry I took it over the ice in the winter of 928 to 929, and a bishopric followed in 948, but in 983 the people rose with the Lutici and ruled themselves again for a hundred and seventy years. On the hill above the town stood an image with three heads. Drahomíra, the mother of Saint Wenceslas of Bohemia, was a princess of the Stodorani. Their last prince, Pribislav, took the name Henry at baptism, removed the three-headed image and left his land to Albert the Bear.",
+  "witnesses": [
+   "Widukind of Corvey, Res gestae I.35, II.21 (c. 968).",
+   "Thietmar of Merseburg, Chronicon III.17, IV.29 (1012-1018).",
+   "Henry of Antwerp, Tractatus de captione urbis Brandenburg (c. 1180).",
+   "Ebo, Life of Otto of Bamberg III.3 (c. 1151-1159).",
+   "Excavations at Brandenburg and Spandau."
+  ],
+  "timeline": [
+   {
+    "when": "928-929",
+    "year": 929,
+    "text": "Henry I takes Brenna in winter."
+   },
+   {
+    "when": "948",
+    "year": 948,
+    "text": "Bishoprics are founded at Brandenburg and Havelberg."
+   },
+   {
+    "when": "983",
+    "year": 983,
+    "text": "The rising. Havelberg falls on 29 June and Brandenburg three days later."
+   },
+   {
+    "when": "1128",
+    "year": 1128,
+    "text": "Otto of Bamberg finds Havelberg decked with banners for the feast of Gerovit."
+   },
+   {
+    "when": "c. 1127-1150",
+    "year": 1140,
+    "text": "Pribislav-Henry rules at Brandenburg and puts down the three-headed image."
+   },
+   {
+    "when": "1157",
+    "year": 1157,
+    "text": "Albert the Bear takes Brandenburg for good on 11 June."
+   }
+  ],
+  "absences": {
+   "rite": "No rite of the Hevelli is described. The rites of the temples between Elbe and Oder are on the pages of the Redarians and the Rani.",
+   "lore": "No account of how the Hevelli pictured the world has come down. What the Slavs shared is on the page of the Slavs."
+  },
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      12.3,
+      53.3
+     ],
+     [
+      12.6,
+      53.15
+     ],
+     [
+      13.3,
+      53.1
+     ],
+     [
+      13.2,
+      52.2
+     ],
+     [
+      12.6,
+      52.1
+     ],
+     [
+      12.0,
+      52.3
+     ],
+     [
+      11.9,
+      52.95
+     ],
+     [
+      12.0,
+      53.25
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    900,
+    1150
+   ],
+   "recorded": "c. 1180",
+   "sources": [
+    "tractatus",
+    "ottolives"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Gieysztor 1982",
+    "Słupecki 1994"
+   ],
+   "id": "hv-triglav",
+   "name": "The three-headed god of Brandenburg",
+   "forms": [
+    "idolum tribus capitibus, Triglav (Henry of Antwerp and later Brandenburg chronicles)"
+   ],
+   "line": "An image with three heads stood on the hill above Brandenburg until the last Hevellian prince removed it.",
+   "text": "Henry of Antwerp, prior of Brandenburg, wrote about 1180 how the town came to the margraves. He tells that in the time of the heathen prince Pribislav 'an idol with three heads, held in honour by the deluded people, was worshipped as a god' there. When Pribislav had become a Christian under the name Henry he put the image away, and on the hill where it had stood, the Harlungerberg above the town, a church of Saint Mary was built that drew pilgrims for four hundred years. A later Brandenburg chronicle gives the image the name Triglav, and it is by that later tradition that the hill is called his. A god of three heads was also the chief god of Szczecin and of Wolin on the Oder, a week's journey to the north-east, so the Hevelli shared him with the Pomeranians.",
+   "links": [
+    "pm-triglav",
+    "hv-harlungerberg",
+    "sl-idols"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    900,
+    1150
+   ],
+   "recorded": "c. 1151-1159",
+   "sources": [
+    "ottolives"
+   ],
+   "scholarship": [
+    "Rosik 2020",
+    "Gieysztor 1982",
+    "Álvarez-Pedrosa 2021"
+   ],
+   "id": "hv-gerovit",
+   "name": "The feast of Gerovit at Havelberg",
+   "forms": [
+    "Gerovitus (Ebo)",
+    "Jarovit (the Slavic form)"
+   ],
+   "when": "In spring, shortly after Easter; in 1128 at the start of May",
+   "line": "In May 1128 the town of Havelberg, in the district of the Nieletici below the Hevellian land, was hung all round with banners for the feast of the god Gerovit.",
+   "text": "Otto of Bamberg set out on his second journey to Pomerania after Easter 1128 and went by way of Magdeburg and the Havel. When he came to Havelberg, Ebo writes, he found the town 'surrounded on every side with banners, celebrating the feast of a certain idol, Gerovit'. The bishop was cut to the heart and would not enter the walls. He waited before the gate, sent for the lord of the place, Wirikind, and reproached him. Wirikind answered that the people had fallen away out of hatred for Archbishop Norbert of Magdeburg, who pressed them hard, and would listen to a gentler teacher. Gerovit is the Jarovit of Wolgast, whose name holds the Slavic word for the force of spring, and the date fits the days round Saint George when the green corn is blessed across the Slavic world.",
+   "place": {
+    "name": "Havelberg",
+    "lat": 52.826,
+    "lon": 12.076,
+    "exact": true
+   },
+   "links": [
+    "pm-gerovit",
+    "sl-jarilo",
+    "sl-george"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    700,
+    1157
+   ],
+   "recorded": "c. 968; c. 1180; excavated 20th century",
+   "sources": [
+    "widukind",
+    "tractatus",
+    "archaeology: Brandenburg an der Havel, the Dominsel and the Marienberg"
+   ],
+   "scholarship": [
+    "Herrmann 1985",
+    "Słupecki 1994"
+   ],
+   "id": "hv-harlungerberg",
+   "name": "Brandenburg and the Harlungerberg",
+   "forms": [
+    "Brennaburg, Brendanburg (Widukind, Thietmar)",
+    "Harlungerberg, today the Marienberg"
+   ],
+   "line": "The island stronghold of the Stodorani on the Havel, with the hill of the three-headed god above it.",
+   "text": "Brenna stood on an island in the Havel, the later cathedral island, where excavation has found eight successive Slavic ramparts from the seventh to the twelfth century. Widukind tells how King Henry I wore the defenders down 'by hunger, iron and cold' and took it by camping on the ice in the hardest winter. A cathedral stood there from 948 to 983, and after the rising the grave of its first bishop was opened and robbed. Across the water rises the only hill for many miles, about forty metres above the river. On it stood the image with three heads, and from 1220 the great round pilgrimage church of Saint Mary, pulled down in 1722. The hill and the island faced each other as temple hill and stronghold, the same pairing as at Szczecin.",
+   "place": {
+    "name": "Brandenburg an der Havel, the Marienberg",
+    "lat": 52.417,
+    "lon": 12.548,
+    "exact": true
+   },
+   "links": [
+    "hv-triglav",
+    "pm-szczecin"
+   ]
+  }
+ ]
+}

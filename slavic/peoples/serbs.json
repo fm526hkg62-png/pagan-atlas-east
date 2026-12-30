@@ -1,0 +1,429 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "serbs",
+  "order": 85,
+  "name": "Serbs",
+  "native": "Srbi",
+  "family": "Slavic",
+  "branch": "South Slavic",
+  "centre": {
+   "lat": 43.7,
+   "lon": 20.6
+  },
+  "years": [
+   630,
+   1950
+  ],
+  "forms": [
+   "Srbi (Serbian)",
+   "Serbloi (Constantine Porphyrogenitus), Sorabi (Frankish annals, for those in Dalmatia)"
+  ],
+  "span": "From the settlement of the seventh century to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The basins of the Drina, the Lim, the Ibar and the West and Great Morava, and later north to the Danube and beyond.",
+  "summary": "Constantine Porphyrogenitus tells that the Serbs came from 'White Serbia' in the north in the time of Heraclius and were settled in the land that bears their name. They were baptised by priests from Rome and again under Basil I about 870. Their church, founded by St Sava in 1219, let much of the old household religion live under saints' names, and Vuk Karadžić, who made the first Serbian dictionary in 1818, explained each custom under its word. Every family keeps the slava, the feast of its own protector passed from father to son. The Yule log is greeted as a guest, a holy tree stands for the village church, the vila is the hero's sister by oath, and tales tell of Dabog, a tsar on earth, and of the lame Daba, in whom Veselin Čajkanović saw one lord of the world below. Čajkanović, a classicist, read these in the 1920s to 1940s as the remains of an old Serbian religion of ancestors and of one high god.",
+  "witnesses": [
+   "Constantine Porphyrogenitus, De administrando imperio 32 (c. 950).",
+   "The Nomocanon of St Sava (1219) and the Code of Stefan Dušan (1349), article 20, on the digging up of the dead.",
+   "Vuk Karadžić, Serbian Dictionary (1818, 1852); Life and Customs of the Serbian People (1867).",
+   "Milan Milićević, The Life of Serbian Peasants (1894).",
+   "Veselin Čajkanović, studies of Serbian religion and folklore (1924-1941)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 630",
+    "year": 630,
+    "text": "Serbs settle the western Balkans."
+   },
+   {
+    "when": "c. 870",
+    "year": 870,
+    "text": "The Serbs are baptised under Basil I."
+   },
+   {
+    "when": "1219",
+    "year": 1219,
+    "text": "St Sava founds the Serbian church."
+   },
+   {
+    "when": "1349",
+    "year": 1349,
+    "text": "Dušan's Code forbids burning the dead who are thought to walk."
+   },
+   {
+    "when": "1818",
+    "year": 1818,
+    "text": "Karadžić publishes the Serbian Dictionary."
+   }
+  ],
+  "absences": {
+   "rite": "The rites of the Serbian house and village are told with the feasts on this page, the slava and the Yule log, and with the holy tree among the sacred sites. The rain maiden is on the page of the South Slavs."
+  },
+  "territory": {
+   "around": 1850,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      19.5,
+      44.1
+     ],
+     [
+      19.2,
+      44.5
+     ],
+     [
+      19.3,
+      44.9
+     ],
+     [
+      18.9,
+      45.9
+     ],
+     [
+      19.5,
+      46.15
+     ],
+     [
+      20.3,
+      46.1
+     ],
+     [
+      22.0,
+      44.6
+     ],
+     [
+      22.6,
+      44.5
+     ],
+     [
+      22.4,
+      43.8
+     ],
+     [
+      22.9,
+      43.2
+     ],
+     [
+      22.4,
+      42.5
+     ],
+     [
+      20.6,
+      41.9
+     ],
+     [
+      20.0,
+      42.8
+     ],
+     [
+      19.6,
+      43.2
+     ],
+     [
+      19.0,
+      43.3
+     ],
+     [
+      19.4,
+      43.6
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "vuk",
+    "southfolk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Zečević 1981",
+    "Schneeweis 1961"
+   ],
+   "id": "sr-vila",
+   "name": "The vila",
+   "forms": [
+    "vila, bela vila; vila Ravijojla; nagorkinja, brodarica ('of the mountain', 'of the ford')"
+   ],
+   "line": "A winged maiden of the mountain and the cloud, sworn sister of heroes, who builds, heals, warns and kills.",
+   "text": "The vila of the Serbian songs lives on the high mountain, by a lake or in the cloud. She is tall and fair, in white, with hair to her heels and wings or a magic veil, and she rides a stag bridled with snakes. She is born of dew, of the mountain or of a tree. She takes heroes as sworn brothers and calls to them from the peak with warning of ambush or death. Ravijojla sang against Marko's companion Miloš, shot him for singing better, and healed him with herbs when Marko caught her. Vile build towns in the cloud, demand a toll at the ford, guard their springs and punish those who trouble the water or break their ring dance with blindness or lameness. A man who steals a vila's wings or dress can keep her as a wife until she finds them. Procopius says that the Slavs of his day honoured nymphs. The vila is their heir, and the sermons of Rus name her among the old powers.",
+   "links": [
+    "sl-rusalka",
+    "bu-samodivi",
+    "hr-vile",
+    "sk-vily",
+    "sc-lightning-god"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "vuk",
+    "southfolk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Zečević 1981",
+    "Schneeweis 1961"
+   ],
+   "id": "sr-dabog",
+   "name": "Dabog, the lame lord below",
+   "forms": [
+    "Dabog, Dajbog; Hromi Daba ('Lame Daba')"
+   ],
+   "line": "The silver tsar on earth who swallowed the souls of the dead, and the lame chief of the devils who leads the wolves.",
+   "text": "A tale from Mačva, printed in 1866, begins, 'Dabog was tsar on earth and the Lord God in heaven. They agreed that the souls of sinful people should go to Dabog and the souls of the righteous to God.' Dabog's realm grew until he was near to swallowing everything, and God sent his son, who struck him with a spear between the jaws and let the swallowed souls out. In other tellings the chief of the devils is Hromi Daba, lame Daba, who keeps the mines and silver under the earth and is the shepherd of the wolves. On an evening in November the lame wolf shares out to each of his pack the prey for the year. The name is that of Dazhbog, the giving god of Vladimir's hill and forefather of the Rus. Čajkanović held that Dabog was the high god of the pagan Serbs, giver of wealth and lord of the dead, whose traits passed to St Sava, the wolf shepherd, when he himself became a devil.",
+   "contested": "Čajkanović's picture of Dabog as the chief god of the Serbs rests on late tales and on his own reconstruction. That the name continues Dazhbog is agreed.",
+   "links": [
+    "sl-dazhbog",
+    "sl-veles",
+    "sl-other-world",
+    "sr-trojan"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "vuk",
+    "southfolk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Zečević 1981",
+    "Schneeweis 1961"
+   ],
+   "id": "sr-zduhac",
+   "name": "Zduhać and the dragon men",
+   "forms": [
+    "zduhać, stuha, vjetrovnjak (Montenegro, Herzegovina); zmajevit čovek ('dragon man'; Serbia); vedogonja"
+   ],
+   "line": "A man whose spirit leaves him in sleep to fight in the storm cloud against the weather men of another land.",
+   "text": "A zduhać is born with a caul, red or white, and in waking life is a quiet, wise and often prosperous man. When black clouds gather he grows drowsy and falls into a sleep from which he cannot be woken. His spirit goes up into the wind and fights there, with uprooted trees, beams and millstones, against the zduhaći of another region or from across the sea, who are bringing hail. The winners carry the harvest, the milk and the health of the losers' country home. He wakes tired and bruised, and some die of wounds got in the cloud. Whole tribes had known champions, and in Montenegro and Herzegovina men were named as zduhaći into the twentieth century. In eastern Serbia the defender is a zmajevit man, son of a dragon, with small wings under his arms. The dragon itself is his people's friend against the ala.",
+   "links": [
+    "ss-ala",
+    "hr-krsnik",
+    "sn-kresnik",
+    "pl-planetnik",
+    "hu-molfar",
+    "bu-zmey"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "vuk",
+    "southfolk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Zečević 1981",
+    "Schneeweis 1961"
+   ],
+   "id": "sr-vampire",
+   "name": "The vampire",
+   "forms": [
+    "vampir, lampir; vukodlak; tenac (Montenegro)"
+   ],
+   "line": "A dead person whose body does not decay and who leaves the grave at night to throttle his kin and drink their blood.",
+   "text": "A man becomes a vampire if he lived badly, died by violence or unshriven, or if a cat, a hen or a shadow passed over his body before burial. After forty days he rises, swollen and red, with his shroud over his shoulder. He comes first to his own house and to his wife, and people and cattle sicken and die. To find the grave a black stallion without a mark is led over the churchyard, and it will not step across. The body is found whole, with fresh blood at the mouth. A hawthorn stake is driven through it and it is burnt. Dušan's Code of 1349 fines the village and unfrocks the priest where 'people are taken out of graves by sorcery and burnt'. In 1725 and 1732 Austrian officers reported the opening of graves at Kisiljevo and Medveđa, and the Serbian word vampir passed into every language of Europe.",
+   "links": [
+    "sl-unquiet-dead",
+    "pl-strzyga",
+    "kb-wieszczi",
+    "ru-beregini"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "vuk",
+    "southfolk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Zečević 1981",
+    "Schneeweis 1961"
+   ],
+   "id": "sr-trojan",
+   "name": "Tsar Trojan",
+   "forms": [
+    "car Trojan; Trojanov grad ('Trojan's town', on Mount Cer and elsewhere)"
+   ],
+   "line": "A king of the night with goat's ears, or three heads, who rode out only in darkness and melted in the sun.",
+   "text": "Vuk Karadžić wrote down the tale told of the ruins on Mount Cer. Tsar Trojan lived there and rode every night to a love in Srem, for he could go out only in the dark. The sun would melt him. He started home at first cock crow. One night the husband, or the brother, filled the horses' nosebags with sand in place of oats and cut out the cocks' tongues. Trojan left late, the sun caught him on the road, he hid under a haystack, cattle scattered it, and he melted. Another tale gives him goat's ears, which his barbers must keep secret, and one says he had three heads, of which one ate people, one cattle and one fish. The Rus sermons count Trojan among the gods, and the Tale of Igor speaks of his ages and his land.",
+   "links": [
+    "ru-div",
+    "sr-dabog",
+    "hv-triglav"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "1818-1867; folk record 19th-20th century",
+   "sources": [
+    "vuk",
+    "southfolk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Schneeweis 1961",
+    "Bandić 1991"
+   ],
+   "id": "sr-slava",
+   "name": "The slava",
+   "forms": [
+    "slava, krsno ime ('the christened name'), sveti"
+   ],
+   "when": "On the day of the family's saint, most often St Nicholas, St George, St John, St Demetrius or the Archangel",
+   "line": "Each family keeps the day of its own protector with a candle, a signed loaf, boiled wheat and wine, handed down from father to son.",
+   "text": "Every Serbian house has its saint, the same for all who descend from one forefather in the male line, and families with one slava do not intermarry. On the day a tall candle is lit and burns till night. The master, who does not sit while his guests eat, stands bareheaded and serves. The slava loaf, marked with a cross and seals, is turned three times in the hands of master and priest or eldest guest, cut crosswise from below, sprinkled with red wine and broken, and each kisses it. A dish of boiled wheat with honey, the koljivo, is tasted by all. Toasts are drunk 'to the glory' and to the dead of the house. Guests come unbidden, and no one is turned away. Čajkanović held the slava to be the feast of the family's first ancestor, to whom the wheat and wine of the dead are given, and the saint to be his later name. The church counts it from St Sava.",
+   "place": {
+    "name": "Households throughout Serbia",
+    "lat": 43.9,
+    "lon": 20.7,
+    "exact": false
+   },
+   "links": [
+    "sl-ancestors",
+    "sl-offering",
+    "sl-domovoy",
+    "sr-badnjak"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "1818-1867; folk record 19th-20th century",
+   "sources": [
+    "vuk",
+    "southfolk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Schneeweis 1961",
+    "Bandić 1991"
+   ],
+   "id": "sr-badnjak",
+   "name": "The badnjak",
+   "forms": [
+    "badnjak (the log); Badnji dan (the day); položajnik, polaznik (the first guest)"
+   ],
+   "when": "24 December (6 January by the new reckoning)",
+   "line": "A young oak is felled at dawn with greeting and grain, carried in at dusk as a guest, fed and burnt, and its sparks are counted for luck.",
+   "text": "Before sunrise the master goes to the wood, and a shot is fired. He chooses a young oak, greets it, 'Good morning, badnjak, and happy Christmas Eve to you', throws wheat at it, and fells it with three strokes from the east so that it falls eastward untouched by hand. At dusk he carries it over the threshold. The mistress strews him with grain from a sieve and the household answers his greeting. The log is laid on the hearth, anointed with honey, wine and fat, and kissed. Straw is spread on the floor while the mother clucks like a hen and the children cheep. On Christmas morning the first guest, the položajnik, strikes the burning log with a poker and says, 'As many sparks, so many sheep, so much coin, so many hives, so much health.' The end of the badnjak is kept for the bees and the fruit trees. Čajkanović read the log as a spirit of the oak and of the ancestors, received, fed and burnt so that it may be born again.",
+   "place": {
+    "name": "Households throughout Serbia",
+    "lat": 44.0,
+    "lon": 20.9,
+    "exact": false
+   },
+   "links": [
+    "sl-koliada",
+    "sl-fire",
+    "hr-badnjak",
+    "bk-polaznyk",
+    "sl-perun"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "southfolk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Bandić 1991",
+    "Zečević 1981"
+   ],
+   "id": "sr-zapis",
+   "name": "The zapis, the village's holy tree",
+   "forms": [
+    "zapis, miro; zavetina, krstonoše (the village feast and the cross bearers)"
+   ],
+   "line": "A great oak with a cross cut in its bark, which stands for a church, and round which the village walks and eats on its feast day.",
+   "text": "Each village in Serbia has one or more holy trees, most often an oak, also an elm, a pear or a walnut. A cross is cut into the bark and renewed each year, and a stone table or cross may stand beneath. No one may cut it, climb it, sleep under it or take its fallen wood, and those who did are remembered for their deaths. On the village's day of prayer, between Easter and St Peter, the people walk in procession round the fields with crosses, icons and banners, stopping at each zapis. At the chief tree the priest cuts the cross afresh and pours wine in it, a loaf is broken, a lamb killed so that its blood runs on the roots, and all eat under the branches. The rite asks for rain and protection from hail. Where there was no church the zapis was the church, for weddings and for christenings too.",
+   "place": {
+    "name": "Villages of central and eastern Serbia",
+    "lat": 43.9,
+    "lon": 21.3,
+    "exact": false
+   },
+   "links": [
+    "wg-prove-grove",
+    "sl-world-tree",
+    "bo-doviste",
+    "sn-kobarid"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "1853",
+   "sources": [
+    "vuk"
+   ],
+   "scholarship": [
+    "Čajkanović 1973",
+    "Ivanov & Toporov 1974"
+   ],
+   "id": "sr-usud",
+   "name": "Usud",
+   "kind": "tale",
+   "forms": [
+    "Usud ('what is ordained')"
+   ],
+   "line": "The lord of fate lives one day in a palace and the next in a hut, and each child gets what Usud has on the day of its birth.",
+   "text": "In the tale that Vuk Karadžić printed in 1853, two brothers live together. One works and has nothing, and the other's luck spins gold for him as a maiden. The poor brother finds his own luck asleep under a bush as an old hag, and sets out to ask Usud why. He comes to a great palace where Usud sits at a feast, and at night a voice calls, 'Usud, so many souls were born today, give them what you will', and Usud throws gold coins about the room. The next day the house is smaller and the coins silver, and so on down to a hut, where Usud digs the ground with a hoe and at night throws potsherds. 'As it is with me on the day a man is born, so shall it be with him all his life. You were born on a poor night.' He advises him to take his brother's daughter Milica into his house, born on a rich one, and to call everything hers.",
+   "links": [
+    "ss-sudjenice",
+    "sc-fate",
+    "vl-fortune"
+   ]
+  }
+ ]
+}

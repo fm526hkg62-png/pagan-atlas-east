@@ -1,0 +1,132 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "tollensians",
+  "order": 15,
+  "name": "Tollensians",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Polabian",
+  "centre": {
+   "lat": 53.75,
+   "lon": 13.25
+  },
+  "years": [
+   780,
+   1170
+  ],
+  "forms": [
+   "Tholosantes, Tholenzi (Adam of Bremen, Helmold)",
+   "Dolenčane (the Slavic form restored, 'people of the valley')"
+  ],
+  "span": "From the tenth century to the Saxon and Pomeranian conquest of the twelfth century",
+  "lands": "Along the river Tollense and its lake, round today's Neubrandenburg and Altentreptow.",
+  "summary": "The Tollensians lived along the river and lake that keep their name. With the Redarians, their neighbours to the south, they formed the inner pair of the Lutici, and Helmold says that these two claimed to rule because of the great age of their stronghold and the fame of the temple in it. The temple itself lay in Redarian land, but the lake most often named in the search for it, the Tollensesee with the Lieps, is theirs. On an island in it a wooden image with two heads was found in 1969.",
+  "witnesses": [
+   "Adam of Bremen, Gesta II.21, III.22 (c. 1075).",
+   "Helmold of Bosau, Chronica Slavorum I.2, 21 (c. 1167-1172).",
+   "Excavations on the Fischerinsel (1969) and round the Lieps."
+  ],
+  "timeline": [
+   {
+    "when": "1057",
+    "year": 1057,
+    "text": "The Tollensians and Redarians fight the tribes north of the Peene."
+   },
+   {
+    "when": "11th-12th century",
+    "year": 1100,
+    "text": "The two-headed image stands on the island in the lake."
+   },
+   {
+    "when": "1969",
+    "year": 1969,
+    "text": "The image is found."
+   }
+  ],
+  "territory": {
+   "around": 1050,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      13.0,
+      53.45
+     ],
+     [
+      13.1,
+      53.62
+     ],
+     [
+      13.1,
+      53.7
+     ],
+     [
+      13.15,
+      53.71
+     ],
+     [
+      13.3,
+      53.95
+     ],
+     [
+      13.7,
+      53.9
+     ],
+     [
+      13.9,
+      53.7
+     ],
+     [
+      13.84,
+      53.4
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Tollensians is named in the sources. The gods of their kin are told on the page of the Veleti and Lutici.",
+   "festival": "No feast of the Tollensians is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "rite": "No rite of the Tollensians is described in the sources. The rites of their kin are told on the page of the Veleti and Lutici.",
+   "lore": "No old account of how the Tollensians pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1000,
+    1200
+   ],
+   "recorded": "excavated 1969",
+   "sources": [
+    "archaeology: Fischerinsel, Tollensesee"
+   ],
+   "scholarship": [
+    "Gringmuth-Dallmer & Hollnagel 1971",
+    "Słupecki 1994",
+    "Herrmann 1985"
+   ],
+   "id": "to-fischerinsel",
+   "name": "The two-headed image of the Fischerinsel",
+   "forms": [
+    "Fischerinsel, Tollensesee"
+   ],
+   "line": "An oak post carved with two bearded heads on one body, found on a small island in Lake Tollense.",
+   "text": "In 1969 excavators on the Fischerinsel, a low island at the southern end of the Tollensesee, found two wooden figures in the wet ground of a Slavic settlement of the eleventh to thirteenth centuries. The larger is an oak post 1.78 metres high. Its upper part is carved into two heads side by side on one trunk, each with a moustache, a pointed beard, deep-set eyes and a round cap. The second is a smaller figure of a woman. The double image is the only large wooden idol with more than one head that has survived from the Baltic Slavs, and it proves that the many-headed gods of Saxo and the Lives of Otto were real. It lay within a day's walk of wherever Riedegost stood. The figure is kept in the museum of Neubrandenburg.",
+   "place": {
+    "name": "Fischerinsel, Tollensesee, near Wustrow",
+    "lat": 53.448,
+    "lon": 13.178,
+    "exact": true
+   },
+   "links": [
+    "sl-idols",
+    "rd-riedegost",
+    "ra-svantevit",
+    "pm-triglav"
+   ]
+  }
+ ]
+}

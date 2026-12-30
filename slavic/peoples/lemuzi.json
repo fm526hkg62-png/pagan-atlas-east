@@ -1,0 +1,86 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "lemuzi",
+  "order": 44,
+  "name": "Lemuzi",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Czech",
+  "centre": {
+   "lat": 50.6,
+   "lon": 13.85
+  },
+  "years": [
+   700,
+   1000
+  ],
+  "forms": [
+   "Lemuzi (foundation charter of the bishopric of Prague, in a copy of 1086)"
+  ],
+  "span": "Ninth and tenth centuries",
+  "lands": "Northern Bohemia below the Ore Mountains, on the Bílina, round the stronghold of Bílina.",
+  "summary": "The Lemuzi are named in the charter that lists the bounds of the diocese of Prague. Their land lay under the Ore Mountains beside the Lučané, and its chief stronghold was Bílina. Above it rises Bořeň, a great bare rock of phonolite, and near it Milešovka, the windiest and stormiest summit of Bohemia, about which the country people told of a thunder lord. No writer describes the tribe's own worship.",
+  "witnesses": [
+   "Charter of Emperor Henry IV for the bishopric of Prague (1086).",
+   "Cosmas of Prague, Chronica Boemorum I.10."
+  ],
+  "timeline": [
+   {
+    "when": "10th century",
+    "year": 950,
+    "text": "Bílina becomes a Přemyslid stronghold."
+   },
+   {
+    "when": "1086",
+    "year": 1086,
+    "text": "The Lemuzi are named in the bounds of the diocese."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      13.3,
+      50.5
+     ],
+     [
+      13.3,
+      50.55
+     ],
+     [
+      13.49,
+      50.63
+     ],
+     [
+      13.5,
+      50.7
+     ],
+     [
+      13.9,
+      50.8
+     ],
+     [
+      14.0,
+      50.7
+     ],
+     [
+      14.1,
+      50.47
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Lemuzi is named in the sources. The gods of their kin are told on the page of the Bohemians.",
+   "festival": "No feast of the Lemuzi is described in the sources. The year of their kin is told on the page of the Bohemians.",
+   "site": "No holy place of the Lemuzi is named in the sources.",
+   "rite": "No rite of the Lemuzi is described in the sources. The rites of their kin are told on the page of the Bohemians.",
+   "lore": "No old account of how the Lemuzi pictured the world has come down. What their kin told is on the page of the Bohemians."
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,90 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "ukrani",
+  "order": 18,
+  "name": "Ukrani",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Polabian",
+  "centre": {
+   "lat": 53.3,
+   "lon": 14.0
+  },
+  "years": [
+   900,
+   1170
+  ],
+  "forms": [
+   "Ucrani, Uchri (Widukind, charters of Otto I)",
+   "Vuucri"
+  ],
+  "span": "From their first mention in 934 to the Pomeranian and Brandenburg conquest of the twelfth century",
+  "lands": "Along the river Uecker and its lakes, from Prenzlau to the Oder lagoon, the land still called the Uckermark.",
+  "summary": "The Ukrani lived along the Uecker between the Lutici and the Oder. Their name means 'those at the border'. The continuator of Regino's chronicle tells that King Henry I attacked them in 934 and made them pay tribute, and Widukind that in 954 Margrave Gero plundered their land so thoroughly that the booty amazed the Saxons. Their chief stronghold stood at Drense near Prenzlau. They took part in the rising of 983 beside the Lutici, without belonging to the league, and so lay within reach of both great temples, Riedegost a few days' walk to the west and Szczecin across the Oder. No writer tells of a god or holy place of their own.",
+  "witnesses": [
+   "The continuation of Regino's chronicle, under 934 (c. 967); Widukind of Corvey, Res gestae III.42 (c. 968).",
+   "Charters of Otto I for the bishopric of Brandenburg (948).",
+   "Excavations at Drense and Prenzlau."
+  ],
+  "timeline": [
+   {
+    "when": "934",
+    "year": 934,
+    "text": "Henry I's army subdues the Ukrani."
+   },
+   {
+    "when": "954",
+    "year": 954,
+    "text": "Margrave Gero raids their land."
+   },
+   {
+    "when": "983",
+    "year": 983,
+    "text": "The Ukrani are free again after the great rising."
+   },
+   {
+    "when": "c. 1128",
+    "year": 1128,
+    "text": "Otto of Bamberg, on his second journey, hears of the fierceness of the Ukrani, does not go to them and turns to Szczecin."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit of the Ukrani. Their neighbours' gods are on the pages of the Redarians and the Pomeranians, and what all Slavs shared is on the page of the Slavs.",
+   "festival": "No feast is recorded from the Ukrani. The year the Slavs kept is on the page of the Slavs.",
+   "site": "No holy place of the Ukrani is named. Riedegost lay to their west and Szczecin to their east.",
+   "rite": "No rite is recorded as belonging to the Ukrani. The rites of the temples of this coast are on the pages of the Redarians and the Rani.",
+   "lore": "No account of how the Ukrani pictured the world has come down. What the Slavs shared is on the page of the Slavs."
+  },
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      14.27,
+      53.75
+     ],
+     [
+      14.45,
+      53.3
+     ],
+     [
+      14.3,
+      53.0
+     ],
+     [
+      13.8,
+      53.2
+     ],
+     [
+      13.9,
+      53.7
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

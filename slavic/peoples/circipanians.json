@@ -1,0 +1,121 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "circipanians",
+  "order": 14,
+  "name": "Circipanians",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Polabian",
+  "centre": {
+   "lat": 53.9,
+   "lon": 12.85
+  },
+  "years": [
+   780,
+   1170
+  ],
+  "forms": [
+   "Circipani ('those across the Peene'; Adam of Bremen, Helmold)",
+   "Črezpěnjane (the Slavic form restored)"
+  ],
+  "span": "From the tenth century to the Saxon conquest of the 1160s",
+  "lands": "Between the Recknitz, the Trebel and the Peene, round Teterow, Malchin and Demmin.",
+  "summary": "The Circipanians lived north of the river Peene, from which they are named. In 1057 they went to war against the Redarians and Tollensians, who claimed the first place in the league because they held the temple and the oldest stronghold. The Circipanians won three battles and were only beaten when a Danish, Saxon and Obotrite host came against them, and they bought peace for fifteen thousand marks. After that they came under the Obotrite prince Gottschalk. Their chief seat was the island stronghold in the lake of Teterow, reached by a timber bridge three quarters of a kilometre long.",
+  "witnesses": [
+   "Adam of Bremen, Gesta III.22 (c. 1075).",
+   "Helmold of Bosau, Chronica Slavorum I.21, 71 (c. 1167-1172).",
+   "Excavations at Teterow (1950-1953) and Behren-Lübchin (1956-1961)."
+  ],
+  "timeline": [
+   {
+    "when": "9th century",
+    "year": 850,
+    "text": "The island stronghold of Teterow is built."
+   },
+   {
+    "when": "1057",
+    "year": 1057,
+    "text": "The war of the four tribes."
+   },
+   {
+    "when": "1114",
+    "year": 1114,
+    "text": "Three hundred Circipanian horsemen ride with the Saxons of Duke Lothar against Dumar, a prince of the Kessinians."
+   },
+   {
+    "when": "1171",
+    "year": 1171,
+    "text": "The Danes storm an island stronghold in their land, probably Teterow or Behren-Lübchin."
+   }
+  ],
+  "territory": {
+   "around": 1050,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      12.4,
+      53.7
+     ],
+     [
+      12.7,
+      53.85
+     ],
+     [
+      12.75,
+      54.3
+     ],
+     [
+      13.3,
+      53.95
+     ],
+     [
+      13.15,
+      53.7
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Circipanians is named in the sources. The gods of their kin are told on the page of the Veleti and Lutici.",
+   "festival": "No feast of the Circipanians is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "rite": "No rite of the Circipanians is described in the sources. The rites of their kin are told on the page of the Veleti and Lutici.",
+   "lore": "No old account of how the Circipanians pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    850,
+    1171
+   ],
+   "recorded": "excavated 1950-1961",
+   "sources": [
+    "archaeology: Teterow and Behren-Lübchin",
+    "helmold I.21"
+   ],
+   "scholarship": [
+    "Unverzagt & Schuldt 1963",
+    "Herrmann 1985"
+   ],
+   "id": "cp-teterow",
+   "name": "The island stronghold of Teterow",
+   "line": "A fort on an island in a lake, joined to the shore by a timber bridge 750 metres long.",
+   "text": "On the island in the Teterower See stands a rampart ten metres high round an inner fort, with a larger outer fort before it. Excavation in the 1950s followed the oak bridge that ran from the shore across open water and marsh for about 750 metres, wide enough for carts, its posts driven into the lake bed in rows. It was built in the ninth century and kept in repair into the eleventh. A second fort of the same kind at Behren-Lübchin, with a bridge 320 metres long and a gate tower, was burnt in the twelfth century, probably by the Danes in 1171, as Saxo describes the storming of such a place. These lake forts were the places of assembly of the tribe, and from Teterow the Circipanians held out against their own allies in the war over the temple.",
+   "place": {
+    "name": "Burgwallinsel, Teterower See",
+    "lat": 53.79,
+    "lon": 12.6,
+    "exact": true
+   },
+   "links": [
+    "rd-riedegost",
+    "vl-assembly",
+    "ra-svantevit"
+   ]
+  }
+ ]
+}

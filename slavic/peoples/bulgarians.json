@@ -1,0 +1,498 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "bulgarians",
+  "order": 89,
+  "name": "Bulgarians",
+  "native": "Bălgari",
+  "family": "Slavic",
+  "branch": "South Slavic",
+  "centre": {
+   "lat": 42.6,
+   "lon": 25.3
+  },
+  "years": [
+   900,
+   1950
+  ],
+  "forms": [
+   "Bălgari (Bulgarian)",
+   "Sklaboi of Bulgaria (early Greek writers, for the Slavic part of the people)"
+  ],
+  "span": "From the union of Slavs and Bulgars after 681 to the folk record of the nineteenth and twentieth centuries",
+  "lands": "From the Danube to the Rhodopes and the Aegean slope, and from the Black Sea to the Morava and Vardar watersheds.",
+  "summary": "The Bulgarians took their name from the Turkic Bulgars of Asparukh and their language and most of their custom from the Slavs of the Seven Tribes and the Severi. Boris was baptised in 864, and under his son Symeon the Slavic books were written at Preslav and Ohrid. In the tenth century the priest Cosmas scolded those who went to 'games' with gusli and song and believed in meetings and dreams. Five centuries under the Ottomans left the village to its own calendar. The Miladinov brothers printed the songs in 1861, and Dimitar Marinov described belief and custom from the 1890s. The samodivi dance on the mountain meadows, the dragon loves and guards his village, masked kukeri plough and sow in the snow, and in Strandzha the nestinari walk on embers. The religion of the Turkic Bulgars, with its sky god Tangra, belongs to another region of the Atlas.",
+  "witnesses": [
+   "Cosmas the Priest, Sermon against the Heretics (c. 970).",
+   "The Miladinov brothers, Bulgarian Folk Songs (1861).",
+   "Dimitar Marinov, Living Antiquity (1891-1894) and Folk Belief and Religious Customs (1914).",
+   "Mihail Arnaudov, Studies of Bulgarian Rites and Legends (1920-1924)."
+  ],
+  "timeline": [
+   {
+    "when": "681",
+    "year": 681,
+    "text": "The Bulgar state is founded among the Slavs south of the Danube."
+   },
+   {
+    "when": "864",
+    "year": 864,
+    "text": "Boris is baptised."
+   },
+   {
+    "when": "893",
+    "year": 893,
+    "text": "The Slavic tongue becomes that of church and state at Preslav."
+   },
+   {
+    "when": "1861",
+    "year": 1861,
+    "text": "The Miladinovs publish the folk songs."
+   },
+   {
+    "when": "1914",
+    "year": 1914,
+    "text": "Marinov's account of folk belief appears."
+   }
+  ],
+  "absences": {
+   "site": "The holy places of Bulgarian villages were springs, old trees and the chapel grounds where the yearly offering was eaten. The village of the fire dancers is named with their rite on this page.",
+   "lore": "The Bulgarians told of the earth on the ox and of the three women of fate as their neighbours did. These are on the page of the South Slavs."
+  },
+  "territory": {
+   "around": 1850,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      22.9,
+      43.85
+     ],
+     [
+      25.0,
+      43.7
+     ],
+     [
+      27.0,
+      44.1
+     ],
+     [
+      28.58,
+      43.75
+     ],
+     [
+      28.47,
+      43.37
+     ],
+     [
+      28.16,
+      43.41
+     ],
+     [
+      27.9,
+      43.2
+     ],
+     [
+      27.89,
+      42.71
+     ],
+     [
+      27.73,
+      42.71
+     ],
+     [
+      27.45,
+      42.48
+     ],
+     [
+      27.72,
+      42.41
+     ],
+     [
+      28.0,
+      42.0
+     ],
+     [
+      27.3,
+      42.0
+     ],
+     [
+      25.0,
+      41.3
+     ],
+     [
+      24.0,
+      41.5
+     ],
+     [
+      23.0,
+      41.3
+     ],
+     [
+      23.0,
+      41.75
+     ],
+     [
+      22.4,
+      42.3
+     ],
+     [
+      22.4,
+      42.5
+     ],
+     [
+      22.9,
+      43.2
+     ],
+     [
+      22.4,
+      43.8
+     ],
+     [
+      22.6,
+      44.5
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Georgieva 1985",
+    "Marinov 1914",
+    "Arnaudov 1924"
+   ],
+   "id": "bu-samodivi",
+   "name": "Samodivi",
+   "forms": [
+    "samodiva, samovila, vila; yuda (in the south-west)"
+   ],
+   "line": "Fair wild maidens of the mountains, who dance at night by lakes and springs and ride deer bridled with snakes.",
+   "text": "The samodivi live on Pirin, Rila and the Balkan range, by the high lakes and in old trees. They are tall girls in white shifts with a rainbow girdle and a veil in which their power lies. From spring to autumn they come down at night to dance on the meadows to a shepherd's pipe, and whoever plays for them must play till dawn. They ride grey stags with snakes for reins, build castles of bones, and steal a mother's milk for their own child. A shepherd who hides a samodiva's veil while she bathes may marry her, and she bears him children, but at the first chance she takes the veil, dances up the chimney and is gone. Places where they have eaten or danced strike those who step there with sickness, which is cured by leaving honey and a loaf on the spot. On Rusalia Thursday the sick sleep on a meadow of white dittany for the samodivi to heal them.",
+   "links": [
+    "sr-vila",
+    "sl-rusalka",
+    "mk-rusalii",
+    "sk-vily"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Georgieva 1985",
+    "Marinov 1914",
+    "Arnaudov 1924"
+   ],
+   "id": "bu-zmey",
+   "name": "The zmey, dragon and guardian",
+   "forms": [
+    "zmey (male), zmeitsa (female); zmey goryanin ('dragon of the mountain')"
+   ],
+   "line": "A winged man of fire who guards his village from the hail and loves a mortal girl, who pines away.",
+   "text": "The Bulgarian zmey is a carp or a snake that has lived forty years unseen and grown wings, or the son of a woman and a dragon. He looks like a handsome man with small wings under his arms and lives in a mountain cave or a hollow tree near the village, which he guards. When the lamya or the hala brings the black cloud to eat the corn he flies to meet it, and their fight is the storm. Lightning is his arrow. He falls in love with a girl of the village. She alone sees him, as a fiery streak down the chimney, and she grows pale and silent and avoids the dance. The songs give her lament to her mother, and tell of dragon weddings in golden coaches. To part them she is washed in a brew of gentian, tansy and other herbs gathered at Enyo's dawn. Heroes with great strength are dragon sons.",
+   "links": [
+    "sl-zmey",
+    "ss-ala",
+    "sr-zduhac",
+    "ua-perelesnyk",
+    "sl-thunder-myth"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Georgieva 1985",
+    "Marinov 1914",
+    "Arnaudov 1924"
+   ],
+   "id": "bu-talasam",
+   "name": "The talasam and the built-in shadow",
+   "forms": [
+    "talasăm; stopan, stiya (the house master); vgradena nevesta ('the walled-in bride')"
+   ],
+   "line": "The spirit of a person whose shadow was built into a wall, which guards the bridge or house for ever.",
+   "text": "A great building will not stand unless a life is put in it. The masons measured the shadow of the first person to pass at dawn with a thread or reed and walled the measure into the foundation. That person died within forty days and became the talasam of the place, which is seen at night as a figure, a dog or a light and keeps the building. The songs tell of three brothers building a bridge or fortress that falls each night, who agree to wall in the first wife who brings dinner. Only the youngest does not warn his own. She asks that her breast be left free to suckle her child, and milk or water runs from the stones. Each house also has its stopanin, an ancestor in the form of a snake under the threshold, to whom a black hen is offered at a yearly family feast, with blood let on the hearth.",
+   "links": [
+    "sl-domovoy",
+    "bh-hospodaricek",
+    "sl-unquiet-dead"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Marinov 1914",
+    "Arnaudov 1924",
+    "Georgieva 1985",
+    "Vakarelski 1969"
+   ],
+   "id": "bu-koledari",
+   "name": "The koledari",
+   "forms": [
+    "koledari; stanenik (their leader); survakari (at New Year)"
+   ],
+   "when": "The night of 24 to 25 December; New Year's morning for the survakari",
+   "line": "Bands of young men in decked fur caps sing through the night a set song for every member of every house.",
+   "text": "The koledari are unmarried young men who gather from St Ignatius' day to learn the songs under an older leader. On Christmas Eve at midnight they set out in bands, in their best cloaks and caps wreathed with strings of popcorn and box, carrying carved staffs. In each house they sing first of the young god born with the sun on his brow, then a song for the master, the mistress, the grown son, the marriageable girl, the child in the cradle, the shepherd and the ploughman. The leader speaks a long blessing over a ring loaf held high, heaping up a wish for every beast and field. They are given the loaf, bacon and coin. No house may be passed over. On New Year's morning children go round with a decorated cornel twig, the survachka, and strike each person on the back for health.",
+   "place": {
+    "name": "Villages throughout Bulgaria",
+    "lat": 42.7,
+    "lon": 25.3,
+    "exact": false
+   },
+   "links": [
+    "sl-koliada",
+    "ua-malanka",
+    "bu-kukeri"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Marinov 1914",
+    "Arnaudov 1924",
+    "Georgieva 1985",
+    "Vakarelski 1969"
+   ],
+   "id": "bu-kukeri",
+   "name": "The kukeri",
+   "forms": [
+    "kukeri (Thrace); startsi, babugeri, chaushi, survakari (other regions)"
+   ],
+   "when": "New Year in the west; the Sunday before Lent in Thrace",
+   "line": "Men in shaggy skins and towering masks, hung with bells, go round the village, and their king ploughs, sows and is killed and raised.",
+   "text": "The kukeri are men only. Each wears goat or sheep skins with the hair out, a belt of copper bells weighing tens of kilos, and a tall mask of wood, fur, horns, beaks and mirrors, and carries a wooden sword or a red-painted staff. With them go a 'bride' and an 'old woman' played by men, a bear and its leader, and the tsar. They enter every yard leaping so that the bells roar, and wish the house full barns. In the square the tsar is harnessed with others to a plough and drives three furrows, then walks the ground with a sieve, scattering grain and calling out a price for wheat so high that all will be rich. He is knocked down as if dead, mourned by the old woman, and gets up. The noise and the masks drive off sickness and evil, and the ploughing in the snow starts the farming year.",
+   "place": {
+    "name": "Villages of Thrace and the Pernik and Razlog districts",
+    "lat": 42.3,
+    "lon": 26.2,
+    "exact": false
+   },
+   "links": [
+    "sl-shrovetide",
+    "sn-kurent",
+    "hr-zvoncari",
+    "pl-turon"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Marinov 1914",
+    "Arnaudov 1924",
+    "Georgieva 1985",
+    "Vakarelski 1969"
+   ],
+   "id": "bu-baba-marta",
+   "name": "Baba Marta and the martenitsa",
+   "forms": [
+    "Baba Marta ('Granny March'); martenitsa"
+   ],
+   "when": "1 March",
+   "line": "On the first of March a twist of red and white thread is tied on people, lambs and fruit trees to please the moody old woman of the month.",
+   "text": "March is an old woman, sister of the two big months before her, and her temper changes like the weather, smiling one hour and storming the next. On the eve of her day the house is cleaned and a red cloth hung out so that she will laugh when she sees it. Old women stay indoors, for she likes only the young. At dawn the mistress ties a martenitsa, a cord twisted of red and white wool, round each child's wrist or neck, on the horns of the cattle, the lambs and the fruit trees. It is worn until the first stork or swallow is seen, or the first tree in blossom, and then hung on a green branch or laid under a stone, where after nine days the insects found beneath tell the year's luck. The tale of the old woman who drove her goats to the mountain too early and was frozen by March's borrowed days is told along with it.",
+   "place": {
+    "name": "Households throughout Bulgaria",
+    "lat": 42.6,
+    "lon": 25.0,
+    "exact": false
+   },
+   "links": [
+    "sl-morana",
+    "sl-george"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Marinov 1914",
+    "Arnaudov 1924",
+    "Georgieva 1985",
+    "Vakarelski 1969"
+   ],
+   "id": "bu-gergjovden",
+   "name": "Gergyovden",
+   "forms": [
+    "Gergyovden; kurban (the offering)"
+   ],
+   "when": "23 April (6 May by the new reckoning)",
+   "line": "The first lamb of the year, crowned and with a candle on its horn, is offered for the house and the flock, and its blood marks the door.",
+   "text": "St George's day opens the herding year. Before sunrise people roll in the dew and wash in it, girls swing on swings hung from green trees, and the ewes are milked for the first time through a ring loaf and a wreath. The first-born male lamb is chosen. A wreath is set on its head and a candle on its right horn, it is fed green grass and salt, and censed. The master kills it at the hearth or under a fruit tree so that the blood falls in a bowl or on the earth, and a cross of blood is drawn on the children's brows and the door post. It is roasted whole and blessed, and the whole village eats together on the green or at the chapel ground. The bones are buried in an ant hill, so that the sheep may be as many as ants. The song says that George rides round the green fields to see the corn.",
+   "place": {
+    "name": "Villages throughout Bulgaria",
+    "lat": 42.5,
+    "lon": 24.6,
+    "exact": false
+   },
+   "links": [
+    "sl-george",
+    "sl-veles",
+    "be-jurja",
+    "sl-offering"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Marinov 1914",
+    "Arnaudov 1924",
+    "Georgieva 1985",
+    "Vakarelski 1969"
+   ],
+   "id": "bu-enyovden",
+   "name": "Enyovden and Enyo's bride",
+   "forms": [
+    "Enyovden (24 June); Enyova bulya ('Enyo's bride')"
+   ],
+   "when": "24 June",
+   "line": "At midsummer dawn the sun dances, herbs are gathered at their strongest, and a small girl dressed as a bride is carried round the fields.",
+   "text": "On Enyo's morning the sun turns three times and bathes in the water, and anyone who sees it will be well all year. Whoever sees his own shadow whole at sunrise is safe, and a shadow without a head means death. Before dawn the women gather seventy-seven and a half herbs, the half for the nameless sickness, and bind them in a great wreath through which everyone crawls. A girl of four or five is dressed as a bride in a red veil with a wreath of Enyo's herb, lady's bedstraw. A grown girl carries her on her shoulders through the village, fields and springs, with the others singing, and the child waves her long sleeves and is asked what the year will bring. The evening before, each girl puts a ring or posy into a pot of 'silent water', and now the bride draws them out to verses that tell each owner's marriage.",
+   "place": {
+    "name": "Villages of eastern Bulgaria and Thrace",
+    "lat": 42.4,
+    "lon": 26.6,
+    "exact": false
+   },
+   "links": [
+    "sl-kupala",
+    "rs-svyatki",
+    "sl-sun-moon"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Arnaudov 1924",
+    "Georgieva 1985",
+    "Marinov 1914"
+   ],
+   "id": "bu-german",
+   "name": "German",
+   "forms": [
+    "German, Gherman, Kaloyan, Skaloyan"
+   ],
+   "line": "In drought the girls shape a clay man, lay him out, lament him as dead from thirst and bury him by the river.",
+   "text": "When the corn is drying the girls make a figure of clay or mud, half a metre long, a man with marked signs of manhood, and lay him on a tile or a board with flowers and a candle, his hands on his breast. One girl plays the priest and one the mother. They carry him to the river bank or a dry field in a funeral, wailing, 'German died of drought for the sake of the rain. Oh German, German, you died of drought.' He is buried with all the customs, or set on the water to float away. A funeral meal follows, and after three or forty days he may be dug up and thrown into the river. The rite is done on a fixed day in May in some regions and at need in others, and goes together with the dance of the leaf-clad Peperuda. The Russian burials of Yarilo and Kostroma have the same form.",
+   "place": {
+    "name": "Villages of northern Bulgaria and the Dobrudja",
+    "lat": 43.5,
+    "lon": 26.5,
+    "exact": false
+   },
+   "links": [
+    "ss-dodola",
+    "rs-kostroma",
+    "sl-jarilo"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "folk record 19th-20th century",
+   "sources": [
+    "bulgarianfolk"
+   ],
+   "scholarship": [
+    "Arnaudov 1924",
+    "Georgieva 1985",
+    "Marinov 1914"
+   ],
+   "id": "bu-nestinari",
+   "name": "The nestinari",
+   "forms": [
+    "nestinari, anastenaria (Greek)"
+   ],
+   "line": "On the day of Saints Constantine and Helena chosen men and women of Strandzha dance barefoot on live embers with the saints' icons.",
+   "text": "In a few villages of the Strandzha hills, above all Bulgari, the gift of fire walking runs in certain families. The nestinari have a small chapel, the konak, where the icons of the two saints, dressed in red covers with bells, and a sacred drum are kept, and a spring of their own. On 21 May by the old calendar the icons are carried to the spring, a bull or ram is killed and shared, and a great fire of several cartloads of wood is lit on the square. At dusk the embers are raked into a circle. The drum and bagpipe play the nestinari tune. A dancer, usually an older woman, grows pale, shakes, cries 'vah, vah', seizes an icon and runs on to the embers. She crosses them many times with small quick steps, unburnt, and in that state speaks prophecy to the village. The chief nestinarka is obeyed like a priest. The custom was shared by Bulgarians and Greeks of the region.",
+   "place": {
+    "name": "Bulgari, Strandzha",
+    "lat": 42.09,
+    "lon": 27.73,
+    "exact": true
+   },
+   "links": [
+    "sl-fire",
+    "sl-wizards",
+    "bu-gergjovden"
+   ]
+  }
+ ]
+}

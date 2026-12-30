@@ -1,0 +1,157 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "warnabi",
+  "order": 9,
+  "name": "Warnabi",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Polabian",
+  "centre": {
+   "lat": 53.6,
+   "lon": 12.0
+  },
+  "years": [
+   780,
+   1170
+  ],
+  "forms": [
+   "Warnabi (Adam of Bremen)",
+   "Warnavi (Helmold)"
+  ],
+  "span": "From the ninth century to the twelfth century",
+  "lands": "The upper Warnow and the lakes round Sternberg and Parchim in Mecklenburg.",
+  "summary": "The Warnabi took their name from the river Warnow and lived inland of the Reregi, among lakes and beech woods. No chronicler says anything of their worship. The ground has said a great deal. At Groß Raden near Sternberg a whole village of the ninth and tenth centuries was excavated on a tongue of land in a lake, with a temple of oak planks standing apart at its end. At Parchim a second temple of the eleventh century stood in a walled market on an island. They are among the very few Slavic temple buildings of which the timbers themselves have been found.",
+  "witnesses": [
+   "Adam of Bremen, Gesta II.21 (c. 1075); Helmold I.2.",
+   "Excavations at Groß Raden (1973-1980) and Parchim-Löddigsee (1981-1991)."
+  ],
+  "timeline": [
+   {
+    "when": "9th century",
+    "year": 850,
+    "text": "The village and temple of Groß Raden are built."
+   },
+   {
+    "when": "c. 900-1000",
+    "year": 950,
+    "text": "The village burns, and a round fort is raised on the island before it."
+   },
+   {
+    "when": "11th century",
+    "year": 1050,
+    "text": "The market and temple of Parchim stand on the Löddigsee."
+   }
+  ],
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      11.6,
+      53.3
+     ],
+     [
+      11.6,
+      53.5
+     ],
+     [
+      11.9,
+      53.8
+     ],
+     [
+      12.4,
+      53.7
+     ],
+     [
+      12.3,
+      53.3
+     ],
+     [
+      12.0,
+      53.25
+     ],
+     [
+      11.96,
+      53.3
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Warnabi is named in the sources. The gods of their kin are told on the page of the Obotrites.",
+   "festival": "No feast of the Warnabi is described in the sources. The year of their kin is told on the page of the Slavs.",
+   "rite": "No rite of the Warnabi is described in the sources. The rites of their kin are told on the page of the Obotrites.",
+   "lore": "No old account of how the Warnabi pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    850,
+    1100
+   ],
+   "recorded": "excavated 1973-1991",
+   "sources": [
+    "archaeology: Groß Raden and Parchim-Löddigsee"
+   ],
+   "scholarship": [
+    "Schuldt 1985",
+    "Słupecki 1994",
+    "Herrmann 1985"
+   ],
+   "id": "wa-gross-raden",
+   "name": "The temple of Groß Raden",
+   "line": "A hall of oak planks cut at the top into heads, standing at the end of a lake village of the ninth century.",
+   "text": "Ewald Schuldt excavated the peninsula in the Binnensee near Sternberg from 1973 to 1980. A lane of small houses of wattle and of logs led out along the tongue of land. At its far end, apart from the houses, stood a building seven metres by eleven without a hearth. Its walls were a double shell. The outer skin was of upright oak planks, each carved at the top into the outline of a head and shoulders, so that a row of figures looked outward all round. Two taller planks of the same shape flanked the door. Inside were found six horse skulls, a skull of a bull that had hung over the entrance, a clay cup and two iron spearheads. Thietmar describes the temple of Riedegost in just this way, built of timber with carved images of gods and goddesses on its outer walls. After the village burnt the worship seems to have moved to the round fort on the island. The site is now an open-air museum with the temple rebuilt.",
+   "place": {
+    "name": "Groß Raden near Sternberg, Mecklenburg",
+    "lat": 53.737,
+    "lon": 11.874,
+    "exact": true
+   },
+   "links": [
+    "rd-riedegost",
+    "sl-idols",
+    "wa-parchim",
+    "wg-starigard"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1000,
+    1100
+   ],
+   "recorded": "excavated 1973-1991",
+   "sources": [
+    "archaeology: Groß Raden and Parchim-Löddigsee"
+   ],
+   "scholarship": [
+    "Keiling 1994",
+    "Słupecki 1994"
+   ],
+   "id": "wa-parchim",
+   "name": "The temple of Parchim",
+   "forms": [
+    "Parchim-Löddigsee"
+   ],
+   "line": "A hall of the eleventh century in a walled island market, with a bridge, traders' weights and offerings.",
+   "text": "On a former island in the Löddigsee near Parchim stood a market settlement of the eleventh century, ringed by a plank wall and reached by a bridge. Among workshops and stalls, where scales, weights, silver and goods from the Rhine and from Rus were found, stood one building larger than the rest, about eleven metres by thirteen. Its plan matched Groß Raden, with an outer skin of planks round an inner hall, and it had a carefully laid floor and no hearth. A wooden figure and animal bones lay near it. Temple and market stood together here, as the writers say they did at Arkona and Szczecin, where the god's treasury took a share of every trade.",
+   "place": {
+    "name": "Löddigsee near Parchim, Mecklenburg",
+    "lat": 53.43,
+    "lon": 11.89,
+    "exact": true
+   },
+   "links": [
+    "wa-gross-raden",
+    "ra-arkona",
+    "pm-szczecin"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "milceni",
+  "order": 29,
+  "name": "Milceni and the Upper Sorbs",
+  "native": "",
+  "family": "Slavic",
+  "branch": "West Slavic, Sorbian",
+  "centre": {
+   "lat": 51.2,
+   "lon": 14.4
+  },
+  "years": [
+   800,
+   1950
+  ],
+  "forms": [
+   "Milzane (Bavarian Geographer, with thirty strongholds)",
+   "Milzeni, Milzieni (Thietmar)",
+   "Hornjoserbja (Upper Sorbs, their descendants' own name)"
+  ],
+  "span": "From the ninth century to the present Upper Sorbs",
+  "lands": "Upper Lusatia, the hill country between the Pulsnitz and the Kwisa round Bautzen, Kamenz and Löbau.",
+  "summary": "The Milceni held Upper Lusatia, a land of round hills and old ramparts with Budyšin, the German Bautzen, on a rock above the Spree at its centre. Henry I made them pay tribute in 932, and Bolesław of Poland took their country in 1002. Henry II won Bautzen back in 1004, Bolesław regained it in 1007 and kept it until his death in 1025, and his son Mieszko II lost it in 1031. Their descendants are the Upper Sorbs, who are Catholic round Kamenz and Lutheran round Bautzen and speak their language to this day. The customs and beings they share with the Lower Sorbs are on the page of the Sorbs. Above their country stand two hills that have been called since the eighteenth century by the names of a black and a white god.",
+  "witnesses": [
+   "The Bavarian Geographer (c. 845).",
+   "Thietmar of Merseburg, Chronicon V.9, VI.14-15, 34 (1012-1018).",
+   "Karl Benjamin Preusker and later antiquaries on the ramparts of Upper Lusatia (19th century)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 845",
+    "year": 845,
+    "text": "The Milzane are counted with thirty strongholds."
+   },
+   {
+    "when": "932",
+    "year": 932,
+    "text": "Henry I makes them tributary."
+   },
+   {
+    "when": "1002",
+    "year": 1002,
+    "text": "Bolesław the Brave takes Bautzen."
+   },
+   {
+    "when": "1018",
+    "year": 1018,
+    "text": "The Peace of Bautzen."
+   },
+   {
+    "when": "1706",
+    "year": 1706,
+    "text": "The New Testament is printed in Upper Sorbian."
+   }
+  ],
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      13.7,
+      51.4
+     ],
+     [
+      13.95,
+      51.4
+     ],
+     [
+      14.0,
+      51.45
+     ],
+     [
+      15.3,
+      51.4
+     ],
+     [
+      15.3,
+      51.0
+     ],
+     [
+      14.7,
+      50.85
+     ],
+     [
+      13.7,
+      50.93
+     ],
+     [
+      13.7,
+      51.15
+     ],
+     [
+      13.74,
+      51.2
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Milceni is named in the sources. The gods of their kin are told on the page of the Sorbs.",
+   "festival": "No feast of the Milceni is described in the sources. The year of their kin is told on the page of the Sorbs.",
+   "rite": "No rite of the Milceni is described in the sources. The rites of their kin are told on the page of the Slavs.",
+   "lore": "No old account of how the Milceni pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "named 18th-19th century",
+   "sources": [
+    "sorbfolk",
+    "helmold I.52"
+   ],
+   "scholarship": [
+    "Słupecki 1994",
+    "Gieysztor 1982",
+    "Černý 1898"
+   ],
+   "id": "mi-czorneboh",
+   "name": "Czorneboh and Bieleboh",
+   "forms": [
+    "Čornobóh, Bělobóh (Upper Sorbian, 'black god', 'white god')",
+    "Praschwiza (the older recorded name of the Czorneboh)"
+   ],
+   "line": "Two wooded granite hills south-east of Bautzen that bear the names of a black and a white god.",
+   "text": "The Czorneboh, 556 metres high, and the Bieleboh, 499 metres, face each other across the valley of Cunewalde. On the Czorneboh lie great weathered blocks of granite with basins worn in their tops, which the people called the devil's window, the devil's wash basin and the question stone, where a voice was said to answer those who asked from below. Sorbian tales tell of offerings made there and of the black god's power at night. The names match the 'black god' of Helmold and supply the white one he does not name, and many writers have taken the two hills for the paired sanctuaries of a dark and a bright power.",
+   "contested": "In records before the eighteenth century the Czorneboh is called Praschwiza and other names, and the two 'god' names first appear in the writings of local scholars who knew their Helmold. Most historians hold that the names are learned inventions of that time which the country people then took up. The rock basins are natural.",
+   "place": {
+    "name": "Czorneboh near Cunewalde, Upper Lusatia",
+    "lat": 51.118,
+    "lon": 14.525,
+    "exact": true
+   },
+   "links": [
+    "ob-chernobog",
+    "sb-lutki"
+   ]
+  }
+ ]
+}

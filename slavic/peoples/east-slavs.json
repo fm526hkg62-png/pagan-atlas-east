@@ -1,0 +1,546 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "east-slavs",
+  "order": 53,
+  "name": "East Slavs of Rus",
+  "native": "Rus",
+  "family": "Slavic",
+  "branch": "East Slavic",
+  "centre": {
+   "lat": 53.9,
+   "lon": 33.6
+  },
+  "years": [
+   800,
+   1950
+  ],
+  "forms": [
+   "Rus, Rusь (Old East Slavic, at first the name of the princes' Norse following, then of the land and all its people)",
+   "Rhos (Greek), ar-Rūs (Arabic), Rutheni (Latin)",
+   "Slověne, the 'Slavic tongue in Rus' (Primary Chronicle)"
+  ],
+  "span": "From the settlement of the forest zone in the sixth to eighth centuries to the folk record of the nineteenth and twentieth centuries",
+  "lands": "From the Carpathians and the Western Bug to the upper Volga and the Oka, and from Lake Ladoga to the edge of the steppe.",
+  "summary": "The monks of Kyiv who wrote the Primary Chronicle about 1113 listed the Slavic peoples of their land one by one, Polyane, Drevlians, Severians, Radimichs, Vyatichi, Krivichs, Slovenes and the rest, each 'with its own customs and the law of its fathers'. From the ninth century the house of Rurik, Norse in origin, joined them in one realm with Kyiv as its head. Its treaties with the Greeks were sworn by Perun and by Volos, god of cattle. In 980 Prince Vladimir set up six gods on the hill at Kyiv, and in 988 he had them thrown down and his people baptised in the Dnieper. Wizards still raised the north in 1071, and preachers for three centuries scolded the 'double faith' of those who fed Rod and the vily. This page holds what the chronicles, the sermons and the Tale of Igor tell of all Rus. Each tribe has its page, and the later peoples, Russians, Belarusians and Ukrainians, carry the folk record.",
+  "witnesses": [
+   "The Primary Chronicle (c. 1113), with the treaties of 907, 912, 945 and 971.",
+   "Ibn Faḍlān (922), Ibn Rusta (c. 910), al-Masʿūdī (c. 943); Constantine Porphyrogenitus (c. 950); Leo the Deacon (c. 990).",
+   "Sermons against the pagans (11th-14th century); the Questions of Kirik (c. 1140).",
+   "The Tale of Igor's Campaign (c. 1187)."
+  ],
+  "timeline": [
+   {
+    "when": "862",
+    "year": 862,
+    "text": "The chronicle's date for the calling of Rurik."
+   },
+   {
+    "when": "907",
+    "year": 907,
+    "text": "Oleg's men swear by Perun and Volos before Constantinople."
+   },
+   {
+    "when": "980",
+    "year": 980,
+    "text": "Vladimir sets up the gods at Kyiv."
+   },
+   {
+    "when": "988",
+    "year": 988,
+    "text": "The idols are cast down and Kyiv is baptised."
+   },
+   {
+    "when": "1071",
+    "year": 1071,
+    "text": "Wizards lead risings on the Volga and at Novgorod."
+   },
+   {
+    "when": "c. 1187",
+    "year": 1187,
+    "text": "The Tale of Igor's Campaign names the old gods as forefathers."
+   }
+  ],
+  "absences": {
+   "festival": "The feasts that are recorded stand on the pages of the peoples beneath this one, such as the Radimichs, the Russians and the Belarusians."
+  },
+  "territory": {
+   "around": 1000,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "covers": [
+   "polyane",
+   "drevlians",
+   "volhynians",
+   "white-croats",
+   "ulichs",
+   "tivertsi",
+   "severians",
+   "radimichs",
+   "dregovichi",
+   "polochans",
+   "krivichs",
+   "ilmen-slovenes",
+   "vyatichi",
+   "russians",
+   "pomors",
+   "belarusians",
+   "polesians",
+   "ukrainians",
+   "hutsuls",
+   "boykos",
+   "lemkos"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1300
+   ],
+   "recorded": "c. 1113",
+   "sources": [
+    "pvl under 980",
+    "sermons"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Ivanov & Toporov 1974",
+    "Vasilyev 1999"
+   ],
+   "id": "ru-vladimir-gods",
+   "name": "The gods of Vladimir",
+   "forms": [
+    "Perunъ, Khъrsъ, Dazhьbogъ, Stribogъ, Simarьglъ, Mokoshь (Primary Chronicle)"
+   ],
+   "line": "In 980 Prince Vladimir set six gods on the hill outside his hall at Kyiv, with Perun at their head.",
+   "text": "The chronicle tells under the year 980: 'Vladimir began to rule alone in Kyiv, and he set up idols on the hill outside the palace court: Perun of wood, with a head of silver and a moustache of gold, and Khors, Dazhbog and Stribog and Simargl and Mokosh. And they offered to them, calling them gods, and brought their sons and daughters, and the land of Rus and that hill were defiled with blood.' At the same time his uncle Dobrynya set Perun above the Volkhov at Novgorod. Perun the thunderer comes first, alone described. Dazhbog is the giving sun, Stribog the lord of winds, Mokosh the one goddess. Volos, by whom the treaties swear, is not on the hill, since his image stood below in the trading quarter by the river. Eight years later the same prince had them all cast down.",
+   "quotes": [
+    {
+     "src": "pvl",
+     "at": "under the year 6488 (980)",
+     "lang": "Old East Slavic",
+     "orig": "и постави кумиры на холму внѣ двора теремнаго: Перуна древяна, а главу его сребрену, а усъ златъ, и Хърса, Дажьбога, и Стрибога, и Симарьгла, и Мокошь",
+     "en": "and he set up idols on the hill outside the palace court, Perun of wood, his head of silver and his moustache of gold, and Khors, Dazhbog and Stribog and Simargl and Mokosh",
+     "checked": false
+    }
+   ],
+   "links": [
+    "sl-perun",
+    "sl-dazhbog",
+    "sl-stribog",
+    "sl-mokosh",
+    "ru-khors",
+    "ru-simargl",
+    "py-perun-hill",
+    "py-fall"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1300
+   ],
+   "recorded": "c. 1113",
+   "sources": [
+    "pvl under 980",
+    "igor",
+    "sermons"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Ivanov & Toporov 1974",
+    "Vasilyev 1999"
+   ],
+   "id": "ru-khors",
+   "name": "Khors",
+   "forms": [
+    "Khъrsъ (Primary Chronicle), Khors, Khours (sermons); 'great Khors' (Tale of Igor)"
+   ],
+   "line": "A god of the sun's bright disc, named second after Perun, whose path the werewolf prince crossed by night.",
+   "text": "Khors stands next to Perun in Vladimir's row and returns in nearly every later list of the forbidden gods. The Tale of Igor says of the sorcerer prince Vseslav that he 'judged the people as prince, ruled towns for princes, but himself ran as a wolf by night. From Kyiv he reached Tmutorokan before the cocks, and as a wolf he crossed the path of great Khors.' The path of Khors is the course of the sun, which the wolf outran by travelling in the dark. One apocryphal text calls him 'Khors the Jew' and pairs him with 'Perun the Greek' as two angels of the thunder. His name is close to the Persian word for the shining sun, khorshid, and he has long been thought to have come to Kyiv from the Iranian peoples of the steppe, the Alans and their kin, who served in the prince's following.",
+   "contested": "Because Dazhbog is also a sun god, some scholars make Khors the moon, and they point out that Vseslav in the Tale of Igor runs by night. Others keep him as the sun and take the two names for one power in two traditions. The Iranian origin of the name, long accepted, is now questioned by several linguists.",
+   "links": [
+    "ru-vladimir-gods",
+    "sl-dazhbog",
+    "pc-vseslav",
+    "sl-sun-moon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1300
+   ],
+   "recorded": "c. 1113",
+   "sources": [
+    "pvl under 980",
+    "sermons"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Ivanov & Toporov 1974",
+    "Vasilyev 1999"
+   ],
+   "id": "ru-simargl",
+   "name": "Simargl",
+   "forms": [
+    "Simarьglъ (Primary Chronicle); Simъ and Rьglъ (sermons, as two gods)"
+   ],
+   "line": "A god of Vladimir's hill, taken to be a winged hound that guards seed and shoots.",
+   "text": "Simargl is the fifth god of the chronicle's list, and the Sermon of a Lover of Christ scolds those who 'believe in Perun and Khors and Sim and Rgl and Mokosh and the vily'. Nothing more is said of him in writing. The name matches that of the Simurgh, the dog-headed bird of Iranian story, called Saena-meregha in the Avesta, which nests in the tree of all seeds and scatters them over the earth. Boris Rybakov pointed to the winged hounds with tails that turn to leaves on the silver bracelets worn by women of Rus in the twelfth and thirteenth centuries, beside dancers with long sleeves and players of the gusli, and held them to be this god, a keeper of the young crops honoured in the Rusalia dances.",
+   "contested": "The sermons split the name in two, and some read Sim and Rgl as separate gods or as one seven-headed figure. The Iranian reading is the one most widely held.",
+   "links": [
+    "ru-vladimir-gods",
+    "sl-rusalia",
+    "sl-world-tree"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1300
+   ],
+   "recorded": "11th-14th century",
+   "sources": [
+    "sermons"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Ivanov & Toporov 1974",
+    "Vasilyev 1999"
+   ],
+   "id": "ru-beregini",
+   "name": "The upyri and the beregini",
+   "forms": [
+    "upiremъ i bereginjamъ (Sermon of St Gregory)"
+   ],
+   "line": "The oldest powers of all, to whom the Slavs made offerings before they knew Rod or Perun.",
+   "text": "The Sermon of St Gregory, reworked in Rus in the twelfth century, gives a history of Slavic belief in three ages. 'Before that they laid offerings to the upyri and the beregini. Then they began to set the table for Rod and the Rozhanitsy. Then for Perun their god.' Even now, it adds, in the borderlands they pray to him and to Khors and Mokosh and the vily, 'and they do it in secret'. The upyri are the harmful dead, the word that became 'vampire'. The beregini take their name either from bereg, a river bank, or from the verb for guarding, and are thought to be the women of the waters, the later rusalki, or guardian spirits. The Sermon of St John Chrysostom counts 'thrice nine sisters' of them. The passage is the only native attempt to set the old powers in order of age.",
+   "links": [
+    "sl-unquiet-dead",
+    "sl-rusalka",
+    "sl-rod"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1300
+   ],
+   "recorded": "11th-14th century",
+   "sources": [
+    "sermons"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Ivanov & Toporov 1974",
+    "Vasilyev 1999"
+   ],
+   "id": "ru-pereplut",
+   "name": "Pereplut",
+   "forms": [
+    "Pereplutъ (Sermon of St John Chrysostom, Sermon of St Gregory)"
+   ],
+   "line": "A power to whom people drank from horns while turning in a dance.",
+   "text": "The sermons name him in the list of those still honoured: 'They believe in Stribog, Dazhbog and Pereplut, and drink to him turning round, out of horns.' Nothing else is recorded. The drinking from horns in a whirling dance belongs to the feasts of abundance, and Rybakov joined Pereplut to Simargl as a god of plants and roots. Others have heard in the name the verb for sailing across and made him a helper of seafarers, or compared the Lithuanian and Prussian spirits of plenty. The horn held up for drink is the sign of the harvest god on the stone of Zbruch and in Saxo's Arkona, and the Sermon shows the same rite alive in Rus two centuries after the baptism.",
+   "links": [
+    "ru-simargl",
+    "ra-harvest-feast",
+    "wc-zbruch"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    850,
+    1100
+   ],
+   "recorded": "c. 1113",
+   "sources": [
+    "pvl"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Franklin & Shepard 1996"
+   ],
+   "id": "ru-oaths",
+   "name": "The oaths by Perun and Volos",
+   "forms": [
+    "rota (the oath)"
+   ],
+   "line": "The Rus sealed their treaties with the Greeks by laying down their weapons and swearing by Perun and by Volos, god of cattle.",
+   "text": "In 907, the chronicle says, the emperors kissed the cross, 'and Oleg and his men were brought to the oath by the Rus law: they swore by their weapons and by Perun their god and by Volos the god of cattle, and confirmed the peace.' In 945 Igor went up the hill where Perun stood, 'and they laid down their weapons and shields and gold', while the Christians among them swore in the church of Elijah. The treaty adds the curse on whoever breaks it: 'May they have no help from God nor from Perun, may their own shields not protect them, may they be cut down by their own swords and arrows, and be slaves in this age and the age to come.' In 971 Svyatoslav's men swore to be 'golden as gold', that is, yellow with sickness, if they failed. The two gods divide the oath, one for the arms of the prince's men and one for the wealth of the whole land.",
+   "quotes": [
+    {
+     "src": "pvl",
+     "at": "under the year 6415 (907)",
+     "lang": "Old East Slavic",
+     "orig": "кляшася оружьемъ своимъ, и Перуномъ, богомъ своимъ, и Волосомъ, скотьемъ богомъ, и утвердиша миръ",
+     "en": "they swore by their weapons and by Perun their god and by Volos the god of cattle, and confirmed the peace",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "Kyiv, the hill of Perun, and before the walls of Constantinople",
+    "lat": 50.458,
+    "lon": 30.517,
+    "exact": false
+   },
+   "links": [
+    "sl-perun",
+    "sl-veles",
+    "py-perun-hill",
+    "mo-zakon"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    850,
+    1100
+   ],
+   "recorded": "c. 1113",
+   "sources": [
+    "pvl"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Franklin & Shepard 1996"
+   ],
+   "id": "ru-volkhvy",
+   "name": "The wizards of 1071",
+   "forms": [
+    "vъlsvi, volkhvy (Old East Slavic)"
+   ],
+   "line": "In a year of hunger two wizards from Yaroslavl led three hundred people up the Volga, and another raised Novgorod against its bishop.",
+   "text": "The chronicle tells, from the mouth of the tax gatherer Yan Vyshatich, that in a famine two wizards rose at Yaroslavl and went along the Volga and the Sheksna, saying, 'We know who holds the plenty.' In each place they named the best women, cut behind their shoulders and drew out grain, fish or furs, and killed many. Yan seized them at Beloozero and asked how man was made. 'God was washing in the bath and sweated, wiped himself with a wisp of straw and threw it from heaven to earth. And Satan disputed with God who should make man from it. The devil made man, and God put the soul in him. So when a man dies the body goes to the earth and the soul to God.' Their gods, they said, 'sit in the abyss'. At Novgorod in the same years a wizard promised to walk across the Volkhov, and all the people stood with him and only the prince's men with the bishop, until Prince Gleb cut him down with an axe under his cloak.",
+   "place": {
+    "name": "Beloozero, and the Volga from Yaroslavl",
+    "lat": 60.03,
+    "lon": 37.79,
+    "exact": false
+   },
+   "links": [
+    "sl-wizards",
+    "sl-earth-diver",
+    "ns-volkhv",
+    "rs-bannik"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    850,
+    1100
+   ],
+   "recorded": "c. 1113",
+   "sources": [
+    "pvl"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Franklin & Shepard 1996"
+   ],
+   "id": "ru-oleg",
+   "name": "The death of Oleg",
+   "forms": [
+    "Olьgъ Věščii ('Oleg the Seer')"
+   ],
+   "line": "Wizards foretold that the prince would die by his favourite horse, and years later a snake came out of its skull.",
+   "text": "Oleg asked the wizards and soothsayers how he would die. One told him, 'Prince, the horse you love and ride, from it you shall die.' He ordered that the horse be fed and never brought before him. In the fifth year after his return from the Greeks he remembered it and learnt that it was dead. He laughed at the soothsayer, rode to where the bare bones and skull lay, and set his foot on the skull, saying, 'Am I to die from this?' A snake came out of the skull and bit his foot, and he sickened and died. 'All the people wept with great weeping and carried him and buried him on the hill called Shchekovitsa. His mound is there to this day.' The chronicler grants that the pagan seers spoke true. The same death is told of the Norse hero Örvar-Odd, which shows the tale shared between the Norse and Slavic halves of early Rus.",
+   "place": {
+    "name": "Shchekavytsia hill, Kyiv",
+    "lat": 50.472,
+    "lon": 30.502,
+    "exact": true
+   },
+   "links": [
+    "sl-wizards",
+    "ra-horse-oracle",
+    "py-founders"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    850,
+    1000
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan",
+    "ibnrusta"
+   ],
+   "scholarship": [
+    "Montgomery 2000",
+    "Franklin & Shepard 1996"
+   ],
+   "id": "ru-ship-funeral",
+   "name": "The burning of a chief on the Volga",
+   "forms": [
+    "ar-Rūsiyya (Ibn Faḍlān)"
+   ],
+   "line": "An Arab envoy watched the Rus burn a chief in his ship with a slave girl who chose to follow him.",
+   "text": "In 922 Aḥmad ibn Faḍlān saw the funeral of a chief of the Rus traders at Bulghar on the Volga. The dead man lay ten days in a temporary grave while clothes were sewn and a third of his goods went on drink. His ship was drawn up on a frame of wood. An old woman called the Angel of Death laid him on a couch of Greek brocade in a tent on the deck, with food, weapons, a dog, two horses, two cows, a cock and a hen. A slave girl who had offered to die with him was lifted three times over a frame like a door and said, 'I see my father and mother. I see my master sitting in the garden, and the garden is green and fair.' She was killed beside him, and his nearest kinsman, walking backward and naked, lit the pyre. A mound was raised with a birch post bearing his name. A Rus said to the envoy, 'You Arabs are fools. We burn him in a moment and he enters the garden at once.'",
+   "contested": "The Rus of Ibn Faḍlān were for the most part Norse in speech and custom at that date, and the rite is close to ship burnings in Scandinavia. The Slavic tribes under their rule burnt their dead as well, and Ibn Rusta tells of the wife who goes with her husband among the Slavs.",
+   "place": {
+    "name": "Bulghar on the Volga",
+    "lat": 54.98,
+    "lon": 49.05,
+    "exact": false
+   },
+   "links": [
+    "no-funeral",
+    "sl-funeral",
+    "sc-wives",
+    "vy-funeral"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    900,
+    1000
+   ],
+   "recorded": "c. 990",
+   "sources": [
+    "leodeacon IX.6-8"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Gieysztor 1982",
+    "Franklin & Shepard 1996"
+   ],
+   "id": "ru-dorostolon",
+   "name": "The rites of Svyatoslav's men at Dorostolon",
+   "forms": [
+    "Tauroskythai (Leo the Deacon's name for the Rus)"
+   ],
+   "line": "Besieged on the Danube in 971, the Rus burnt their dead by moonlight and drowned infants and cocks in the river.",
+   "text": "Leo the Deacon, who lived through the war, writes of the night after a battle before Dorostolon: 'When night fell and the full circle of the moon shone, they came out on the plain and sought their dead. They heaped them before the wall, lit many fires and burnt them, and slaughtered over them, after the custom of their fathers, many captives, men and women. Making offerings for the dead, they drowned sucking infants and cocks in the Danube, plunging them into the current of the river.' He adds that these people never give themselves up alive, but drive their swords into their own bodies, since they believe that those killed by an enemy serve their killers in the other world. Their prince Svyatoslav had refused baptism, saying his men would laugh at him.",
+   "place": {
+    "name": "Dorostolon (Silistra) on the Danube",
+    "lat": 44.117,
+    "lon": 27.26,
+    "exact": true
+   },
+   "links": [
+    "sl-funeral",
+    "ru-khortytsia",
+    "ru-ship-funeral"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    850,
+    1000
+   ],
+   "recorded": "c. 950",
+   "sources": [
+    "dai chapter 9"
+   ],
+   "scholarship": [
+    "Mansikka 1922",
+    "Franklin & Shepard 1996",
+    "Rusanova & Timoshchuk 1993"
+   ],
+   "id": "ru-khortytsia",
+   "name": "The oak on the island of St George",
+   "forms": [
+    "nēsos tou Hagiou Geōrgiou (Constantine Porphyrogenitus)",
+    "Khortytsia (the island today)"
+   ],
+   "line": "Below the Dnieper rapids the Rus gave thanks at a huge oak, with live cocks, bread and a ring of arrows.",
+   "text": "The emperor Constantine describes the yearly voyage of the Rus from Kyiv to Constantinople. After the seven rapids of the Dnieper, where the boats were carried past the Pechenegs, 'they reach the island called St George, and on this island they perform their sacrifices, because a gigantic oak stands there. They sacrifice live cocks. They fix arrows in a circle, and others lay bread and meat, or whatever each has, as their custom is. They also cast lots for the cocks, whether to slaughter them, or eat them, or let them live.' The island is Khortytsia at Zaporizhzhia. An oak of great age, with nine boar jaws set into its trunk, was raised from the bed of the Dnieper near the mouth of the Desna in 1975, and another with four jaws from the Desna in 1909, both from the same centuries.",
+   "place": {
+    "name": "Khortytsia island, Zaporizhzhia",
+    "lat": 47.82,
+    "lon": 35.1,
+    "exact": true
+   },
+   "links": [
+    "sl-perun",
+    "ru-dorostolon",
+    "wg-prove-grove"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    900,
+    1200
+   ],
+   "recorded": "c. 1187",
+   "sources": [
+    "igor"
+   ],
+   "scholarship": [
+    "Jakobson 1985",
+    "Gieysztor 1982",
+    "Likhachev 1950"
+   ],
+   "id": "ru-boyan",
+   "name": "The gods as forefathers in the Tale of Igor",
+   "kind": "cosmos",
+   "forms": [
+    "Velesovъ vъnuče, Dazhьbozhь vъnukъ, Stribozhi vъnutsi"
+   ],
+   "line": "A poem of about 1187 calls the singer Veles's grandson, the winds Stribog's grandsons and the people the grandsons of Dazhbog.",
+   "text": "The Tale of Igor's Campaign tells of a raid on the steppe Polovtsy in 1185 that ended in defeat. Its poet looks back to the old singer Boyan, 'the seer', whose thought ran 'as a grey wolf over the ground, as an eagle under the clouds', and calls him 'grandson of Veles'. The winds that blow arrows against Igor's men are 'Stribog's grandsons'. When the princes quarrel, 'the life of Dazhbog's grandson perished', and 'Wrong rose among the forces of Dazhbog's grandson'. Two centuries after the baptism the gods are neither served nor cursed here. They are the ancestors, Veles of poets, Stribog of winds, Dazhbog of the whole people of Rus. Igor's wife Yaroslavna, on the wall of Putivl, calls on the Wind, the Dnieper and 'the bright and thrice-bright Sun' in the form of the old prayers.",
+   "links": [
+    "sl-veles",
+    "sl-stribog",
+    "sl-dazhbog",
+    "ru-div",
+    "pc-vseslav"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    900,
+    1200
+   ],
+   "recorded": "c. 1187",
+   "sources": [
+    "igor"
+   ],
+   "scholarship": [
+    "Jakobson 1985",
+    "Gieysztor 1982",
+    "Likhachev 1950"
+   ],
+   "id": "ru-div",
+   "name": "Div and Troyan",
+   "kind": "tale",
+   "forms": [
+    "Divъ; Trojanь; Karna i Zhlja; Obida ('Wrong')"
+   ],
+   "line": "The Tale of Igor's beings of omen, the bird that cries from the tree top, the ages of Troyan, and the maiden Wrong with swan wings.",
+   "text": "When Igor rides out under an eclipsed sun, 'Div cries from the top of the tree, bids the unknown land listen', and when the host falls, 'Div has thrown himself upon the earth'. He is a being of ill omen in bird form, with a name from the old word for a sky power that also gives the divy of the Balkans. Troyan appears four times. Boyan ranged 'along the path of Troyan', there were 'the ages of Troyan', the Rus land is 'the land of Troyan', and Vseslav cast his lot 'in the seventh age of Troyan'. Sermons list Troyan among the gods with Khors, Veles and Perun, and a Serbian tale knows a night demon Tsar Trojan with goat's ears, whom the sun melts. With them walk Karna and Zhlya, the wailing and the grief that run over the land with fire in a horn, and Wrong, who 'rose as a maiden and splashed her swan wings on the blue sea by the Don'.",
+   "contested": "Troyan is read by some as the emperor Trajan, whose roads and walls bear his name across the lower Danube, remembered as a being of the old time. The sermon lists show that he was counted among gods in Rus.",
+   "links": [
+    "ru-boyan",
+    "sl-unquiet-dead",
+    "sr-trojan"
+   ]
+  }
+ ]
+}

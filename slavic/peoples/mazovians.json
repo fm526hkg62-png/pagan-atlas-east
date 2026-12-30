@@ -1,0 +1,238 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "mazovians",
+  "order": 34,
+  "name": "Mazovians",
+  "native": "Mazowszanie",
+  "family": "Slavic",
+  "branch": "West Slavic, Lechitic",
+  "centre": {
+   "lat": 52.7,
+   "lon": 20.9
+  },
+  "years": [
+   800,
+   1950
+  ],
+  "forms": [
+   "Mazowszanie (Polish)",
+   "Mazovite (Gallus), Mazovshane (Rus Primary Chronicle)"
+  ],
+  "span": "From the ninth century to the Mazovian folk record of the nineteenth century",
+  "lands": "The middle Vistula, the lower Bug and Narew, round Płock, Czersk and Ciechanów.",
+  "summary": "Mazovia is the wooded lowland on both banks of the middle Vistula, on the border of the Prussians and Yotvingians. It came under the Piasts in the tenth century and was the last Polish land to take the new faith in earnest. When the rising of 1038 swept Poland, the cup-bearer Miecław made himself its ruler, and Gallus says that those who fled the pagans' ruin crossed the Vistula to him. In 1047 he fell in battle. At Płock, on the high bank, a mound with an altar stone and a fire place was found under the later cathedral hill. The forest people of the Kurpie on the Narew kept old customs into the twentieth century.",
+  "witnesses": [
+   "Gallus Anonymus, Gesta I.19-21 (c. 1115).",
+   "Excavations on Tum Hill, Płock.",
+   "Oskar Kolberg, Mazowsze (1885-1890)."
+  ],
+  "timeline": [
+   {
+    "when": "1038",
+    "year": 1038,
+    "text": "Miecław rules Mazovia apart from the Piasts."
+   },
+   {
+    "when": "1047",
+    "year": 1047,
+    "text": "Casimir the Restorer defeats Miecław."
+   },
+   {
+    "when": "1075",
+    "year": 1075,
+    "text": "A bishopric is founded at Płock."
+   }
+  ],
+  "territory": {
+   "around": 1050,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      18.9,
+      51.6
+     ],
+     [
+      18.9,
+      51.8
+     ],
+     [
+      19.1,
+      51.81
+     ],
+     [
+      19.1,
+      52.2
+     ],
+     [
+      19.3,
+      52.21
+     ],
+     [
+      19.42,
+      52.98
+     ],
+     [
+      19.3,
+      53.0
+     ],
+     [
+      19.29,
+      53.29
+     ],
+     [
+      19.1,
+      53.3
+     ],
+     [
+      19.1,
+      53.6
+     ],
+     [
+      19.5,
+      53.4
+     ],
+     [
+      21.0,
+      53.3
+     ],
+     [
+      22.3,
+      53.0
+     ],
+     [
+      23.0,
+      52.6
+     ],
+     [
+      22.97,
+      52.54
+     ],
+     [
+      23.17,
+      52.4
+     ],
+     [
+      23.1,
+      52.39
+     ],
+     [
+      23.1,
+      52.3
+     ],
+     [
+      22.91,
+      52.3
+     ],
+     [
+      22.9,
+      52.2
+     ],
+     [
+      22.71,
+      52.2
+     ],
+     [
+      22.7,
+      52.1
+     ],
+     [
+      22.58,
+      52.1
+     ],
+     [
+      22.5,
+      52.0
+     ],
+     [
+      21.6,
+      51.6
+     ],
+     [
+      21.51,
+      51.6
+     ],
+     [
+      21.5,
+      51.5
+     ],
+     [
+      21.31,
+      51.5
+     ],
+     [
+      21.3,
+      51.4
+     ],
+     [
+      21.11,
+      51.4
+     ],
+     [
+      21.1,
+      51.3
+     ],
+     [
+      19.7,
+      51.3
+     ],
+     [
+      19.68,
+      51.4
+     ],
+     [
+      19.1,
+      51.4
+     ],
+     [
+      19.09,
+      51.59
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Mazovians is named in the sources. The gods of their kin are told on the page of the Poles.",
+   "festival": "No feast of the Mazovians is described in the sources. The year of their kin is told on the page of the Poles.",
+   "rite": "No rite of the Mazovians is described in the sources. The rites of their kin are told on the page of the Slavs.",
+   "lore": "No old account of how the Mazovians pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    900,
+    1000
+   ],
+   "recorded": "excavated 1959-1967",
+   "sources": [
+    "archaeology: Płock, Tum Hill"
+   ],
+   "scholarship": [
+    "Szafrański 1983",
+    "Słupecki 1994"
+   ],
+   "id": "mz-plock",
+   "name": "Tum Hill at Płock",
+   "forms": [
+    "Wzgórze Tumskie"
+   ],
+   "line": "A place of offering on the high bank of the Vistula, with a stone, a hearth and a child's skull.",
+   "text": "On the bluff above the Vistula at Płock, under the later stronghold, Włodzimierz Szafrański uncovered a low mound of the tenth century. On it lay a large flat boulder with a worked hollow, a ring of posts or stakes, a hearth that had burnt long, with the bones of animals, and beside it the skull of a girl of about twelve. Two iron swords were found thrust into the ground close by. He read the place as a sanctuary with an altar stone, a fire and offerings, where oaths were taken on weapons, and it went out of use when the Piast stronghold and its church were raised over it. The hill has carried the cathedral of Mazovia since 1075.",
+   "contested": "The finds were published only in part, and some archaeologists doubt that the features belong together as one sanctuary. The stone, the hearth and the skull are not in question.",
+   "place": {
+    "name": "Tum Hill, Płock",
+    "lat": 52.539,
+    "lon": 19.686,
+    "exact": true
+   },
+   "links": [
+    "pn-gniezno",
+    "wo-spear"
+   ]
+  }
+ ]
+}

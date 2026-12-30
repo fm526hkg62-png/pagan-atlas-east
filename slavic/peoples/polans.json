@@ -1,0 +1,303 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "slavic",
+ "people": {
+  "id": "polans",
+  "order": 32,
+  "name": "Polans",
+  "native": "Polanie",
+  "family": "Slavic",
+  "branch": "West Slavic, Lechitic",
+  "centre": {
+   "lat": 52.5,
+   "lon": 17.3
+  },
+  "years": [
+   800,
+   1050
+  ],
+  "forms": [
+   "Polanie ('people of the fields')",
+   "Polani, Poloni (Latin, from c. 1000)"
+  ],
+  "span": "From the building of their strongholds in the ninth and tenth centuries to their growth into the Polish kingdom",
+  "lands": "Great Poland, the lake country on the middle Warta round Gniezno, Poznań, Giecz and Lake Lednica.",
+  "summary": "The Polans were the people of the open fields on the Warta from whom Poland has its name. About 940 their princes of the house of Piast raised a ring of huge timber and earth strongholds at Gniezno, Poznań, Giecz and on an island in Lake Lednica. Gniezno, 'the nest', stands on a hill called Lech's Mount, where a stone mound and hearths lie under the cathedral. Gallus tells how the house began. Two strangers turned away from the prince's feast came to the hut of the ploughman Piast on the day his son's hair was first cut, and the beer and the pork did not run out. The beliefs the Polans shared with all Poles are on the page of the Poles.",
+  "witnesses": [
+   "Gallus Anonymus, Gesta I.1-3 (c. 1115).",
+   "Thietmar of Merseburg, Chronicon IV.45, IV.55-56 (1012-1018).",
+   "Excavations at Gniezno, Poznań and Ostrów Lednicki."
+  ],
+  "timeline": [
+   {
+    "when": "c. 940",
+    "year": 940,
+    "text": "The great strongholds of the Polans are built."
+   },
+   {
+    "when": "966",
+    "year": 966,
+    "text": "Mieszko I is baptised."
+   },
+   {
+    "when": "1000",
+    "year": 1000,
+    "text": "Otto III comes to the grave of St Adalbert at Gniezno."
+   },
+   {
+    "when": "1038",
+    "year": 1038,
+    "text": "The rising and the Czech raid lay Gniezno and Poznań waste."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      14.59,
+      52.8
+     ],
+     [
+      14.6,
+      52.85
+     ],
+     [
+      17.5,
+      53.23
+     ],
+     [
+      17.5,
+      53.01
+     ],
+     [
+      17.6,
+      53.0
+     ],
+     [
+      17.9,
+      52.6
+     ],
+     [
+      18.5,
+      52.3
+     ],
+     [
+      18.51,
+      52.2
+     ],
+     [
+      18.7,
+      52.2
+     ],
+     [
+      18.7,
+      51.91
+     ],
+     [
+      18.9,
+      51.9
+     ],
+     [
+      18.9,
+      51.5
+     ],
+     [
+      18.71,
+      51.5
+     ],
+     [
+      18.7,
+      51.4
+     ],
+     [
+      17.7,
+      51.4
+     ],
+     [
+      17.68,
+      51.5
+     ],
+     [
+      17.1,
+      51.5
+     ],
+     [
+      17.09,
+      51.6
+     ],
+     [
+      15.7,
+      51.9
+     ],
+     [
+      15.69,
+      52.1
+     ],
+     [
+      15.5,
+      52.1
+     ],
+     [
+      15.49,
+      52.2
+     ],
+     [
+      15.3,
+      52.2
+     ],
+     [
+      15.29,
+      52.4
+     ],
+     [
+      15.1,
+      52.4
+     ],
+     [
+      15.09,
+      52.5
+     ],
+     [
+      14.9,
+      52.5
+     ],
+     [
+      14.89,
+      52.69
+     ],
+     [
+      14.7,
+      52.7
+     ],
+     [
+      14.69,
+      52.79
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Polans is named in the sources. The gods of their kin are told on the page of the Poles.",
+   "festival": "No feast of the Polans is described in the sources. The year of their kin is told on the page of the Poles.",
+   "lore": "No old account of how the Polans pictured the world has come down. What their kin told is on the page of the Slavs."
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1100
+   ],
+   "recorded": "c. 1115",
+   "sources": [
+    "gallus I.1-2"
+   ],
+   "scholarship": [
+    "Banaszkiewicz 1986",
+    "Gieysztor 1982"
+   ],
+   "id": "pn-hair-cutting",
+   "name": "The first hair cutting",
+   "forms": [
+    "postrzyżyny (Polish)",
+    "tonsura (Gallus)"
+   ],
+   "line": "At about seven a boy's hair was cut for the first time at a feast, and he was given his name and passed to his father.",
+   "text": "Gallus opens the history of the Piasts with this rite. Prince Popiel of Gniezno was making a feast for the hair cutting of his two sons 'in the manner of the pagans'. Two strangers came to the gate and were driven off. They went down to the settlement and came to the hut of Piast, the prince's ploughman, who was that day cutting the hair of his own son and had a small barrel of beer and a piglet ready. He asked them in. The beer filled every borrowed vessel and the meat every dish, so that the prince himself came as a guest. The strangers cut the boy's hair and named him Siemowit 'as a sign of things to come', and he grew to drive out Popiel and rule. The cutting marked the passage of a boy from his mother's care to his father's, and the one who cut became his kinsman.",
+   "quotes": [
+    {
+     "src": "gallus",
+     "at": "Gesta I.2",
+     "lang": "Latin",
+     "orig": "hospites illi puerum totonderunt, eique Semouith vocabulum ex presagio futurorum indiderunt",
+     "en": "those guests cut the boy's hair and gave him the name Siemowit as an omen of things to come",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "Gniezno",
+    "lat": 52.537,
+    "lon": 17.597,
+    "exact": false
+   },
+   "links": [
+    "sc-guest",
+    "ob-hospitality",
+    "gp-popiel"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    800,
+    1040
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: Gniezno, Lech's Mount",
+    "dlugosz Annales I"
+   ],
+   "scholarship": [
+    "Sawicki 2001",
+    "Słupecki 1994",
+    "Buko 2008"
+   ],
+   "id": "pn-gniezno",
+   "name": "Lech's Mount at Gniezno",
+   "forms": [
+    "Góra Lecha, Wzgórze Lecha",
+    "civitas Schinesghe (Dagome iudex, c. 991); GNEZDVN CIVITAS (coin of Bolesław the Brave)",
+    "Gnesen (German)"
+   ],
+   "line": "The hill of the first Polish capital, with a stone mound and long-burning hearths under its churches.",
+   "text": "Gniezno lies among lakes on a hill that bears the name of Lech, the forefather of the Poles, who in the tale found a white eagle's nest there. Under the north part of the cathedral hill and the church of St George the excavators met a mound of field stones some ten metres across, laid without mortar on the highest point, with layers of ash, charcoal, animal bones and potsherds on and round it, older than the ramparts of about 940. They read it as a place of offering by fire, about which the stronghold was then built. Długosz writes that the chief temple of Nyja, the keeper of souls, stood at Gniezno and drew people from every side. St Adalbert's body was laid on the hill in 997, and kings were crowned there from 1025.",
+   "place": {
+    "name": "Lech's Mount, Gniezno",
+    "lat": 52.537,
+    "lon": 17.597,
+    "exact": true
+   },
+   "links": [
+    "pl-nyja",
+    "pn-hair-cutting",
+    "pn-lednica"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    800,
+    1040
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: Ostrów Lednicki"
+   ],
+   "scholarship": [
+    "Sawicki 2001",
+    "Słupecki 1994",
+    "Buko 2008"
+   ],
+   "id": "pn-lednica",
+   "name": "Ostrów Lednicki",
+   "forms": [
+    "Ostrów Lednicki ('the island of Lednica')"
+   ],
+   "line": "The stronghold island of the first Piasts, reached by two long bridges from which swords and spears fell into the lake.",
+   "text": "On an island in Lake Lednica, between Gniezno and Poznań, Mieszko I built a stronghold with a stone palace and a chapel with baptismal basins, the oldest in Poland. Two oak bridges, 440 and 187 metres long, joined it to either shore. Divers have brought up from the lake floor beside them one of the largest sets of early medieval arms in Europe, with some 150 axes, 70 spearheads, swords, helmets and a mail coat, besides animal skulls and whole pots. Most fell in the fighting of 1038, when the Czechs stormed the island. Around the lake lie older villages and burial grounds of the tribe, and the island itself kept the graves of some two thousand people.",
+   "place": {
+    "name": "Ostrów Lednicki, Lake Lednica",
+    "lat": 52.527,
+    "lon": 17.378,
+    "exact": true
+   },
+   "links": [
+    "pn-gniezno",
+    "rr-mecklenburg"
+   ]
+  }
+ ]
+}
