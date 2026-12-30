@@ -1,0 +1,245 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "esegels",
+  "order": 74,
+  "name": "Esegels",
+  "native": "",
+  "family": "Turkic",
+  "branch": "Oghur",
+  "centre": {
+   "lat": 54.3,
+   "lon": 50.4
+  },
+  "years": [
+   800,
+   1100
+  ],
+  "absences": {
+   "god": "No god of the Esegels is named.",
+   "site": "No holy place of the Esegels is known.",
+   "festival": "No feast of the Esegels is described.",
+   "rite": "No rite of the Esegels is described."
+  },
+  "forms": [
+   "Askel (Ibn Fadlan)",
+   "Asghil (Ibn Rusta)",
+   "Ishkil",
+   "Eskel"
+  ],
+  "span": "From the eighth century to the eleventh",
+  "lands": "The left bank of the Volga near the Samara bend and the Cheremshan.",
+  "summary": "The Esegels were one of the three divisions of the Bulgars named by Ibn Rusta, beside the Bersula and the Bulgars proper. Ibn Fadlan says that their chief was the ruler's son-in-law and under his command. In 922 their king had not yet entered Islam: he is the only Bulgar chief whom Ibn Fadlan names as unconverted. Nothing else of their own customs is recorded, and they merged with the other Bulgars.",
+  "witnesses": [
+   "Ibn Rusta.",
+   "Ibn Fadlan, 922.",
+   "Gardizi."
+  ],
+  "timeline": [
+   {
+    "when": "922",
+    "year": 922,
+    "text": "The 'king of the Askel' is named as subject to Almish."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      49.43,
+      53.23
+     ],
+     [
+      49.35,
+      53.28
+     ],
+     [
+      49.31,
+      53.37
+     ],
+     [
+      49.33,
+      53.56
+     ],
+     [
+      49.34,
+      53.63
+     ],
+     [
+      49.35,
+      53.68
+     ],
+     [
+      49.37,
+      53.71
+     ],
+     [
+      49.42,
+      53.76
+     ],
+     [
+      49.62,
+      53.94
+     ],
+     [
+      49.9,
+      54.17
+     ],
+     [
+      49.99,
+      54.23
+     ],
+     [
+      50.04,
+      54.27
+     ],
+     [
+      50.07,
+      54.27
+     ],
+     [
+      50.09,
+      54.3
+     ],
+     [
+      50.15,
+      54.41
+     ],
+     [
+      50.19,
+      54.5
+     ],
+     [
+      50.24,
+      54.56
+     ],
+     [
+      50.32,
+      54.6
+     ],
+     [
+      50.41,
+      54.62
+     ],
+     [
+      50.53,
+      54.62
+     ],
+     [
+      50.64,
+      54.65
+     ],
+     [
+      50.74,
+      54.69
+     ],
+     [
+      50.83,
+      54.75
+     ],
+     [
+      50.92,
+      54.83
+     ],
+     [
+      51.02,
+      54.87
+     ],
+     [
+      51.13,
+      54.87
+     ],
+     [
+      51.26,
+      54.82
+     ],
+     [
+      51.62,
+      54.61
+     ],
+     [
+      52.08,
+      54.2
+     ],
+     [
+      52.2,
+      54.06
+     ],
+     [
+      52.24,
+      53.93
+     ],
+     [
+      52.22,
+      53.82
+     ],
+     [
+      52.13,
+      53.73
+     ],
+     [
+      51.97,
+      53.64
+     ],
+     [
+      51.74,
+      53.55
+     ],
+     [
+      51.44,
+      53.45
+     ],
+     [
+      51.06,
+      53.35
+     ],
+     [
+      50.75,
+      53.27
+     ],
+     [
+      50.49,
+      53.23
+     ],
+     [
+      50.3,
+      53.2
+     ],
+     [
+      49.55,
+      53.2
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1100
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956"
+   ],
+   "id": "jr-daughter",
+   "name": "The king's daughter",
+   "kind": "tale",
+   "line": "To keep his second daughter from the Khazar king, the Bulgar ruler married her in haste to the king of the Esegels.",
+   "text": "The king of the Khazars, Ibn Fadlan writes, heard of the beauty of the Bulgar ruler's daughter and took her by force, though he was a Jew and she a Muslim, and she died with him. Then he asked for her sister. The ruler quickly married her to the king of the Askal, who was under his hand, so that she should not be taken too. It is one of the two stories in which their king appears.",
+   "links": [
+    "jp-fadlan",
+    "jq-refusal"
+   ]
+  }
+ ]
+}

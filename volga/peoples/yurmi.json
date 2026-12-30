@@ -1,0 +1,204 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "yurmi",
+  "order": 108,
+  "name": "Yurmi",
+  "native": "Юрми",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 54.85,
+   "lon": 52.2
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "forms": [
+   "Yurmi"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The upper Zay and the Sheshma, at the western edge of the Bashkir country.",
+  "summary": "The Yurmi are a small clan of the north-western Bashkirs, the farthest to the west, long mixed with the Tatars of the Zay.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "1557",
+    "year": 1557,
+    "text": "The Bashkirs of the north and west come under Moscow, and the clans keep their lands by charter."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      51.83,
+      54.55
+     ],
+     [
+      51.65,
+      54.7
+     ],
+     [
+      51.46,
+      54.89
+     ],
+     [
+      51.46,
+      54.92
+     ],
+     [
+      51.48,
+      54.97
+     ],
+     [
+      51.54,
+      55.04
+     ],
+     [
+      51.58,
+      55.07
+     ],
+     [
+      51.65,
+      55.11
+     ],
+     [
+      51.67,
+      55.16
+     ],
+     [
+      51.79,
+      55.16
+     ],
+     [
+      51.92,
+      55.18
+     ],
+     [
+      52.16,
+      55.28
+     ],
+     [
+      52.25,
+      55.3
+     ],
+     [
+      52.27,
+      55.3
+     ],
+     [
+      52.31,
+      55.28
+     ],
+     [
+      52.38,
+      55.18
+     ],
+     [
+      52.59,
+      55.06
+     ],
+     [
+      52.66,
+      55.02
+     ],
+     [
+      52.72,
+      54.97
+     ],
+     [
+      52.77,
+      54.92
+     ],
+     [
+      52.8,
+      54.87
+     ],
+     [
+      52.83,
+      54.83
+     ],
+     [
+      52.85,
+      54.75
+     ],
+     [
+      52.85,
+      54.67
+     ],
+     [
+      52.87,
+      54.61
+     ],
+     [
+      52.84,
+      54.58
+     ],
+     [
+      52.78,
+      54.52
+     ],
+     [
+      52.71,
+      54.49
+     ],
+     [
+      52.64,
+      54.46
+     ],
+     [
+      52.56,
+      54.44
+     ],
+     [
+      52.49,
+      54.42
+     ],
+     [
+      52.33,
+      54.49
+     ],
+     [
+      52.27,
+      54.51
+     ],
+     [
+      52.2,
+      54.52
+     ],
+     [
+      52.12,
+      54.51
+     ],
+     [
+      51.96,
+      54.49
+     ],
+     [
+      51.91,
+      54.49
+     ],
+     [
+      51.87,
+      54.5
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  }
+ },
+ "entries": []
+}

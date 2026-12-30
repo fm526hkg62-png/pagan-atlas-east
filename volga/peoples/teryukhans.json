@@ -1,0 +1,400 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "teryukhans",
+  "order": 10,
+  "name": "Teryukhans",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Mordvinic",
+  "centre": {
+   "lat": 55.95,
+   "lon": 44.15
+  },
+  "years": [
+   1300,
+   1900
+  ],
+  "absences": {
+   "god": "The Teryukhans prayed to the gods of the Erzya, told on the page of the Mordvins."
+  },
+  "forms": [
+   "Терюхане (Russian)",
+   "Teryushevo Mordvins"
+  ],
+  "span": "From the fourteenth century to about 1900, by when they spoke only Russian",
+  "lands": "Some forty villages south of Nizhny Novgorod, about Bolshoye Teryushevo and Dalneye Konstantinovo.",
+  "summary": "The Teryukhans were Erzya who lived nearest to Nizhny Novgorod. By the nineteenth century they had given up their language for Russian, but not their prayers. In 1743 they rose when a bishop burnt their graveyard, and in 1808 one of them preached that the old law would return. It was among them that Pavel Melnikov, an official of the province, gathered the fullest description ever made of a Mordvin public sacrifice.",
+  "witnesses": [
+   "Reports on the rising of 1743.",
+   "The inquiry into Kuzma Alekseev, 1810.",
+   "Melnikov, 1867."
+  ],
+  "timeline": [
+   {
+    "when": "1743",
+    "year": 1743,
+    "text": "Bishop Dmitry Sechenov burns the graveyard at Sarley and the Teryukhans take up arms."
+   },
+   {
+    "when": "1808",
+    "year": 1808,
+    "text": "Kuzma Alekseev begins to preach."
+   },
+   {
+    "when": "1810",
+    "year": 1810,
+    "text": "Kuzma is tried and sent to Siberia."
+   },
+   {
+    "when": "1867",
+    "year": 1867,
+    "text": "Melnikov prints his Sketches."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      44.18,
+      56.17
+     ],
+     [
+      44.26,
+      56.16
+     ],
+     [
+      44.35,
+      56.13
+     ],
+     [
+      44.41,
+      56.11
+     ],
+     [
+      44.46,
+      56.07
+     ],
+     [
+      44.5,
+      56.05
+     ],
+     [
+      44.56,
+      56.02
+     ],
+     [
+      44.6,
+      55.99
+     ],
+     [
+      44.65,
+      55.94
+     ],
+     [
+      44.66,
+      55.9
+     ],
+     [
+      44.67,
+      55.86
+     ],
+     [
+      44.66,
+      55.83
+     ],
+     [
+      44.62,
+      55.77
+     ],
+     [
+      44.59,
+      55.74
+     ],
+     [
+      44.54,
+      55.7
+     ],
+     [
+      44.48,
+      55.68
+     ],
+     [
+      44.41,
+      55.66
+     ],
+     [
+      44.31,
+      55.65
+     ],
+     [
+      44.22,
+      55.65
+     ],
+     [
+      44.09,
+      55.69
+     ],
+     [
+      44.04,
+      55.65
+     ],
+     [
+      43.94,
+      55.62
+     ],
+     [
+      43.87,
+      55.6
+     ],
+     [
+      43.77,
+      55.6
+     ],
+     [
+      43.67,
+      55.58
+     ],
+     [
+      43.59,
+      55.57
+     ],
+     [
+      43.47,
+      55.58
+     ],
+     [
+      43.4,
+      55.6
+     ],
+     [
+      43.34,
+      55.62
+     ],
+     [
+      43.27,
+      55.67
+     ],
+     [
+      43.24,
+      55.71
+     ],
+     [
+      43.22,
+      55.74
+     ],
+     [
+      43.22,
+      55.77
+     ],
+     [
+      43.22,
+      55.81
+     ],
+     [
+      43.24,
+      55.87
+     ],
+     [
+      43.29,
+      55.92
+     ],
+     [
+      43.36,
+      55.97
+     ],
+     [
+      43.43,
+      55.99
+     ],
+     [
+      43.5,
+      56.01
+     ],
+     [
+      43.61,
+      56.01
+     ],
+     [
+      43.71,
+      56.03
+     ],
+     [
+      43.81,
+      56.04
+     ],
+     [
+      43.86,
+      56.08
+     ],
+     [
+      43.91,
+      56.08
+     ],
+     [
+      44.14,
+      56.16
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1810
+   ],
+   "recorded": "18th-19th century",
+   "sources": [
+    "melnikov",
+    "church"
+   ],
+   "scholarship": [
+    "Mokshin 1998",
+    "Harva 1952"
+   ],
+   "place": {
+    "name": "Bolshoye Teryushevo",
+    "lat": 55.95,
+    "lon": 44.15,
+    "exact": false
+   },
+   "id": "yc-keremet",
+   "name": "The keremets of Teryushevo",
+   "line": "Fenced prayer grounds in the oak woods, each with three gates and a holy tree.",
+   "text": "Melnikov describes the old prayer grounds of the Teryukhans as he was told of them by men who had seen them. A keremet was a square plot in the forest, fenced with a high paling, with a gate on the east, the south and the north. In the middle stood the holy tree, an oak or a lime, and beside it the posts to which the animals were tied and a pit lined with stone for the blood. By the west side was the place of the kettles. Chests hidden in the hollow of the tree held the ladles and knives. The district had a great keremet for all its villages near Teryushevo, and each village had its own. After the baptisms they were felled, and prayers went on at springs and in ravines.",
+   "links": [
+    "hq-keremet",
+    "yc-molyan"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1743,
+    1745
+   ],
+   "recorded": "1743-1745",
+   "sources": [
+    "church: on the rising of 1743"
+   ],
+   "scholarship": [
+    "Mokshin 1998",
+    "Harva 1952"
+   ],
+   "place": {
+    "name": "Sarley",
+    "lat": 55.87,
+    "lon": 44.3,
+    "exact": false
+   },
+   "id": "yc-sarley",
+   "name": "The graveyard of Sarley",
+   "line": "Where a bishop burnt the grave houses and a baptised people took up arms for their dead.",
+   "text": "In May 1743 Bishop Dmitry Sechenov, head of the mission, came to the Teryukhan village of Sarley. Seeing in the graveyard the small log houses that the people built over their graves, he ordered them pulled down and burnt. The villagers, though baptised, ran together with clubs and bows and drove him to shelter in a priest's cellar. Within days several thousand Teryukhans were in arms under a man named Nesmeyan Vasilyev, called Krivoi. They held out through the summer against troops sent from Nizhny Novgorod. Some hundreds were killed, and Nesmeyan was taken and burnt alive as one who had fallen from the faith. Pumras Semyonov, another leader, was executed with him. The grave houses were where the dead were fed. To burn them was to burn the homes of the elders.",
+   "links": [
+    "hq-other-world",
+    "hq-dead-feast",
+    "yc-kuzma"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1300,
+    1850
+   ],
+   "recorded": "1867, of the 18th and early 19th century",
+   "sources": [
+    "melnikov"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998"
+   ],
+   "id": "yc-molyan",
+   "name": "The great prayer of the Teryukhans",
+   "forms": [
+    "molyan",
+    "velen molyan"
+   ],
+   "when": "in summer, and at the turn of the year",
+   "place": {
+    "name": "The Teryukhan villages near Nizhny Novgorod; told of the whole people",
+    "lat": 55.82,
+    "lon": 43.8,
+    "exact": false
+   },
+   "line": "A sacrifice ordered like a state, with a dozen named offices and a voice from the tree.",
+   "text": "Melnikov's account runs as follows. When the elders had fixed the day, the collectors went round for flour, honey and money, and the brewers made beer and honey drink for three days. On the morning the people entered the keremet by the south gate and stood, men to the right and women to the left. The animals, a bull for the high god and sheep and geese for the others, were led in by the east gate and tied to the posts. The chief elder, the vozatya, had hidden in the holy tree. From there he called 'Sakmede!', 'Be silent!', and the people bared their heads. Helpers killed the animals over the stone pit and carried the first blood and pieces of meat on bark to the tree. The vozatya prayed from the branches, the people fell on their faces at each name, and at the end he threw down bread and meat for which all scrambled, since it brought luck. The meat was boiled and shared, the drink was dipped out by the cup bearers, and three times in the day the prayer was repeated before the people went home singing.",
+   "links": [
+    "yc-keremet",
+    "yc-collectors",
+    "hq-ozks",
+    "za-keren-shochkon"
+   ],
+   "contested": "Melnikov did not see a prayer of this size. He put it together from what old men told him. The plan of the ground, the hidden elder and the offices agree with what others record of the Erzya. The tidy list of gods he joins to it is less sure."
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1300,
+    1850
+   ],
+   "recorded": "1867",
+   "sources": [
+    "melnikov"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Petrukhin 2000"
+   ],
+   "id": "yc-collectors",
+   "name": "The gathering of the offerings",
+   "place": {
+    "name": "The Teryukhan villages near Nizhny Novgorod; told of the whole people",
+    "lat": 55.79,
+    "lon": 43.58,
+    "exact": false
+   },
+   "line": "The women meet the collectors with bared shoulders, and the bags are cut from their backs.",
+   "text": "Before a great prayer the collectors went from house to house with a holy tub and sacks. In each house the married women had made ready small bags of flour, honey, butter and eggs with long strings. When the collectors came in, the women stood with their backs to the door, bare to the waist, the bags hanging over their naked shoulders. The chief collector prayed, pricked the woman's shoulder and back five times lightly with the sacred knife, cut the strings and let the bag fall into the tub. No man of the house might be present. The custom explains what the chronicle tells of 1071, when sorcerers in a famine 'cut behind the shoulders' of the best women and took out grain and honey.",
+   "links": [
+    "yb-sorcerers",
+    "hq-prayer-leaders"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1808,
+    1810
+   ],
+   "recorded": "1808-1810",
+   "sources": [
+    "church: inquiry of 1810"
+   ],
+   "scholarship": [
+    "Mokshin 1998"
+   ],
+   "id": "yc-kuzma",
+   "name": "Kuzma, the god of the Mordvins",
+   "forms": [
+    "Kuzma Alekseev"
+   ],
+   "kind": "tale",
+   "line": "A charcoal burner who heard voices and told his people that the old law would come back.",
+   "text": "Kuzma Alekseev was a baptised Teryukhan peasant of the village of Bolshoye Seskino. In 1808 he began to tell of visions. The Christian law, he said, was at an end, and the Mordvin law of their fathers would be over all the world. Christ, he said, had laid down his rank, and King David would come down with angels to judge the world. Mordvin faith, speech and dress would remain. People should put on the old white dress and pray on Fridays and Sundays. The old men had prayed facing east. Kuzma turned the prayer to the west, because freedom would come from the west. Thousands came to hear him at a spring in the forest, where he prayed for them, and they called him their god. He was arrested in 1809 with seven followers. In January 1810 he was sentenced to eighty lashes and exile to Irkutsk province, and his hearers went back to their villages. The prayers at springs did not stop.",
+   "links": [
+    "yc-sarley",
+    "yc-molyan"
+   ],
+   "contested": "Kuzma's teaching mixed the old prayers with ideas from the Bible and from Russian dissenters. It is told here because the inquiry of 1810 is one of the fullest records of what Teryukhans still did and believed. Two studies give his village as Bolshoye Seskino. Another account names Makrasha, with the prayers near Maloye Seskino."
+  }
+ ]
+}

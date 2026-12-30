@@ -1,0 +1,286 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "upper-vychegda-komi",
+  "order": 41,
+  "name": "Komi of the upper Vychegda",
+  "native": "Вылысэжваса",
+  "family": "Uralic",
+  "branch": "Komi",
+  "centre": {
+   "lat": 61.75,
+   "lon": 54.0
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "absences": {
+   "god": "The spirits of the upper Vychegda Komi are those told on the page of the Komi.",
+   "festival": "The feasts of the upper Vychegda Komi are those told on the page of the Komi.",
+   "site": "No holy place of the upper Vychegda Komi is named in the books used here. The hunting grounds themselves were kept by the rules told under Mysteries and Rites.",
+   "lore": "The tales of the upper Vychegda Komi are those told on the page of the Komi."
+  },
+  "forms": [
+   "Вылысэжваса"
+  ],
+  "span": "From the sixteenth century to 1950",
+  "lands": "The Vychegda above the Sysola, about Ust-Kulom, and the forest toward the Pechora.",
+  "summary": "The upper Vychegda was the hunters' country. Each autumn the men went by boat and on foot to grounds on the Pechora and beyond the Urals, many days from home, and lived there in bands until midwinter. It was among them that the unwritten law of the forest was kept most strictly and best recorded.",
+  "witnesses": [
+   "Nalimov, 1903-1908.",
+   "Collectors of the twentieth century."
+  ],
+  "timeline": [
+   {
+    "when": "1646",
+    "year": 1646,
+    "text": "The census lists the hunting villages of the upper Vychegda."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      56.19,
+      61.06
+     ],
+     [
+      56.07,
+      60.97
+     ],
+     [
+      55.97,
+      60.91
+     ],
+     [
+      55.82,
+      60.85
+     ],
+     [
+      55.69,
+      60.8
+     ],
+     [
+      55.56,
+      60.77
+     ],
+     [
+      55.42,
+      60.74
+     ],
+     [
+      55.17,
+      60.71
+     ],
+     [
+      55.12,
+      60.7
+     ],
+     [
+      55.08,
+      60.72
+     ],
+     [
+      54.73,
+      60.91
+     ],
+     [
+      54.55,
+      60.93
+     ],
+     [
+      54.33,
+      60.9
+     ],
+     [
+      54.07,
+      60.81
+     ],
+     [
+      53.55,
+      60.55
+     ],
+     [
+      53.39,
+      60.48
+     ],
+     [
+      53.3,
+      60.45
+     ],
+     [
+      53.05,
+      60.52
+     ],
+     [
+      52.84,
+      60.61
+     ],
+     [
+      52.7,
+      60.69
+     ],
+     [
+      52.59,
+      60.77
+     ],
+     [
+      52.51,
+      60.85
+     ],
+     [
+      52.41,
+      60.97
+     ],
+     [
+      52.21,
+      61.03
+     ],
+     [
+      52.04,
+      61.11
+     ],
+     [
+      51.91,
+      61.43
+     ],
+     [
+      51.93,
+      61.59
+     ],
+     [
+      52.03,
+      61.79
+     ],
+     [
+      52.2,
+      62.02
+     ],
+     [
+      52.63,
+      62.49
+     ],
+     [
+      52.82,
+      62.69
+     ],
+     [
+      52.98,
+      62.7
+     ],
+     [
+      53.16,
+      62.69
+     ],
+     [
+      53.48,
+      62.66
+     ],
+     [
+      53.74,
+      62.75
+     ],
+     [
+      53.98,
+      62.8
+     ],
+     [
+      54.16,
+      62.83
+     ],
+     [
+      54.31,
+      62.84
+     ],
+     [
+      54.49,
+      62.84
+     ],
+     [
+      54.64,
+      62.83
+     ],
+     [
+      54.89,
+      62.79
+     ],
+     [
+      55.12,
+      62.73
+     ],
+     [
+      55.16,
+      62.66
+     ],
+     [
+      55.21,
+      62.59
+     ],
+     [
+      55.61,
+      62.14
+     ],
+     [
+      55.77,
+      61.95
+     ],
+     [
+      55.9,
+      61.77
+     ],
+     [
+      56.01,
+      61.59
+     ],
+     [
+      56.09,
+      61.41
+     ],
+     [
+      56.2,
+      61.18
+     ],
+     [
+      56.21,
+      61.12
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "komifolk"
+   ],
+   "scholarship": [
+    "Konakov 1983",
+    "Konakov 1999"
+   ],
+   "id": "px-hunters",
+   "name": "The law of the hunting band",
+   "place": {
+    "name": "The upper Vychegda; told of the whole people",
+    "lat": 61.94,
+    "lon": 54.4,
+    "exact": false
+   },
+   "line": "Men who lived for months in the forest by rules that the forest's owner was held to enforce.",
+   "text": "A hunting band of the upper Vychegda was made of a few men under an elder. Before leaving they washed, kept apart from their wives and took leave of the house. On the grounds everything was ordered. The catch was shared equally whoever took it. No one cursed, sang or quarrelled. A beast was spoken of by another name. A woman's things, or a man who had lately touched the dead, spoiled the luck. The hut in the forest belonged to whoever came: he might eat what he found, and must leave dry wood, tinder and salt. Game found in another man's trap was hung up for him and marked. A hunter who broke these rules was held 'unclean' and put out of the band, and it was said that the owner of the forest himself would close the game to him. Other customs went with it: the dog was fed before the hunter, the first fish of the season was greeted, no one killed a swan, a crane or an eagle, and no one spat into the fire.",
+   "links": [
+    "ko-vorsa",
+    "ko-pas"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "kama-chud",
+  "order": 24,
+  "name": "The Chud of the Kama",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Early Permic",
+  "centre": {
+   "lat": 59.6,
+   "lon": 55.8
+  },
+  "years": [
+   500,
+   1300
+  ],
+  "absences": {
+   "festival": "No feast of the Chud of the Kama is known.",
+   "rite": "Their rites are those of the Permian peoples."
+  },
+  "forms": [
+   "Чудь (Russian and Komi)",
+   "Lomovatovo and Rodanovo cultures",
+   "Wisu (Arab geographers, perhaps)"
+  ],
+  "span": "From the fifth century to the fourteenth",
+  "lands": "The upper Kama, the Inva, the Kolva and the Vishera, in the north of the present Perm country.",
+  "summary": "'Chud' is what the Komi-Permyaks and the Russian settlers called the people who lived on the upper Kama before them, whose forts and graves they found in the forest. They are commonly held to be the forefathers of the Komi-Permyaks. Between the sixth century and the twelfth they grew rich on the fur trade with Volga Bulgaria and beyond, and they made the bronze plaques of the Perm animal style and gathered the largest store of Persian silver in the world. Arab writers knew of a land of Wisu, three months north of Bulgar, where furs were bought by silent barter.",
+  "witnesses": [
+   "Excavations of hillforts and burial grounds.",
+   "Arab geographers on the Wisu.",
+   "Legends of the Chud."
+  ],
+  "timeline": [
+   {
+    "when": "c. 500",
+    "year": 500,
+    "text": "The Lomovatovo age begins."
+   },
+   {
+    "when": "c. 600",
+    "year": 600,
+    "text": "Persian silver reaches the Kama."
+   },
+   {
+    "when": "922",
+    "year": 922,
+    "text": "Ibn Fadlan hears of the Wisu at Bulgar."
+   },
+   {
+    "when": "c. 1150",
+    "year": 1150,
+    "text": "Al-Gharnati describes the trade in swords for furs."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      53.31,
+      59.34
+     ],
+     [
+      53.37,
+      59.63
+     ],
+     [
+      53.5,
+      59.91
+     ],
+     [
+      53.7,
+      60.19
+     ],
+     [
+      53.94,
+      60.43
+     ],
+     [
+      54.23,
+      60.64
+     ],
+     [
+      54.56,
+      60.83
+     ],
+     [
+      54.94,
+      60.98
+     ],
+     [
+      55.33,
+      61.08
+     ],
+     [
+      55.74,
+      61.12
+     ],
+     [
+      56.17,
+      61.12
+     ],
+     [
+      56.62,
+      61.08
+     ],
+     [
+      57.02,
+      60.98
+     ],
+     [
+      57.38,
+      60.83
+     ],
+     [
+      57.67,
+      60.62
+     ],
+     [
+      57.92,
+      60.38
+     ],
+     [
+      58.11,
+      60.11
+     ],
+     [
+      58.22,
+      59.84
+     ],
+     [
+      58.26,
+      59.55
+     ],
+     [
+      58.24,
+      59.25
+     ],
+     [
+      58.14,
+      58.98
+     ],
+     [
+      57.98,
+      58.73
+     ],
+     [
+      57.75,
+      58.5
+     ],
+     [
+      57.45,
+      58.3
+     ],
+     [
+      57.13,
+      58.14
+     ],
+     [
+      56.79,
+      58.01
+     ],
+     [
+      56.44,
+      57.92
+     ],
+     [
+      56.06,
+      57.88
+     ],
+     [
+      55.66,
+      57.87
+     ],
+     [
+      55.22,
+      57.91
+     ],
+     [
+      54.75,
+      57.99
+     ],
+     [
+      54.25,
+      58.11
+     ],
+     [
+      53.86,
+      58.28
+     ],
+     [
+      53.57,
+      58.49
+     ],
+     [
+      53.39,
+      58.75
+     ],
+     [
+      53.31,
+      59.05
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1300
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "archaeology: plaques of the upper Kama"
+   ],
+   "scholarship": [
+    "Oborin 1976",
+    "Oborin and Chagin 1988"
+   ],
+   "id": "km-goddess",
+   "name": "The winged goddess of the plaques",
+   "line": "A woman with wings and elk heads at her shoulders, standing on the beast of the lower world.",
+   "text": "The figure most often placed at the centre of the bronze plaques is a woman facing forward. Wings or the heads of elks rise from her shoulders, a face is sometimes set on her breast, and smaller human figures stand at her sides or hang from her hands. Above her is an arch of elk heads or birds, and beneath her feet lies a beast with a short tail and many legs. She joins the three levels of the world in her own body. She is held to be a great mother, giver of children and game, like the Kaltash of the Mansi and Khanty or the Golden Woman of whom the Russians heard. Her name among the Chud is not known.",
+   "links": [
+    "pq-animal-style",
+    "jl-kaltash",
+    "jj-golden-woman"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1300
+   ],
+   "recorded": "6th-13th century",
+   "sources": [
+    "archaeology: hillforts of the upper Kama"
+   ],
+   "scholarship": [
+    "Oborin and Chagin 1988"
+   ],
+   "place": {
+    "name": "Hillforts of the upper Kama about the Inva",
+    "lat": 58.9,
+    "lon": 55.4,
+    "exact": false
+   },
+   "id": "km-forts",
+   "name": "The forts and hoards of the upper Kama",
+   "contested": "Whether the people of these forts were Permian or Ugrian in speech is disputed. The Komi-Permyaks hold them to be their own old people.",
+   "line": "Bluff forts where smiths worked and silver was hidden in the ground by the shrine.",
+   "text": "The Chud lived in villages round forts set on bluffs above the Kama and the Inva. Inside the forts were workshops for bronze and iron and, in a corner, places where fires burnt on clay and offerings were left. Near them, often on the bank just outside, hoards were buried: silver dishes stacked one in another, neck rings, coins. The dishes were buried with care, upside down, sometimes with bones of sacrifice. A hoard of this kind was the treasury of a god. Peasants ploughing in the nineteenth century turned up dozens.",
+   "links": [
+    "pq-silver",
+    "km-kudymkar"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "archaeology: plaques of the upper Kama",
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Oborin 1976",
+    "Oborin and Chagin 1988"
+   ],
+   "id": "km-elk-people",
+   "name": "The people with elk heads",
+   "kind": "object",
+   "line": "Rows of figures, human below and elk above, standing on a lizard.",
+   "text": "Many plaques show people whose heads are those of elk, or who wear an elk's head above their own. They stand in a row, three or seven, hand in hand, on the back of the many-legged beast. Some hold a child between them. They are read as the forefathers of an elk kindred, as shamans in their dress, or as the souls of the dead on the way to be born again. The elk is the great game of the forest and, in the sky, the Great Bear, which the peoples of the Urals call the Elk.",
+   "links": [
+    "pq-animal-style",
+    "km-goddess"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Ozhegova 1971",
+    "Oborin and Chagin 1988"
+   ],
+   "id": "km-chud-legend",
+   "name": "How the Chud went into the earth",
+   "kind": "tale",
+   "line": "'They dug pits, set a roof on posts, went in and cut the posts.'",
+   "text": "Komi-Permyaks and Russians of the Kama tell the same story of the Chud. They were a people of the forest, some say small and dark, some say giants, who did not know the cross. When the white birch began to grow in the forest, or when Stephen came, or when the tsar's men asked tribute, they would not submit. They dug great pits, set a roof of earth on posts above them, went in with their goods and their gold, and cut the posts. The hollows in the forest are their graves, and their treasure lies under a spell. The Komi-Permyaks also say plainly, 'The Chud are our old people', and on the day of remembrance they call them by name to eat: 'Chud grandfathers, Chud grandmothers, come.'",
+   "links": [
+    "ki-chud-memory",
+    "ki-pera"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    900,
+    1250
+   ],
+   "recorded": "10th-12th century",
+   "sources": [
+    "ibnfadlan",
+    "arabgeog"
+   ],
+   "scholarship": [
+    "Zakhoder 1962",
+    "Oborin and Chagin 1988"
+   ],
+   "id": "km-wisu",
+   "name": "The silent trade of Wisu",
+   "kind": "tale",
+   "line": "A land of long nights three months beyond Bulgar, where furs were bought without a word.",
+   "text": "Ibn Fadlan heard at the court of the Bulgar king in 922 of a people called Wisu, three months' journey to the north, where the summer night is less than an hour. Later writers add how the trade was done. The merchants travel by dog sled to the edge of 'the land of darkness', lay out their goods and go away. Next day they find furs laid beside them. If they are content they take the furs, and if not they leave both and wait. They never see the people. Abu Hamid al-Gharnati, who was at Bulgar about 1150, says that sword blades from the lands of Islam were carried to Wisu and sold on to the people of Yura by the dark sea. Wisu is held to be the country of the upper Kama, where the Persian silver went.",
+   "links": [
+    "pq-silver",
+    "yu-silent-trade"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    600,
+    1300
+   ],
+   "recorded": "7th-13th century; legends 19th-20th century",
+   "sources": [
+    "archaeology: Kudymkar hillfort",
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Oborin and Chagin 1988",
+    "Ozhegova 1971"
+   ],
+   "place": {
+    "name": "Kudymkar hillfort",
+    "lat": 59.02,
+    "lon": 54.65,
+    "exact": false
+   },
+   "id": "km-kudymkar",
+   "name": "The fort of Kudym-Osh",
+   "forms": [
+    "Kudymkar",
+    "Izkar"
+   ],
+   "line": "The hill above the Inva where the founder of the Permyaks had his house.",
+   "text": "Kudymkar means 'the fort of Kudym'. On the Red Hill above the meeting of the Kuva and the Inva stands a hillfort used from the seventh century to the thirteenth, with workshops for bronze and iron. Legend makes it the home of Kudym-Osh. In the old days people of the Inva gathered on the hill at the summer feast, and it was said that his treasure and his iron boat lay inside.",
+   "links": [
+    "ki-kudym-osh",
+    "km-forts"
+   ]
+  }
+ ]
+}

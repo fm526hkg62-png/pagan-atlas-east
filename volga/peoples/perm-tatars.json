@@ -1,0 +1,217 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "perm-tatars",
+  "order": 89,
+  "name": "Perm Tatars",
+  "native": "Пермь татарлары",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 57.3,
+   "lon": 57.1
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "absences": {
+   "site": "No holy place of the Perm Tatars is named in the books used here.",
+   "god": "Their gods and spirits are those of the Tatars of the Volga.",
+   "festival": "Their feasts are those of the Tatars of the Volga.",
+   "rite": "Their rites are those of the Tatars of the Volga.",
+   "lore": "Their tales and their picture of the world are those of the Tatars of the Volga."
+  },
+  "forms": [
+   "Perm Tatars",
+   "Sylva and Iren Tatars"
+  ],
+  "span": "From the sixteenth century to 1950",
+  "lands": "The rivers Sylva and Iren about Kungur, and the Tulva to the south-west.",
+  "summary": "The Tatars of the Perm country live on the Sylva and the Iren, where Russian papers of the sixteenth and seventeenth centuries still speak of 'Tatars and Ostyaks', and on the Tulva beside the Gaina Bashkirs. They took in the older people of the land, among them Ugrians. They are Muslims, and what is told of the beliefs of the Tatars of the Volga holds for them as far as it is recorded.",
+  "witnesses": [
+   "Russian land registers of the 16th and 17th centuries."
+  ],
+  "timeline": [
+   {
+    "when": "1648",
+    "year": 1648,
+    "text": "Kungur is founded in their country."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      56.87,
+      56.76
+     ],
+     [
+      56.67,
+      56.78
+     ],
+     [
+      56.65,
+      56.78
+     ],
+     [
+      56.62,
+      56.8
+     ],
+     [
+      56.45,
+      57.12
+     ],
+     [
+      56.34,
+      57.3
+     ],
+     [
+      56.3,
+      57.37
+     ],
+     [
+      56.21,
+      57.47
+     ],
+     [
+      56.25,
+      57.54
+     ],
+     [
+      56.28,
+      57.59
+     ],
+     [
+      56.33,
+      57.63
+     ],
+     [
+      56.38,
+      57.67
+     ],
+     [
+      56.46,
+      57.71
+     ],
+     [
+      56.56,
+      57.75
+     ],
+     [
+      56.63,
+      57.77
+     ],
+     [
+      56.85,
+      57.8
+     ],
+     [
+      57.02,
+      57.83
+     ],
+     [
+      57.32,
+      57.85
+     ],
+     [
+      57.41,
+      57.84
+     ],
+     [
+      57.52,
+      57.83
+     ],
+     [
+      57.68,
+      57.78
+     ],
+     [
+      57.8,
+      57.72
+     ],
+     [
+      57.87,
+      57.66
+     ],
+     [
+      57.91,
+      57.62
+     ],
+     [
+      57.94,
+      57.56
+     ],
+     [
+      57.96,
+      57.52
+     ],
+     [
+      58.0,
+      57.47
+     ],
+     [
+      58.03,
+      57.41
+     ],
+     [
+      58.05,
+      57.36
+     ],
+     [
+      58.05,
+      57.3
+     ],
+     [
+      58.04,
+      57.26
+     ],
+     [
+      58.02,
+      57.24
+     ],
+     [
+      57.74,
+      57.03
+     ],
+     [
+      57.62,
+      57.03
+     ],
+     [
+      57.54,
+      57.02
+     ],
+     [
+      57.45,
+      56.99
+     ],
+     [
+      57.33,
+      56.95
+     ],
+     [
+      57.08,
+      56.84
+     ],
+     [
+      56.96,
+      56.77
+     ],
+     [
+      56.93,
+      56.74
+     ],
+     [
+      56.92,
+      56.74
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

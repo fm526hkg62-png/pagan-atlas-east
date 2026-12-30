@@ -1,0 +1,439 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "min",
+  "order": 100,
+  "name": "Min",
+  "native": "Мең",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 54.4,
+   "lon": 55.0
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "absences": {
+   "god": "The powers honoured by the Min are those told on the page of the Bashkirs.",
+   "festival": "The feasts of the Min are those told on the page of the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs."
+  },
+  "forms": [
+   "Мең",
+   "Ming"
+  ],
+  "span": "From the thirteenth century to 1950",
+  "lands": "The Dema and the lower Belaya about Ufa, and Lake Asylykul.",
+  "summary": "The Min, whose name means 'thousand', hold the open country of the Dema west of Ufa. Their legends tell of a forefather Sanakly, 'the one with the quiver', and of Lake Asylykul, the largest lake of Bashkiria, round which their summer camps lay.",
+  "witnesses": [
+   "The Min shezhere.",
+   "Russian land charters."
+  ],
+  "timeline": [
+   {
+    "when": "1555",
+    "year": 1555,
+    "text": "Kanzafar-biy of the Min accepts Moscow's rule."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      55.13,
+      54.67
+     ],
+     [
+      55.22,
+      54.73
+     ],
+     [
+      55.26,
+      54.76
+     ],
+     [
+      55.41,
+      54.95
+     ],
+     [
+      55.45,
+      54.98
+     ],
+     [
+      55.48,
+      54.99
+     ],
+     [
+      55.53,
+      54.98
+     ],
+     [
+      55.7,
+      54.94
+     ],
+     [
+      55.81,
+      54.9
+     ],
+     [
+      55.9,
+      54.86
+     ],
+     [
+      55.93,
+      54.81
+     ],
+     [
+      55.95,
+      54.74
+     ],
+     [
+      55.95,
+      54.64
+     ],
+     [
+      55.92,
+      54.33
+     ],
+     [
+      55.91,
+      54.17
+     ],
+     [
+      55.63,
+      54.11
+     ],
+     [
+      55.54,
+      54.07
+     ],
+     [
+      55.46,
+      54.0
+     ],
+     [
+      55.4,
+      53.91
+     ],
+     [
+      55.35,
+      53.79
+     ],
+     [
+      55.26,
+      53.69
+     ],
+     [
+      55.13,
+      53.6
+     ],
+     [
+      54.96,
+      53.52
+     ],
+     [
+      54.74,
+      53.45
+     ],
+     [
+      54.58,
+      53.39
+     ],
+     [
+      54.46,
+      53.33
+     ],
+     [
+      54.38,
+      53.28
+     ],
+     [
+      54.35,
+      53.23
+     ],
+     [
+      54.29,
+      53.16
+     ],
+     [
+      54.26,
+      53.13
+     ],
+     [
+      54.17,
+      53.1
+     ],
+     [
+      53.91,
+      53.1
+     ],
+     [
+      53.76,
+      53.11
+     ],
+     [
+      53.58,
+      53.14
+     ],
+     [
+      53.38,
+      53.18
+     ],
+     [
+      53.21,
+      53.23
+     ],
+     [
+      53.09,
+      53.28
+     ],
+     [
+      52.97,
+      53.35
+     ],
+     [
+      52.99,
+      53.51
+     ],
+     [
+      52.99,
+      53.6
+     ],
+     [
+      52.95,
+      53.85
+     ],
+     [
+      52.88,
+      54.15
+     ],
+     [
+      52.87,
+      54.26
+     ],
+     [
+      52.87,
+      54.36
+     ],
+     [
+      52.87,
+      54.44
+     ],
+     [
+      52.89,
+      54.5
+     ],
+     [
+      52.92,
+      54.55
+     ],
+     [
+      52.96,
+      54.59
+     ],
+     [
+      53.06,
+      54.64
+     ],
+     [
+      53.22,
+      54.69
+     ],
+     [
+      53.31,
+      54.71
+     ],
+     [
+      53.4,
+      54.72
+     ],
+     [
+      53.48,
+      54.71
+     ],
+     [
+      53.55,
+      54.69
+     ],
+     [
+      53.62,
+      54.65
+     ],
+     [
+      53.72,
+      54.57
+     ],
+     [
+      53.78,
+      54.49
+     ],
+     [
+      53.81,
+      54.46
+     ],
+     [
+      53.85,
+      54.44
+     ],
+     [
+      53.88,
+      54.43
+     ],
+     [
+      53.95,
+      54.45
+     ],
+     [
+      53.98,
+      54.46
+     ],
+     [
+      54.06,
+      54.53
+     ],
+     [
+      54.22,
+      54.63
+     ],
+     [
+      54.28,
+      54.65
+     ],
+     [
+      54.33,
+      54.66
+     ],
+     [
+      54.38,
+      54.66
+     ],
+     [
+      54.51,
+      54.63
+     ],
+     [
+      54.73,
+      54.6
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1200,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010"
+   ],
+   "place": {
+    "name": "Lake Asylykul",
+    "lat": 54.313,
+    "lon": 54.577,
+    "exact": true
+   },
+   "id": "qf-asylykul",
+   "name": "Lake Asylykul",
+   "forms": [
+    "Asylykül"
+   ],
+   "line": "A wide lake among hills, filled with a girl's tears, from which winged horses came.",
+   "text": "Asylykul lies in a hollow of the Belebey upland, ringed by low hills with names from the tale. A girl, Asyly, waited there for the hero Zayatulyak, who had been taken under the water of the lake by its lord's daughter, the water maiden Hyuhylu. He longed for the earth and came back with a dowry of horses from the lake's herd. His grave is shown on the hill Balkantau, and the tale is told under 'Zayatulyak and Hyuhylu'. The hill was visited for rain and healing. No one fouled the lake, whose water is slightly salt, and its rise and fall was read as a sign of coming misfortune. The meaning of the name is not settled: 'bitter lake' and 'forked lake' are both given.",
+   "links": [
+    "qf-zayatulyak",
+    "qc-lakes",
+    "qc-akbuzat"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1200,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010"
+   ],
+   "id": "qf-zayatulyak",
+   "name": "Zayatulyak and Hyuhylu",
+   "kind": "tale",
+   "line": "A hunter marries the daughter of the lake's lord, and cannot forget the mountain of his home.",
+   "text": "Zayatulyak, a khan's son hated by his brothers, lived by Asylykul. Hyuhylu, daughter of the lord of the waters, drew him under the lake and he lived with her in her father's palace. He pined for Balkantau. The lord of the water sent his divs to bring the mountain, and they brought others, which lie scattered about. None was the one. At last he was let go, with a herd of dun horses. The tellings end differently. In one Hyuhylu followed him to the land, and when he died she died on his grave. In another she dies waiting for him, and he, a day late, kills himself on hers. The epic was first printed by Vladimir Dahl in 1843, in the journal Moskvityanin.",
+   "links": [
+    "qf-asylykul",
+    "qc-yort"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "14th century; 19th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "archaeology: the mausoleums by Chishmy"
+   ],
+   "scholarship": [
+    "Tuzbekov and Akhatov 2025"
+   ],
+   "place": {
+    "name": "The mausoleum of Huseyn-bek",
+    "lat": 54.581,
+    "lon": 55.417,
+    "exact": true
+   },
+   "id": "qf-huseyn-bek",
+   "name": "The tombs of Huseyn-bek and Turakhan",
+   "line": "Two stone tombs of the fourteenth century by Chishmy, visited by pilgrims.",
+   "text": "By Chishmy, in the Min country, stand two stone mausoleums of the fourteenth century. One is that of Huseyn-bek, born in Turkestan, who brought Islam to the Bashkirs. Legend says that Tamerlane built his tomb. The other is called the tomb of Turakhan. Pilgrims visit both, as they visit the graves of saints on the heights.",
+   "links": [
+    "qc-dead"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Tuzbekov and Akhatov 2025"
+   ],
+   "place": {
+    "name": "Narystau",
+    "lat": 53.833,
+    "lon": 55.033,
+    "exact": false
+   },
+   "id": "qf-narystau",
+   "name": "Narystau",
+   "line": "A hill in the Miyaki country with a saint's grave and a spring.",
+   "text": "Narystau is a hill in the Miyaki country with the grave of a saint on it and a spring at its foot. People climbed it in dry summers to pray.",
+   "links": [
+    "qc-dead"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "tamyan",
+  "order": 97,
+  "name": "Tamyan",
+  "native": "Тамъян",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 53.6,
+   "lon": 58.6
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "absences": {
+   "site": "Iremel, at the edge of their land, is told with the Tabyn.",
+   "god": "The powers honoured by the Tamyan are those told on the page of the Bashkirs.",
+   "festival": "The feasts of the Tamyan are those told on the page of the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs."
+  },
+  "forms": [
+   "Тамьян"
+  ],
+  "span": "From the thirteenth century to 1950",
+  "lands": "The upper Belaya and the eastern slope by the upper Yaik.",
+  "summary": "The Tamyan are a mountain clan of the upper Belaya, counted with the Burzyan, Usergan and Kypsak among the first to join Moscow. Their legends bring them from the Altai in the time of the Kipchaks.",
+  "witnesses": [
+   "Clan shezhere.",
+   "Russian land charters."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1555-1557",
+    "year": 1556,
+    "text": "The Tamyan join the embassy of the four clans to Kazan."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      57.97,
+      53.47
+     ],
+     [
+      57.65,
+      53.72
+     ],
+     [
+      57.8,
+      53.84
+     ],
+     [
+      57.99,
+      53.96
+     ],
+     [
+      58.28,
+      54.12
+     ],
+     [
+      58.41,
+      54.18
+     ],
+     [
+      58.5,
+      54.21
+     ],
+     [
+      58.57,
+      54.21
+     ],
+     [
+      58.6,
+      54.18
+     ],
+     [
+      58.64,
+      54.16
+     ],
+     [
+      58.68,
+      54.15
+     ],
+     [
+      58.73,
+      54.15
+     ],
+     [
+      58.84,
+      54.16
+     ],
+     [
+      58.91,
+      54.15
+     ],
+     [
+      58.95,
+      54.12
+     ],
+     [
+      58.99,
+      54.07
+     ],
+     [
+      59.01,
+      54.02
+     ],
+     [
+      59.05,
+      53.92
+     ],
+     [
+      59.08,
+      53.77
+     ],
+     [
+      59.09,
+      53.71
+     ],
+     [
+      59.09,
+      53.63
+     ],
+     [
+      59.07,
+      53.61
+     ],
+     [
+      59.04,
+      53.61
+     ],
+     [
+      59.0,
+      53.62
+     ],
+     [
+      58.8,
+      53.71
+     ],
+     [
+      58.76,
+      53.71
+     ],
+     [
+      58.73,
+      53.7
+     ],
+     [
+      58.72,
+      53.59
+     ],
+     [
+      58.72,
+      53.51
+     ],
+     [
+      58.73,
+      53.39
+     ],
+     [
+      58.76,
+      53.22
+     ],
+     [
+      58.75,
+      53.15
+     ],
+     [
+      58.72,
+      53.1
+     ],
+     [
+      58.66,
+      53.08
+     ],
+     [
+      58.58,
+      53.08
+     ],
+     [
+      58.51,
+      53.09
+     ],
+     [
+      58.45,
+      53.11
+     ],
+     [
+      58.39,
+      53.14
+     ],
+     [
+      58.13,
+      53.36
+     ],
+     [
+      58.04,
+      53.43
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    1200,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010"
+   ],
+   "id": "yl-crow",
+   "name": "The crow that made the earth",
+   "kind": "cosmos",
+   "line": "The Tamyan, with the Kubalyak and the Telau, tell that a crow made the earth.",
+   "text": "The Tamyan tell, and the Kubalyak and the Telau with them, that the lord of fire and the lord of water fought without end. The crow tried in vain to make peace between them. Angry, it let its droppings fall on them, and from these came the earth.",
+   "links": [
+    "qc-kargatuy",
+    "qc-birds"
+   ]
+  }
+ ]
+}

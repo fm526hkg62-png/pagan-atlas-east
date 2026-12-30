@@ -1,0 +1,315 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "magna-hungaria",
+  "order": 49,
+  "name": "Magyars of the Urals",
+  "native": "Magyar",
+  "family": "Uralic",
+  "branch": "Ugric",
+  "centre": {
+   "lat": 54.6,
+   "lon": 54.6
+  },
+  "years": [
+   500,
+   1250
+  ],
+  "absences": {
+   "god": "No god of the Magyars of the Urals is named. Ibn Rusta says that they honoured fire.",
+   "festival": "No feast of the Magyars of the Urals is described."
+  },
+  "forms": [
+   "Magyar (their own name)",
+   "Magna Hungaria, 'Greater Hungary' (Latin)",
+   "Majghariyya (Ibn Rusta)",
+   "Bascart (Rubruck)"
+  ],
+  "span": "From the sixth century to the Mongol conquest of 1236-1237",
+  "lands": "The forest steppe between the Volga, the Kama and the southern Urals.",
+  "summary": "The forefathers of the Hungarians lived between the Volga and the Urals before they moved west to the Black Sea steppe and, in 895, to the Danube. Some stayed. In 1236 the Dominican friar Julian, sent from Hungary to look for them, found by 'the great river Ethil' a people who understood his speech. A year later the Mongols had swept them away, and they merged with the Bashkirs and Tatars. Their graves show a rite the conquerors carried to Hungary: the horse's hide laid with the dead and silver set on the eyes and mouth.",
+  "witnesses": [
+   "Ibn Rusta and Gardizi, from a report of about 870.",
+   "Friar Julian, 1236.",
+   "William of Rubruck, 1253.",
+   "Burial grounds of the Kama and Belaya."
+  ],
+  "timeline": [
+   {
+    "when": "c. 550",
+    "year": 550,
+    "text": "Magyar groups live between the Kama and the Urals."
+   },
+   {
+    "when": "c. 830",
+    "year": 830,
+    "text": "By about this time the main body has moved west to the steppe."
+   },
+   {
+    "when": "895",
+    "year": 895,
+    "text": "The conquest of the Danube basin."
+   },
+   {
+    "when": "1236",
+    "year": 1236,
+    "text": "Julian finds the eastern Magyars."
+   },
+   {
+    "when": "1237",
+    "year": 1237,
+    "text": "The Mongols destroy Greater Hungary."
+   }
+  ],
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      49.94,
+      54.92
+     ],
+     [
+      50.21,
+      55.17
+     ],
+     [
+      50.62,
+      55.35
+     ],
+     [
+      51.71,
+      55.54
+     ],
+     [
+      53.25,
+      55.79
+     ],
+     [
+      53.75,
+      55.82
+     ],
+     [
+      54.25,
+      55.81
+     ],
+     [
+      54.75,
+      55.75
+     ],
+     [
+      55.25,
+      55.65
+     ],
+     [
+      55.7,
+      55.52
+     ],
+     [
+      56.1,
+      55.36
+     ],
+     [
+      56.45,
+      55.16
+     ],
+     [
+      56.75,
+      54.94
+     ],
+     [
+      56.95,
+      54.69
+     ],
+     [
+      57.05,
+      54.41
+     ],
+     [
+      57.05,
+      54.11
+     ],
+     [
+      56.95,
+      53.79
+     ],
+     [
+      56.76,
+      53.5
+     ],
+     [
+      56.49,
+      53.25
+     ],
+     [
+      56.12,
+      53.04
+     ],
+     [
+      55.67,
+      52.86
+     ],
+     [
+      55.18,
+      52.73
+     ],
+     [
+      54.64,
+      52.64
+     ],
+     [
+      54.06,
+      52.6
+     ],
+     [
+      53.44,
+      52.6
+     ],
+     [
+      52.8,
+      52.66
+     ],
+     [
+      52.15,
+      52.79
+     ],
+     [
+      51.49,
+      52.98
+     ],
+     [
+      50.81,
+      53.23
+     ],
+     [
+      50.31,
+      53.51
+     ],
+     [
+      49.97,
+      53.84
+     ],
+     [
+      49.8,
+      54.2
+     ],
+     [
+      49.8,
+      54.6
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    700,
+    930
+   ],
+   "recorded": "9th to early 10th century",
+   "sources": [
+    "archaeology: Bolshie Tigany burial ground"
+   ],
+   "scholarship": [
+    "Khalikova 1976",
+    "Fodor 1982"
+   ],
+   "place": {
+    "name": "Bolshie Tigany burial ground",
+    "lat": 55.1,
+    "lon": 50.3,
+    "exact": false
+   },
+   "id": "jk-tigany",
+   "name": "The burial ground of Bolshie Tigany",
+   "line": "Graves near the Kama whose rites are those of the Hungarians of the conquest.",
+   "text": "At Bolshie Tigany, south of the lower Kama, a burial ground was found in 1974. Its excavator, Khalikova, dated it to the eighth and ninth centuries. A coin of about 900 and late beads show that it was still used in the early tenth. The dead lie on their backs with their heads to the west. At their feet lay the head and the four leg bones of a horse, what is left when a hide is laid down with skull and hooves in it, and beside it the saddle and stirrups. Belts with silver mounts, sabres and bow cases are of the kind found in the oldest graves of the Hungarians on the Danube. Silver plates for the eyes had been sewn on the shroud over several faces, and one grave, the sixty-seventh, had a plate of gold, the only gold of the burial ground. The find showed where the Magyars had been before they went west.",
+   "links": [
+    "jk-masks"
+   ],
+   "short": "Bolshie Tigany"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1250
+   ],
+   "recorded": "6th-10th century",
+   "sources": [
+    "archaeology: burial grounds of the Kama and Belaya"
+   ],
+   "scholarship": [
+    "Fodor 1982",
+    "Khalikova 1976"
+   ],
+   "id": "jk-masks",
+   "name": "Silver on the eyes and mouth",
+   "place": {
+    "name": "The Kama and Belaya country; told of the whole people",
+    "lat": 54.61,
+    "lon": 55.16,
+    "exact": false
+   },
+   "line": "The face of the dead was covered with cloth, and silver was sewn over eyes and mouth.",
+   "text": "In graves of the Kama and the Urals, from the sixth century on, the face of the dead was covered with a shroud of silk or leather to which thin plates of silver or gold were sewn, over each eye and over the mouth, or a whole mask of silver sheet with slits. The custom passed, it is thought, with the Magyars to the Danube, where it is found in graves of the tenth century. The peoples of the Ob kept its meaning. They covered the eyes, nose and mouth of the dead with buttons or coins sewn on a cloth, and of the slain bear likewise, so that the dead should not see the living and take their souls. The horse's hide laid in the grave, with skull and hooves, is the horse given to ride to the other world.",
+   "links": [
+    "jk-tigany",
+    "jj-bear-feast",
+    "hk-horses"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    830,
+    900
+   ],
+   "recorded": "c. 910, from a report of c. 870",
+   "sources": [
+    "ibnrusta"
+   ],
+   "scholarship": [
+    "Fodor 1982"
+   ],
+   "id": "jk-fire",
+   "name": "Fire worshippers with two kings",
+   "kind": "tale",
+   "line": "An Arab report of the Magyars on the steppe, their sacred king and their honour to fire.",
+   "text": "Ibn Rusta copies an older account of the Magyars as they were about 870, between the Volga and the Danube. They are a people of tents who follow the grass, with twenty thousand horsemen. 'Their chief is called kende. That is the title of their king, but the one who truly commands them is called gyula, and all obey him in war.' And he adds: 'The Magyars are fire worshippers.' Gardizi, drawing on the same report, says that at a wedding the price of a bride is paid in furs. The pairing of a sacred king and a war leader is known among the Khazars, their overlords. The honour paid to fire is that of all their kin on the Ob, who feed the fire as a mother.",
+   "links": [
+    "jl-nay-ekva",
+    "jk-julian"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1235,
+    1237
+   ],
+   "recorded": "1236",
+   "sources": [
+    "julian"
+   ],
+   "scholarship": [
+    "Fodor 1982"
+   ],
+   "id": "jk-julian",
+   "name": "The Magyars whom Julian found",
+   "kind": "tale",
+   "line": "'They are pagans, with no knowledge of God, yet they do not worship idols.'",
+   "text": "Four friars set out from Hungary in 1235 to find the kin who, the chronicles said, had stayed in the east. Only Julian reached them. In a town of the Volga Bulgars he met a Hungarian woman married there, who showed him the road, and two days on, 'by the great river Ethil', he found them. 'They heard him gladly, for their speech is wholly Hungarian, and they understood him and he them. They are pagans, having no knowledge of God, but they do not worship idols either, and live like beasts. They do not till the ground. They eat the flesh of horses and wolves and the like, and drink mares' milk and blood. They are rich in horses and weapons and very bold in war. They know from the tales of the old that those other Hungarians are descended from them, but where they were they did not know.' He hurried home with the news that the Mongols were near.",
+   "links": [
+    "jk-fire",
+    "hx-julian",
+    "yk-fadlan"
+   ]
+  }
+ ]
+}

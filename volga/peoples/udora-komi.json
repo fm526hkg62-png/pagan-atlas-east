@@ -1,0 +1,248 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "udora-komi",
+  "order": 42,
+  "name": "Komi of Udora",
+  "native": "Удораса",
+  "family": "Uralic",
+  "branch": "Komi",
+  "centre": {
+   "lat": 63.6,
+   "lon": 48.6
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "absences": {
+   "festival": "The feasts of the Udora Komi are those told on the page of the Komi.",
+   "site": "No holy place of the Udora Komi is named in the books used here.",
+   "rite": "The rites of the Udora Komi are those told on the page of the Komi."
+  },
+  "forms": [
+   "Удораса"
+  ],
+  "span": "From the sixteenth century to 1950",
+  "lands": "The upper Mezen and its tributary the Vashka, in the north-west of the Komi country.",
+  "summary": "Udora is the country of the Mezen and the Vashka, cut off by watersheds from the Vychegda. Its Komi kept old forms of speech and custom, and many were Old Believers. They tell of a spirit, Kalyan, whose name the Komi-Permyaks know too.",
+  "witnesses": [
+   "The Vychegda-Vym chronicle.",
+   "Collectors of the twentieth century."
+  ],
+  "timeline": [
+   {
+    "when": "1444",
+    "year": 1444,
+    "text": "The chronicle records the baptism of the Udora people by Bishop Pitirim."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      47.32,
+      64.41
+     ],
+     [
+      48.99,
+      64.99
+     ],
+     [
+      49.2,
+      65.05
+     ],
+     [
+      49.27,
+      65.07
+     ],
+     [
+      49.37,
+      65.07
+     ],
+     [
+      49.51,
+      65.02
+     ],
+     [
+      49.59,
+      64.97
+     ],
+     [
+      49.7,
+      64.91
+     ],
+     [
+      49.79,
+      64.84
+     ],
+     [
+      49.88,
+      64.77
+     ],
+     [
+      49.95,
+      64.69
+     ],
+     [
+      50.04,
+      64.56
+     ],
+     [
+      49.96,
+      63.48
+     ],
+     [
+      49.92,
+      63.16
+     ],
+     [
+      49.88,
+      62.94
+     ],
+     [
+      49.83,
+      62.81
+     ],
+     [
+      49.78,
+      62.79
+     ],
+     [
+      49.68,
+      62.77
+     ],
+     [
+      49.54,
+      62.75
+     ],
+     [
+      48.93,
+      62.69
+     ],
+     [
+      48.71,
+      62.68
+     ],
+     [
+      48.55,
+      62.65
+     ],
+     [
+      48.49,
+      62.64
+     ],
+     [
+      48.33,
+      62.72
+     ],
+     [
+      48.08,
+      62.76
+     ],
+     [
+      47.91,
+      62.8
+     ],
+     [
+      47.78,
+      62.85
+     ],
+     [
+      47.63,
+      62.91
+     ],
+     [
+      47.38,
+      62.96
+     ],
+     [
+      47.15,
+      63.02
+     ],
+     [
+      46.99,
+      63.08
+     ],
+     [
+      46.85,
+      63.16
+     ],
+     [
+      46.73,
+      63.24
+     ],
+     [
+      46.64,
+      63.32
+     ],
+     [
+      46.7,
+      63.51
+     ],
+     [
+      46.86,
+      63.94
+     ],
+     [
+      46.98,
+      64.14
+     ],
+     [
+      47.14,
+      64.3
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "komifolk"
+   ],
+   "scholarship": [
+    "Konakov 1999"
+   ],
+   "id": "kf-kalyan",
+   "name": "Kalyan",
+   "line": "A tall evil one in fine clothes, known by his horse's teeth and cow's hooves.",
+   "text": "Kalyan comes into the village at dusk in the weeks about midwinter, dressed like a rich stranger. He joins the young people at their evening gatherings and dances with the girls. He is known only by looking down, for his feet are cow's hooves, or by his long teeth. Children were kept in after dark by his name. He is driven off with the sign of the cross or with a smouldering stick of rowan.",
+   "links": [
+    "ko-kutya"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "komifolk"
+   ],
+   "scholarship": [
+    "Rochev 1984"
+   ],
+   "id": "kf-chud",
+   "name": "The Chud of the Vashka",
+   "kind": "tale",
+   "line": "Hollows in the forest where the old people pulled the roof down on themselves.",
+   "text": "Along the Vashka the Komi show places called 'Chud pits'. There, they say, the people who lived on the river before would not be baptised when Stephen's successors came. They gathered in a great pit house with their goods, cut the posts and were buried. In one village the story is told of those who fled instead and became the wild reindeer people of the tundra. On the days of remembrance some families threw a pancake toward the pits.",
+   "links": [
+    "ko-chud",
+    "km-chud-legend"
+   ]
+  }
+ ]
+}

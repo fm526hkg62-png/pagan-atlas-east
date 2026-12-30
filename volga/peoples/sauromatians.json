@@ -1,0 +1,348 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "sauromatians",
+  "order": 133,
+  "name": "Sauromatians of the Urals",
+  "native": "",
+  "family": "Iranian",
+  "branch": "Iranian",
+  "centre": {
+   "lat": 51.4,
+   "lon": 55.0
+  },
+  "years": [
+   -600,
+   -400
+  ],
+  "absences": {
+   "god": "No god of the Sauromatians is named. What Herodotus says of the gods of their Scythian kin is told with the ancient peoples of the southern Urals.",
+   "festival": "No feast of the Sauromatians is recorded."
+  },
+  "forms": [
+   "Sauromatai (Greek)",
+   "Sauromatae",
+   "Early nomads of the Samara and Ural steppe"
+  ],
+  "span": "From about 600 to 400 BCE",
+  "lands": "The steppe from the Don to the southern Urals. The eastern group lived on the Ilek, the Or and the Ural.",
+  "summary": "The Sauromatians were Iranian-speaking nomads east of the Scythians. Herodotus tells that they sprang from Scythian youths and Amazons, and that their women rode, hunted and fought. The barrows of the Ilek and the Ural bear him out. A fifth of the graves with weapons are women's, and in the richest women's graves stand small stone altars on legs, with traces of fire and red paint: the tombs of priestesses.",
+  "witnesses": [
+   "Herodotus IV.110-117.",
+   "Pseudo-Hippocrates, On Airs, Waters and Places.",
+   "Barrows of Pyatimary, Tara-Butak, Mechet-Say, Novy Kumak."
+  ],
+  "timeline": [
+   {
+    "when": "c. 600 BCE",
+    "year": -600,
+    "text": "The first Sauromatian barrows by the Urals."
+   },
+   {
+    "when": "c. 512 BCE",
+    "year": -512,
+    "text": "Sauromatians fight beside the Scythians against Darius."
+   },
+   {
+    "when": "c. 400 BCE",
+    "year": -400,
+    "text": "The early Sarmatian age begins."
+   }
+  ],
+  "territory": {
+   "around": -500,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      48.56,
+      51.04
+     ],
+     [
+      48.94,
+      51.38
+     ],
+     [
+      49.44,
+      51.67
+     ],
+     [
+      50.06,
+      51.92
+     ],
+     [
+      50.75,
+      52.12
+     ],
+     [
+      51.5,
+      52.26
+     ],
+     [
+      52.31,
+      52.34
+     ],
+     [
+      53.19,
+      52.36
+     ],
+     [
+      54.06,
+      52.36
+     ],
+     [
+      54.94,
+      52.32
+     ],
+     [
+      55.81,
+      52.25
+     ],
+     [
+      56.69,
+      52.15
+     ],
+     [
+      57.47,
+      52.01
+     ],
+     [
+      58.16,
+      51.84
+     ],
+     [
+      58.75,
+      51.62
+     ],
+     [
+      59.25,
+      51.38
+     ],
+     [
+      59.59,
+      51.1
+     ],
+     [
+      59.78,
+      50.8
+     ],
+     [
+      59.81,
+      50.48
+     ],
+     [
+      59.69,
+      50.12
+     ],
+     [
+      59.31,
+      49.83
+     ],
+     [
+      58.69,
+      49.58
+     ],
+     [
+      57.81,
+      49.38
+     ],
+     [
+      56.69,
+      49.23
+     ],
+     [
+      55.59,
+      49.1
+     ],
+     [
+      54.53,
+      49.0
+     ],
+     [
+      53.5,
+      48.92
+     ],
+     [
+      52.5,
+      48.88
+     ],
+     [
+      51.56,
+      48.89
+     ],
+     [
+      50.69,
+      48.96
+     ],
+     [
+      49.88,
+      49.1
+     ],
+     [
+      49.12,
+      49.3
+     ],
+     [
+      48.59,
+      49.56
+     ],
+     [
+      48.28,
+      49.87
+     ],
+     [
+      48.19,
+      50.24
+     ],
+     [
+      48.31,
+      50.66
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -600,
+    -400
+   ],
+   "recorded": "6th-5th century BCE",
+   "sources": [
+    "archaeology: Pyatimary and Tara-Butak barrows"
+   ],
+   "scholarship": [
+    "Smirnov 1964",
+    "Smirnov 1975"
+   ],
+   "place": {
+    "name": "Pyatimary barrows on the Ilek",
+    "lat": 51.2,
+    "lon": 54.9,
+    "exact": false
+   },
+   "id": "qj-pyatimary",
+   "name": "The barrows of the Ilek",
+   "line": "Chieftains' mounds at Pyatimary with slain horses and guards, and the graves of priestesses nearby.",
+   "text": "Along the left bank of the Ilek, a tributary of the Ural, lie groups of barrows of the sixth and fifth centuries BCE. At Pyatimary a chief and a woman lay in a timbered chamber under a mound, with five horses in harness laid along the edge and two armed men at the entrance, his guards in death. At Tara-Butak and Mechet-Say women were buried with stone altars, bronze mirrors, shells with paint and sets of arrows. Fire had been lit over the graves and the timber roofs burnt.",
+   "links": [
+    "qj-altars",
+    "qj-women",
+    "qh-barrow"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -600,
+    -400
+   ],
+   "recorded": "6th-5th century BCE",
+   "sources": [
+    "archaeology: Sauromatian barrows of the southern Urals"
+   ],
+   "scholarship": [
+    "Smirnov 1964",
+    "Moshkova 1963"
+   ],
+   "id": "qj-altars",
+   "name": "The priestesses' altars",
+   "contested": "Many now see the stone dishes as slabs for grinding paint, part of a woman's gear, and not as altars. The rich and armed women who own them remain.",
+   "place": {
+    "name": "The Ilek and Ural steppe; told of the whole people",
+    "lat": 51.62,
+    "lon": 55.0,
+    "exact": false
+   },
+   "line": "Small stone tables on two or three legs, reddened with ochre, lie mostly in the graves of women.",
+   "text": "The mark of the Sauromatians by the Urals is a portable altar: a round or oval dish of sandstone on legs, some carved with the heads of wolves or rams. They are found mostly with women, set near the head or hand, together with lumps of red and white mineral, a mirror, and a spoon of bone carved with beasts. Fire or smouldering herbs had burnt on them, and paints were ground. The women so buried were often rich and sometimes armed. Smirnov called them the priestesses of the kin, keepers of its fire.",
+   "links": [
+    "qj-pyatimary",
+    "qh-gods",
+    "qj-women"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -600,
+    -400
+   ],
+   "recorded": "6th-5th century BCE",
+   "sources": [
+    "herodotus: IV.116-117",
+    "archaeology: Sauromatian barrows"
+   ],
+   "scholarship": [
+    "Smirnov 1964",
+    "Moshkova 1963"
+   ],
+   "id": "qj-women",
+   "name": "The riding women",
+   "place": {
+    "name": "The Ilek and Ural steppe; told of the whole people",
+    "lat": 51.56,
+    "lon": 55.15,
+    "exact": false
+   },
+   "line": "'No girl marries until she has killed a man of the enemy.'",
+   "text": "Herodotus says: 'The women of the Sauromatians keep to their old way of life. They ride out hunting with their husbands and without them, they go to war, and they wear the same dress as the men. A girl does not marry until she has killed a man of the enemy, and some grow old and die unmarried because they cannot fulfil the law.' The writer on Airs, Waters and Places adds that the women ride, shoot and throw the javelin while they are maidens, and do not marry until they have killed three enemies and made the sacrifices that custom requires. In the barrows of the Urals and the Volga, women lie with quivers, swords and horse gear in something like one armed grave in five.",
+   "links": [
+    "qj-amazons",
+    "qj-altars"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -600,
+    -400
+   ],
+   "recorded": "c. 440 BCE",
+   "sources": [
+    "herodotus: IV.110-117"
+   ],
+   "scholarship": [
+    "Smirnov 1964"
+   ],
+   "id": "qj-amazons",
+   "name": "The children of the Amazons",
+   "kind": "tale",
+   "line": "Amazons shipwrecked on the Scythian shore married Scythian youths and led them east beyond the Tanais.",
+   "text": "The Greeks, Herodotus tells, took three shiploads of Amazons captive after a battle. At sea the women killed the crews, and, knowing nothing of ships, drifted to the shore of the Maeotian lake in the land of the free Scythians. They seized horses and raided. The Scythians, finding from the dead that they were women, sent their youngest men to camp near them and not fight. Day by day the camps drew closer, until the two became one. The women would not live as Scythian wives: 'We shoot the bow and throw the javelin and ride, and have not learnt women's work.' They persuaded the young men to take their inheritance and go with them three days east of the Tanais and three days north. 'And the Sauromatians speak Scythian, but not purely, since the Amazons never learnt it well.'",
+   "links": [
+    "qj-women",
+    "qh-road"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -600,
+    -400
+   ],
+   "recorded": "6th-5th century BCE",
+   "sources": [
+    "archaeology: Sauromatian barrows"
+   ],
+   "scholarship": [
+    "Smirnov 1964",
+    "Rudenko 1962"
+   ],
+   "id": "qj-animal-style",
+   "name": "Beasts on bone and bronze",
+   "kind": "object",
+   "line": "Wolves, bears, griffins and coiled panthers on sword hilts, bridle pieces and spoons.",
+   "text": "The Sauromatians of the Urals decorated their things with animals in the manner of all the steppe, and with a choice of their own. The wolf and the bear come first, with bared teeth, then the hook-beaked head of a bird of prey, the camel, the mountain ram and the panther rolled into a ring. They are carved on boar's tusks hung from the bridle, cast on the pommels of short swords and on belt hooks. The beasts gave their strength and speed to the owner and guarded him. From this art and its northern neighbour grew the bronze work of the forest, the Perm animal style.",
+   "links": [
+    "pq-animal-style",
+    "yt-filippovka",
+    "qh-griffins"
+   ]
+  }
+ ]
+}

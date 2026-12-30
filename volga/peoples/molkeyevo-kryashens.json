@@ -1,0 +1,199 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "molkeyevo-kryashens",
+  "order": 91,
+  "name": "Molkeyevo Kryashens",
+  "native": "Мөлки керәшеннәре",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.3,
+   "lon": 47.95
+  },
+  "years": [
+   1700,
+   1950
+  ],
+  "absences": {
+   "god": "The powers honoured by the Molkeyevo Kryashens are told with the Kryashens and with the Chuvash, to whom they are close in custom.",
+   "festival": "Their feasts are those told with the Kryashens and the Chuvash.",
+   "rite": "Their rites are those told with the Kryashens and the Chuvash.",
+   "lore": "No tale of the Molkeyevo Kryashens is told in the books used here."
+  },
+  "forms": [
+   "Molkeyevo Kryashens",
+   "Mölki keräshennäre"
+  ],
+  "span": "From the eighteenth century to 1950",
+  "lands": "A handful of villages about Molkeyevo, on the border of the Chuvash and Tatar lands west of the Sviyaga.",
+  "summary": "The Molkeyevo Kryashens are a small group of baptised Tatars in speech who live on the Chuvash border and are close to the Chuvash in dress and custom. Many hold that they are of Chuvash descent. In their country lies the old graveyard of Khozesanovo, with its carved stones of the fourteenth century.",
+  "witnesses": [
+   "Reports of the Kazan missionaries, 19th century."
+  ],
+  "timeline": [
+   {
+    "when": "1740s",
+    "year": 1745,
+    "text": "The villages are baptised."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      47.9,
+      55.08
+     ],
+     [
+      47.88,
+      55.09
+     ],
+     [
+      47.85,
+      55.13
+     ],
+     [
+      47.8,
+      55.17
+     ],
+     [
+      47.63,
+      55.23
+     ],
+     [
+      47.61,
+      55.27
+     ],
+     [
+      47.62,
+      55.3
+     ],
+     [
+      47.65,
+      55.33
+     ],
+     [
+      47.75,
+      55.41
+     ],
+     [
+      47.79,
+      55.47
+     ],
+     [
+      47.81,
+      55.48
+     ],
+     [
+      47.89,
+      55.49
+     ],
+     [
+      47.97,
+      55.48
+     ],
+     [
+      48.02,
+      55.48
+     ],
+     [
+      48.08,
+      55.48
+     ],
+     [
+      48.14,
+      55.47
+     ],
+     [
+      48.19,
+      55.44
+     ],
+     [
+      48.21,
+      55.42
+     ],
+     [
+      48.23,
+      55.4
+     ],
+     [
+      48.23,
+      55.37
+     ],
+     [
+      48.23,
+      55.34
+     ],
+     [
+      48.26,
+      55.3
+     ],
+     [
+      48.26,
+      55.25
+     ],
+     [
+      48.24,
+      55.22
+     ],
+     [
+      48.2,
+      55.18
+     ],
+     [
+      48.13,
+      55.16
+     ],
+     [
+      48.09,
+      55.12
+     ],
+     [
+      48.06,
+      55.12
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "14th century; 19th-20th century",
+   "sources": [
+    "archaeology: Bulgar grave stones of Khozesanovo",
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Khakimzyanov 1978",
+    "Mukhametshin 1977"
+   ],
+   "place": {
+    "name": "Khozesanovo",
+    "lat": 55.33,
+    "lon": 48.02,
+    "exact": false
+   },
+   "id": "qr-khozesanovo",
+   "name": "The old graveyard of Khozesanovo",
+   "forms": [
+    "Khuja Hasan ziraty"
+   ],
+   "line": "A graveyard of carved Bulgar stones of the fourteenth century, named for a holy man.",
+   "text": "By the village of Khozesanovo, whose name is that of a holy man, Khuja Hasan, stands an old graveyard with carved stones of the fourteenth century, of the kind set up in the Bulgar country under the Golden Horde. It is told that the baptised villages too went there, as Tatars and Chuvash go to the graves of saints.",
+   "links": [
+    "jp-grave-stones",
+    "jz-springs"
+   ],
+   "short": "Khozesanovo"
+  }
+ ]
+}

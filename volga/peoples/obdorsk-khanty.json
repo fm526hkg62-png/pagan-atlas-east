@@ -1,0 +1,390 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "obdorsk-khanty",
+  "order": 63,
+  "name": "Khanty of Obdorsk and the lower Ob",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Khanty",
+  "centre": {
+   "lat": 66.0,
+   "lon": 66.8
+  },
+  "years": [
+   1300,
+   1950
+  ],
+  "absences": {
+   "festival": "The winter gathering at Obdorsk is told under Mysteries and Rites.",
+   "site": "The old sanctuary of Ust-Poluy, at the mouth of the Poluy in their land, is told on the page of the Ugrians of the Urals and the Ob."
+  },
+  "forms": [
+   "Obdorsk Ostyaks",
+   "Khanty of the lower Ob",
+   "Poluy and Synya Khanty"
+  ],
+  "span": "From the fourteenth century to the sacrifices recorded up to 1950",
+  "lands": "The lower Ob from Berezov to the Ob gulf, with the Synya, the Voykar, the Kunovat and the Poluy.",
+  "summary": "The northernmost Khanty live where the Ob spreads into many channels before the sea, in the neighbourhood of the Nenets, from whom they learnt reindeer herding on the tundra. Their princes at Obdorsk, the Taishins, kept their rank into the nineteenth century. This was the country that all the peoples upstream thought of as the edge of the land of the dead, and here Castrén and later visitors still saw the great winter sacrifices.",
+  "witnesses": [
+   "The offering place of Ust-Poluy.",
+   "Russian reports from 1595.",
+   "Castrén, 1843.",
+   "Travellers of the nineteenth century at the Obdorsk fair.",
+   "Karjalainen, 1901."
+  ],
+  "timeline": [
+   {
+    "when": "c. 100 BCE",
+    "year": -100,
+    "text": "Offerings begin at Ust-Poluy."
+   },
+   {
+    "when": "1595",
+    "year": 1595,
+    "text": "The Obdorsk fort is built."
+   },
+   {
+    "when": "1714",
+    "year": 1714,
+    "text": "The Obdorsk prince Taisha is baptised."
+   },
+   {
+    "when": "1843",
+    "year": 1843,
+    "text": "Castrén winters at Obdorsk."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      65.08,
+      66.62
+     ],
+     [
+      66.05,
+      66.88
+     ],
+     [
+      66.35,
+      66.94
+     ],
+     [
+      66.64,
+      66.97
+     ],
+     [
+      66.93,
+      66.98
+     ],
+     [
+      68.18,
+      66.92
+     ],
+     [
+      68.4,
+      66.85
+     ],
+     [
+      68.63,
+      66.73
+     ],
+     [
+      68.88,
+      66.56
+     ],
+     [
+      69.12,
+      66.34
+     ],
+     [
+      69.36,
+      66.14
+     ],
+     [
+      69.59,
+      65.96
+     ],
+     [
+      69.8,
+      65.8
+     ],
+     [
+      70.0,
+      65.67
+     ],
+     [
+      70.11,
+      65.56
+     ],
+     [
+      70.15,
+      65.46
+     ],
+     [
+      70.1,
+      65.39
+     ],
+     [
+      69.97,
+      65.34
+     ],
+     [
+      69.8,
+      65.3
+     ],
+     [
+      69.57,
+      65.26
+     ],
+     [
+      69.29,
+      65.24
+     ],
+     [
+      68.97,
+      65.22
+     ],
+     [
+      68.68,
+      65.17
+     ],
+     [
+      68.44,
+      65.08
+     ],
+     [
+      68.23,
+      64.96
+     ],
+     [
+      68.06,
+      64.81
+     ],
+     [
+      67.91,
+      64.69
+     ],
+     [
+      67.78,
+      64.6
+     ],
+     [
+      67.66,
+      64.54
+     ],
+     [
+      67.57,
+      64.52
+     ],
+     [
+      67.47,
+      64.51
+     ],
+     [
+      67.38,
+      64.5
+     ],
+     [
+      67.27,
+      64.51
+     ],
+     [
+      67.17,
+      64.53
+     ],
+     [
+      67.06,
+      64.58
+     ],
+     [
+      66.96,
+      64.64
+     ],
+     [
+      66.85,
+      64.74
+     ],
+     [
+      66.75,
+      64.86
+     ],
+     [
+      66.64,
+      64.96
+     ],
+     [
+      66.54,
+      65.04
+     ],
+     [
+      66.44,
+      65.1
+     ],
+     [
+      66.35,
+      65.14
+     ],
+     [
+      66.26,
+      65.18
+     ],
+     [
+      66.13,
+      65.27
+     ],
+     [
+      66.07,
+      65.33
+     ],
+     [
+      65.89,
+      65.28
+     ],
+     [
+      65.56,
+      65.14
+     ],
+     [
+      65.11,
+      64.9
+     ],
+     [
+      63.62,
+      64.05
+     ],
+     [
+      63.5,
+      64.1
+     ],
+     [
+      63.42,
+      64.23
+     ],
+     [
+      63.3,
+      64.45
+     ],
+     [
+      63.15,
+      64.78
+     ],
+     [
+      62.69,
+      65.87
+     ],
+     [
+      62.78,
+      65.99
+     ],
+     [
+      62.84,
+      66.05
+     ],
+     [
+      62.97,
+      66.17
+     ],
+     [
+      63.37,
+      66.27
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "obwriters",
+    "castren",
+    "karjalainen"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Perevalova 2004"
+   ],
+   "id": "kk-obdorsk-gods",
+   "name": "The gods of the river's end",
+   "forms": [
+    "Lov-khon",
+    "Yeman-kho",
+    "Ortik",
+    "Meik"
+   ],
+   "line": "The lords of the lower Ob, among them the Old Man of the sickness land.",
+   "text": "The Khanty of the lower Ob honour a row of guardians at the capes of the great river, each with a storehouse. Chief of them in fear is the lord of the lower world, whose seat was placed at the very end of the Ob, and to whom a dark reindeer was given by those who passed. Russian writers of the 1820s and 1830s name four powers of the Obdorsk country. Ortik is the kindly helper, an image with a face of metal sheet, dressed in cloth, without arms. Meik is a harmful spirit, blamed when a man loses his way. They list two more, of whom only doubtful names are given. The eagle was the helper of several of these lords, and a tree with an eagle's nest was holy.",
+   "links": [
+    "kh-khin-iki",
+    "kh-ort-iki",
+    "jj-lords"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "1843; 19th century",
+   "sources": [
+    "castren"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Perevalova 2004"
+   ],
+   "id": "kk-winter-gathering",
+   "name": "The winter sacrifice at Obdorsk",
+   "place": {
+    "name": "Obdorsk; told of the whole people",
+    "lat": 66.33,
+    "lon": 66.56,
+    "exact": false
+   },
+   "when": "in the dark of midwinter, when the tribute was paid",
+   "line": "Khanty and Nenets met at the fort to pay their furs, and on the way sacrificed reindeer by the dozen.",
+   "text": "Each January the Khanty and Nenets of the lower Ob came in with their herds to pay tribute and trade at Obdorsk. Castrén, who wintered there in 1843 and 1844, tells what went with it. At the holy places near the town reindeer were killed in rows, and the mouths of the images were smeared with blood and fat. In the houses the sorcerers drummed through the nights, and men danced with swords before the images in the war dance. The prince of the Obdorsk Khanty took the oath to the tsar for his people, standing on a bearskin.",
+   "links": [
+    "kh-bear-oath",
+    "jj-sacrifice"
+   ],
+   "short": "Obdorsk"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Perevalova 2004"
+   ],
+   "id": "kk-synya",
+   "name": "Guardians of the Synya and Voykar",
+   "kind": "tale",
+   "line": "Each tributary keeps the song of the hero who came there and stayed.",
+   "text": "The Khanty of the Synya, the Voykar and the Kunovat tell how their forebears came from the south or from across the Urals, led by a champion who is now the guardian. The Old Man of the Synya had the form of a wolverine. On the Voykar the guardian was a woman. Their songs are sung at the bear feast on the night when the gods enter, each coming in his own robe and telling in the first person where his house stands and what he grants.",
+   "links": [
+    "jj-lords",
+    "jj-bear-feast"
+   ]
+  }
+ ]
+}

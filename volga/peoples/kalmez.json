@@ -1,0 +1,275 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "kalmez",
+  "order": 28,
+  "name": "Kalmez",
+  "native": "Калмез",
+  "family": "Uralic",
+  "branch": "Udmurt",
+  "centre": {
+   "lat": 56.95,
+   "lon": 51.3
+  },
+  "years": [
+   1100,
+   1950
+  ],
+  "absences": {
+   "god": "The gods of the Kalmez are those told on the page of the Udmurts.",
+   "festival": "The feasts of the Kalmez are those told on the page of the Udmurts.",
+   "rite": "The rites of the Kalmez are those told on the page of the Udmurts."
+  },
+  "forms": [
+   "Калмез"
+  ],
+  "span": "From the twelfth century to 1950",
+  "lands": "The river Kilmez and the lower Vala, in the west of the Udmurt country.",
+  "summary": "The Kalmez are the second of the two old peoples of the northern Udmurts. Their home is the river Kilmez, which has their name. In the legends they are the elder dwellers, hunters and bee keepers of great strength, who lived scattered in the forest and gave way before the more numerous Vatka.",
+  "witnesses": [
+   "Udmurt legends recorded in the nineteenth century."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1200",
+    "year": 1200,
+    "text": "The Kalmez live on the Kilmez and the lower Cheptsa."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      51.23,
+      56.35
+     ],
+     [
+      51.14,
+      56.42
+     ],
+     [
+      51.0,
+      56.45
+     ],
+     [
+      50.93,
+      56.48
+     ],
+     [
+      50.9,
+      56.49
+     ],
+     [
+      50.85,
+      56.56
+     ],
+     [
+      50.78,
+      56.66
+     ],
+     [
+      50.69,
+      56.81
+     ],
+     [
+      50.51,
+      57.16
+     ],
+     [
+      50.46,
+      57.28
+     ],
+     [
+      50.43,
+      57.37
+     ],
+     [
+      50.42,
+      57.42
+     ],
+     [
+      50.44,
+      57.46
+     ],
+     [
+      50.48,
+      57.5
+     ],
+     [
+      50.53,
+      57.52
+     ],
+     [
+      50.67,
+      57.57
+     ],
+     [
+      50.73,
+      57.59
+     ],
+     [
+      50.81,
+      57.65
+     ],
+     [
+      50.87,
+      57.68
+     ],
+     [
+      50.95,
+      57.7
+     ],
+     [
+      51.18,
+      57.73
+     ],
+     [
+      51.3,
+      57.73
+     ],
+     [
+      51.43,
+      57.71
+     ],
+     [
+      51.56,
+      57.67
+     ],
+     [
+      51.69,
+      57.61
+     ],
+     [
+      51.86,
+      57.53
+     ],
+     [
+      51.9,
+      57.5
+     ],
+     [
+      51.91,
+      57.47
+     ],
+     [
+      51.94,
+      57.44
+     ],
+     [
+      52.07,
+      57.37
+     ],
+     [
+      52.16,
+      57.32
+     ],
+     [
+      52.22,
+      57.23
+     ],
+     [
+      52.24,
+      57.1
+     ],
+     [
+      52.22,
+      56.92
+     ],
+     [
+      52.08,
+      56.38
+     ],
+     [
+      52.05,
+      56.3
+     ],
+     [
+      52.01,
+      56.24
+     ],
+     [
+      51.94,
+      56.21
+     ],
+     [
+      51.88,
+      56.21
+     ],
+     [
+      51.8,
+      56.21
+     ],
+     [
+      51.57,
+      56.22
+     ],
+     [
+      51.38,
+      56.26
+     ],
+     [
+      51.31,
+      56.29
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    1100,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994"
+   ],
+   "id": "kl-heroes",
+   "name": "The Kalmez champions",
+   "kind": "tale",
+   "line": "Hunters on golden skis who lived alone in the forest and feared no one.",
+   "text": "The Kalmez champions lived one by one on the forested hills, each a day's ski run from the next. They wore clothes of hide, kept bees in the trees and hunted on skis that crossed forty versts between breakfast and the midday meal. The best remembered are Bursin Chunypi and Selta, who cleared the pine wood with their hands. They met the Vatka champions in the contests for the Cheptsa and lost by a trick. When iron ploughs and many people came, they grew weak. The last of them, it is said, lay down under a hill on the Kilmez, and his skis turned to stone.",
+   "links": [
+    "kd-two-tribes",
+    "jf-heroes"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Shutova 2001"
+   ],
+   "place": {
+    "name": "Chabishur",
+    "lat": 56.9,
+    "lon": 52.0,
+    "exact": false
+   },
+   "id": "kl-batyr-puzhym",
+   "name": "Batyr puzhym, 'the mighty pine'",
+   "line": "A pine of some thirty metres at which the Tuklya clan held its prayers.",
+   "text": "At Chabishur, in the Uva country, stands Batyr puzhym, 'the mighty pine', a tree some thirty metres high and more than three and a half centuries old. The prayers of the Tuklya clan called Pokchi Mudor, 'the small Mudor', were tied to it.",
+   "links": [
+    "jf-vorshud",
+    "jf-lud"
+   ],
+   "short": "Batyr puzhym"
+  }
+ ]
+}

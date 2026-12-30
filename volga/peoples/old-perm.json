@@ -1,0 +1,399 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "old-perm",
+  "order": 35,
+  "name": "Perm of the Vychegda",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Komi",
+  "centre": {
+   "lat": 62.2,
+   "lon": 50.4
+  },
+  "years": [
+   1000,
+   1500
+  ],
+  "absences": {
+   "festival": "No feast of the Permians of the Vychegda is described. Epiphanius speaks only of sacrifices brought to the idols.",
+   "rite": "Their rites are those of the Komi."
+  },
+  "forms": [
+   "Пермь Вычегодская (Russian chronicles)",
+   "Permians"
+  ],
+  "span": "From the tenth century to the fifteenth, when the bishops' country became part of Muscovy",
+  "lands": "The Vychegda with the Vym, the Sysola and the lower Luza.",
+  "summary": "The Permians of the Vychegda are the Komi as Stephen found them. They paid tribute in furs to Novgorod and then to Moscow, lived in small villages along the rivers and buried their dead with the bronze pendants of their people. Epiphanius, who knew Stephen, wrote within a year of his death what the mission had met: houses of idols hung with furs, sorcerers who spoke for the old way, and a people who argued their case.",
+  "witnesses": [
+   "Epiphanius, Life of Stephen of Perm.",
+   "The Vychegda-Vym chronicle.",
+   "Burial grounds of the Vychegda."
+  ],
+  "timeline": [
+   {
+    "when": "1379",
+    "year": 1379,
+    "text": "Stephen comes to Pyras, the later Kotlas, and then to Ust-Vym."
+   },
+   {
+    "when": "1383",
+    "year": 1383,
+    "text": "He is consecrated bishop of Perm."
+   },
+   {
+    "when": "1396",
+    "year": 1396,
+    "text": "Stephen dies in Moscow."
+   },
+   {
+    "when": "1455",
+    "year": 1455,
+    "text": "Bishop Pitirim is killed by the Vogul prince Asyka at Ust-Vym."
+   }
+  ],
+  "territory": {
+   "around": 1380,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      46.41,
+      61.64
+     ],
+     [
+      46.54,
+      61.91
+     ],
+     [
+      46.75,
+      62.17
+     ],
+     [
+      47.05,
+      62.42
+     ],
+     [
+      47.4,
+      62.64
+     ],
+     [
+      47.8,
+      62.83
+     ],
+     [
+      48.25,
+      62.99
+     ],
+     [
+      48.75,
+      63.11
+     ],
+     [
+      49.28,
+      63.19
+     ],
+     [
+      49.84,
+      63.21
+     ],
+     [
+      50.44,
+      63.19
+     ],
+     [
+      51.06,
+      63.11
+     ],
+     [
+      51.62,
+      63.01
+     ],
+     [
+      52.12,
+      62.87
+     ],
+     [
+      52.56,
+      62.7
+     ],
+     [
+      52.94,
+      62.5
+     ],
+     [
+      53.22,
+      62.27
+     ],
+     [
+      53.41,
+      62.02
+     ],
+     [
+      53.5,
+      61.75
+     ],
+     [
+      53.5,
+      61.45
+     ],
+     [
+      53.38,
+      61.16
+     ],
+     [
+      53.12,
+      60.89
+     ],
+     [
+      52.75,
+      60.62
+     ],
+     [
+      52.25,
+      60.38
+     ],
+     [
+      51.8,
+      60.16
+     ],
+     [
+      51.4,
+      59.99
+     ],
+     [
+      51.05,
+      59.85
+     ],
+     [
+      50.75,
+      59.75
+     ],
+     [
+      50.44,
+      59.68
+     ],
+     [
+      50.13,
+      59.64
+     ],
+     [
+      49.81,
+      59.64
+     ],
+     [
+      49.49,
+      59.66
+     ],
+     [
+      49.09,
+      59.74
+     ],
+     [
+      48.61,
+      59.86
+     ],
+     [
+      48.06,
+      60.04
+     ],
+     [
+      47.44,
+      60.26
+     ],
+     [
+      46.96,
+      60.51
+     ],
+     [
+      46.62,
+      60.77
+     ],
+     [
+      46.42,
+      61.05
+     ],
+     [
+      46.38,
+      61.35
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1400
+   ],
+   "recorded": "c. 1396",
+   "sources": [
+    "epiphanius"
+   ],
+   "scholarship": [
+    "Konakov 1999",
+    "Savelyeva 1987"
+   ],
+   "id": "pu-idols",
+   "name": "The idols of the Permians",
+   "line": "Carved and hewn gods kept in houses of their own, hung round with the best furs.",
+   "text": "Epiphanius does not give the names of the Permian gods. He says that they were 'idols, carved, hewn and hollowed out', that they stood in the villages and at the crossroads and in special houses, and that some were greater, and gifts were brought to them by people 'who lived three days' journey off, and four, and a week'. Round them and on them hung what was brought: 'sables, martens, ermines, beavers, foxes, bears, lynxes and squirrels'. Stephen went about with his servants and burnt the idol houses, struck the idols on the head with the back of an axe, cut them down and burnt them with the furs. He would not let his men take a single skin, and the Permians wondered at it: 'How does he not take all this for his own gain?' The chronicle note on Stephen's death in 1396 counts the Golden Woman among the powers of the Permians, long before the maps put her on the Ob.",
+   "links": [
+    "pq-silver",
+    "jj-idols",
+    "ko-voipel",
+    "jj-golden-woman"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1000,
+    1400
+   ],
+   "recorded": "17th-18th century, of the 14th",
+   "sources": [
+    "ruschron: the Tale of Stephen of Perm in the Vychegda-Vym chronicle"
+   ],
+   "scholarship": [
+    "Savelyeva 1987",
+    "Konakov 1999"
+   ],
+   "place": {
+    "name": "Ust-Vym",
+    "lat": 62.23,
+    "lon": 50.39,
+    "exact": false
+   },
+   "id": "pu-ust-vym",
+   "name": "The birch of Ust-Vym",
+   "forms": [
+    "Yemdin"
+   ],
+   "line": "A great birch on the bluff where the Vym meets the Vychegda, which stood whole again each morning until the third day.",
+   "text": "At Ust-Vym, where Stephen built his first church and later his seat, the Permians had a holy place on the high bank. The Tale of Stephen kept in the Vychegda-Vym chronicle says that there stood a birch of great thickness to which all brought offerings of furs. It was hung with skins. Stephen cut at it for three days. Each night the cut closed and the tree stood whole again. Voices cried out of it and the sap ran like blood, and at its fall the earth shook. He burnt it and built the church of the Archangels Michael and Gabriel over the stump, with the altar on the very place. The Komi name of the place is Yemdin, 'the mouth of the Vym'.",
+   "links": [
+    "pu-idols",
+    "hz-trees"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1400
+   ],
+   "recorded": "19th-20th century, of the 14th",
+   "sources": [
+    "komifolk"
+   ],
+   "scholarship": [
+    "Savelyeva 1987",
+    "Konakov 1999"
+   ],
+   "place": {
+    "name": "Kortkeros",
+    "lat": 61.81,
+    "lon": 51.58,
+    "exact": false
+   },
+   "id": "pu-kort-aika",
+   "name": "Kort-Aika and the iron chain",
+   "kind": "tale",
+   "line": "The iron man who barred the Vychegda with a chain, and could be killed only by drying out.",
+   "text": "At the hill of Kortkeros, 'iron hill', lived Kort-Aika, 'the iron father-in-law'. He was a sorcerer and smith whose house, boat and clothes were of iron, and his body could not be cut. He stretched an iron chain across the Vychegda and took toll of every boat, or drowned it. When Stephen came up the river Kort-Aika stopped his boat. Stephen struck the chain with his staff, and it broke. Then he made the beer in Kort-Aika's vats stand still, or stopped the sun, and the iron man was helpless. He was killed by the people when his own daughter told that his strength left him if he went without drink.",
+   "links": [
+    "ko-todys",
+    "pu-pam"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1400
+   ],
+   "recorded": "c. 1396",
+   "sources": [
+    "epiphanius"
+   ],
+   "scholarship": [
+    "Konakov 1999",
+    "Prokhorov 1995"
+   ],
+   "id": "pu-pam",
+   "name": "Pam the sorcerer",
+   "forms": [
+    "Pam",
+    "Pansotnik"
+   ],
+   "kind": "tale",
+   "line": "The elder who spoke for the old faith, and would not walk into the fire.",
+   "text": "Epiphanius gives the opponent of Stephen a name and a speech. Pam was 'an old sorcerer, a chief of the wizards, an elder of the poisoners', and the unbaptised honoured him as a teacher. He said to the people: 'Do not leave the gods of your fathers. Listen to me, an old man and your own, not to this Russian from Moscow. What good has ever come to us from Moscow? Our gods give us the game: by them we take squirrel and sable, marten and lynx, which go even to the Horde and to Constantinople. Our faith is better. One of us goes out against a bear alone and brings it down, and with you a hundred go out and come back without. And we know at once what is done in a far country, at the ninth river, which you with your many gods do not.' Stephen proposed that the two walk together through a burning hut and under the ice of the Vychegda from one hole to another. Pam refused, saying he had not learnt to master fire and water. The people would have killed him, but Stephen sent him away. Tradition says he went to the Ob.",
+   "links": [
+    "ko-todys",
+    "pu-idols"
+   ],
+   "contested": "The speech is the work of Epiphanius, a master of style, and its words are his. Its arguments, hunting luck, the trade in furs and second sight, are what a Permian elder would have said."
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1400
+   ],
+   "recorded": "c. 1396",
+   "sources": [
+    "epiphanius"
+   ],
+   "scholarship": [
+    "Konakov 1999",
+    "Prokhorov 1995"
+   ],
+   "id": "pu-anbur",
+   "name": "Stephen's letters",
+   "forms": [
+    "Anbur"
+   ],
+   "kind": "object",
+   "line": "An alphabet of twenty-four signs made for the Permians, shaped to look like their own marks.",
+   "text": "Stephen wrote the Permian language in letters of his own making, called Anbur after the first two, An and Bur. He took the order from Greek and Slavonic, but he drew the shapes with straight strokes and angles, like the pas marks the people cut on wood. Books of the church were written in them, and for two centuries clerks used them as a secret hand. A few lines survive on icons and in margins. Komi is thus the second oldest book language among the Uralic peoples, after Hungarian.",
+   "links": [
+    "ko-pas"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1000,
+    1400
+   ],
+   "recorded": "11th-14th century",
+   "sources": [
+    "archaeology: Loyma burial ground"
+   ],
+   "scholarship": [
+    "Savelyeva 1987"
+   ],
+   "place": {
+    "name": "Loyma burial ground",
+    "lat": 60.05,
+    "lon": 49.9,
+    "exact": false
+   },
+   "id": "pu-loyma",
+   "name": "The burial ground of Loyma",
+   "line": "Graves of the Permians before Stephen, with fire, bronze birds and food for the road.",
+   "text": "At Loyma on the Luza a burial ground of the eleventh to fourteenth century shows how the Permians of the Vychegda buried their dead before baptism. Some were burnt and some laid in shallow graves lined with birch bark, with a fire lit beside or above. Women wore rattling pendants in the form of ducks and horses and of a bird with a human face, men had axes, knives and fire steels. Pots of food stood by the head. In the latest graves small crosses lie beside the old pendants.",
+   "links": [
+    "fz-pendants",
+    "pq-animal-style"
+   ]
+  }
+ ]
+}

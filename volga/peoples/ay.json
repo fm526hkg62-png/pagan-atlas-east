@@ -1,0 +1,317 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "ay",
+  "order": 103,
+  "name": "Ayle",
+  "native": "Әйле",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.4,
+   "lon": 58.6
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "absences": {
+   "god": "The powers honoured by the Ayle are those told on the page of the Bashkirs.",
+   "site": "No holy place of the Ayle is described. Caves and painted rocks along the Ay and Yuryuzan are older than the clans.",
+   "festival": "The feasts of the Ayle are those told on the page of the Bashkirs.",
+   "rite": "The clan's brand is the crescent. What is known of the clans' birds and trees is told with the Bashkirs."
+  },
+  "forms": [
+   "Әйле",
+   "Ayle; Ay, after the river"
+  ],
+  "span": "From the thirteenth century to 1950",
+  "lands": "The rivers Ay and Yuryuzan in the north-east of the Bashkir country.",
+  "summary": "The Ayle, the clan of the river Ay, hold the wooded north-eastern hills with the Kudey, Murzalar, Duvan and Kushchi, who have pages of their own. The clan explains its name as 'moon', and their tamga is a crescent. Salavat Yulayev, the Bashkir poet and leader of 1773, was of this country.",
+  "witnesses": [
+   "Clan shezhere.",
+   "Russian land charters."
+  ],
+  "timeline": [
+   {
+    "when": "1773",
+    "year": 1773,
+    "text": "Salavat Yulayev of the Shaytan-Kudey rises with Pugachev."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      58.73,
+      55.05
+     ],
+     [
+      58.66,
+      55.09
+     ],
+     [
+      58.6,
+      55.1
+     ],
+     [
+      58.53,
+      55.1
+     ],
+     [
+      58.47,
+      55.12
+     ],
+     [
+      58.43,
+      55.15
+     ],
+     [
+      58.4,
+      55.21
+     ],
+     [
+      58.37,
+      55.28
+     ],
+     [
+      58.33,
+      55.37
+     ],
+     [
+      58.31,
+      55.39
+     ],
+     [
+      58.26,
+      55.41
+     ],
+     [
+      58.19,
+      55.44
+     ],
+     [
+      58.14,
+      55.47
+     ],
+     [
+      58.11,
+      55.49
+     ],
+     [
+      58.09,
+      55.52
+     ],
+     [
+      58.08,
+      55.56
+     ],
+     [
+      58.08,
+      55.59
+     ],
+     [
+      58.13,
+      55.74
+     ],
+     [
+      58.18,
+      55.84
+     ],
+     [
+      58.2,
+      55.86
+     ],
+     [
+      58.22,
+      55.87
+     ],
+     [
+      58.23,
+      55.87
+     ],
+     [
+      58.44,
+      55.69
+     ],
+     [
+      58.5,
+      55.66
+     ],
+     [
+      58.55,
+      55.66
+     ],
+     [
+      58.86,
+      55.59
+     ],
+     [
+      58.95,
+      55.58
+     ],
+     [
+      58.96,
+      55.58
+     ],
+     [
+      58.97,
+      55.6
+     ],
+     [
+      58.97,
+      55.73
+     ],
+     [
+      58.98,
+      55.85
+     ],
+     [
+      59.02,
+      55.99
+     ],
+     [
+      59.04,
+      56.05
+     ],
+     [
+      59.07,
+      56.09
+     ],
+     [
+      59.1,
+      56.12
+     ],
+     [
+      59.12,
+      56.13
+     ],
+     [
+      59.21,
+      56.15
+     ],
+     [
+      59.31,
+      56.14
+     ],
+     [
+      59.38,
+      56.11
+     ],
+     [
+      59.44,
+      56.06
+     ],
+     [
+      59.5,
+      55.99
+     ],
+     [
+      59.57,
+      55.9
+     ],
+     [
+      59.61,
+      55.82
+     ],
+     [
+      59.62,
+      55.73
+     ],
+     [
+      59.6,
+      55.65
+     ],
+     [
+      59.55,
+      55.57
+     ],
+     [
+      59.51,
+      55.48
+     ],
+     [
+      59.5,
+      55.4
+     ],
+     [
+      59.49,
+      55.32
+     ],
+     [
+      59.51,
+      55.24
+     ],
+     [
+      59.49,
+      55.16
+     ],
+     [
+      59.45,
+      55.09
+     ],
+     [
+      59.37,
+      55.01
+     ],
+     [
+      59.16,
+      54.88
+     ],
+     [
+      59.09,
+      54.85
+     ],
+     [
+      59.03,
+      54.83
+     ],
+     [
+      59.0,
+      54.84
+     ],
+     [
+      58.96,
+      54.86
+     ],
+     [
+      58.91,
+      54.9
+     ],
+     [
+      58.79,
+      55.01
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    1200,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Kuzeev 1974"
+   ],
+   "id": "yq-moon",
+   "name": "The people of the moon",
+   "kind": "tale",
+   "line": "The clan's forefather was Ay, 'Moon', and the moon's girl with her yoke is seen from the Ay.",
+   "text": "The Ayle say that they come from a forefather named Ay, son of the legendary Oghuz, and bear the crescent as their brand. The Bashkirs tell of the moon that a girl, sent for water at night by a cruel stepmother, asked the moon to take her, and she stands in it with her yoke and pails. The new moon is greeted with a wish, hands passed over the face.",
+   "links": [
+    "qc-clan-signs",
+    "jl-sun-moon"
+   ]
+  }
+ ]
+}

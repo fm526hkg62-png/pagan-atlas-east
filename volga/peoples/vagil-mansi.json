@@ -1,0 +1,161 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "vagil-mansi",
+  "order": 60,
+  "name": "Mansi of the Vagil",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Mansi",
+  "centre": {
+   "lat": 59.55,
+   "lon": 62.5
+  },
+  "years": [
+   1600,
+   1950
+  ],
+  "absences": {
+   "god": "Their gods and spirits are those of the Mansi.",
+   "site": "No single holy place of the Mansi of the Vagil is told here.",
+   "festival": "No single feast of the Mansi of the Vagil is told here.",
+   "rite": "Their rites are those of the Mansi.",
+   "lore": "The prayers and tales written down on the Vagil are told with the western Mansi."
+  },
+  "forms": [
+   "Vagil Voguls",
+   "Vagilsk Mansi"
+  ],
+  "span": "From the seventeenth century to the twentieth",
+  "lands": "The river Vagil and the lake called Vagilsky Tuman, between the Lozva and the Pelym.",
+  "summary": "The Mansi of the Vagil lived by the river and the great marsh lake between the Lozva and the Pelym. Their western dialect was spoken in three villages in the north when Kannisto came, and he took down prayers and tales there.",
+  "witnesses": [
+   "Kannisto, 1901-1906."
+  ],
+  "timeline": [
+   {
+    "when": "1901",
+    "year": 1905,
+    "text": "Kannisto writes down the speech of three villages on the Vagil."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      61.99,
+      59.42
+     ],
+     [
+      62.11,
+      59.59
+     ],
+     [
+      62.24,
+      59.8
+     ],
+     [
+      62.28,
+      59.88
+     ],
+     [
+      62.33,
+      59.99
+     ],
+     [
+      62.36,
+      60.02
+     ],
+     [
+      62.4,
+      60.03
+     ],
+     [
+      62.46,
+      60.02
+     ],
+     [
+      62.59,
+      59.97
+     ],
+     [
+      62.65,
+      59.94
+     ],
+     [
+      62.67,
+      59.91
+     ],
+     [
+      62.83,
+      59.79
+     ],
+     [
+      62.91,
+      59.72
+     ],
+     [
+      63.08,
+      59.52
+     ],
+     [
+      63.25,
+      59.29
+     ],
+     [
+      63.32,
+      59.19
+     ],
+     [
+      63.23,
+      59.12
+     ],
+     [
+      63.15,
+      59.07
+     ],
+     [
+      63.04,
+      59.02
+     ],
+     [
+      62.93,
+      58.99
+     ],
+     [
+      62.77,
+      58.96
+     ],
+     [
+      62.63,
+      58.96
+     ],
+     [
+      62.47,
+      58.94
+     ],
+     [
+      62.35,
+      58.93
+     ],
+     [
+      62.2,
+      58.95
+     ],
+     [
+      61.95,
+      59.11
+     ],
+     [
+      61.82,
+      59.22
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,299 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "mishars",
+  "order": 84,
+  "name": "Mishar Tatars",
+  "native": "Мишәрләр",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 53.3,
+   "lon": 45.6
+  },
+  "years": [
+   1300,
+   1950
+  ],
+  "absences": {
+   "site": "No holy place of the Mishars is told apart. Their villages have the springs and saints' graves told on the page of the Volga Tatars."
+  },
+  "forms": [
+   "Мишәрләр",
+   "Meshcheryaks (older Russian usage)",
+   "Tümän"
+  ],
+  "span": "From the fourteenth century to 1950",
+  "lands": "The forest steppe west of the Volga, on the Tsna, the Moksha and the Sura, and later villages toward the Urals.",
+  "summary": "The Mishars are the western Tatars, who lived among Mordvins and Russians in the old land of the Burtas and the Meshchera. Their dialect and dress differ from Kazan. Serving men of the Moscow tsars from the fifteenth century, they kept firmly to Islam, and with it a body of lore of their own: the house serpent, the midwinter mumming and tales of a hero ancestor.",
+  "witnesses": [
+   "Russian service rolls.",
+   "Mukhamedova, 1972."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1300",
+    "year": 1300,
+    "text": "Horde lords settle Tatars on the Tsna and Moksha."
+   },
+   {
+    "when": "1452",
+    "year": 1452,
+    "text": "The Kasimov khanate is founded under Moscow."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      45.37,
+      52.61
+     ],
+     [
+      44.24,
+      52.73
+     ],
+     [
+      44.12,
+      52.81
+     ],
+     [
+      44.11,
+      52.96
+     ],
+     [
+      44.21,
+      53.17
+     ],
+     [
+      44.42,
+      53.44
+     ],
+     [
+      44.6,
+      53.64
+     ],
+     [
+      44.73,
+      53.77
+     ],
+     [
+      44.83,
+      53.82
+     ],
+     [
+      44.89,
+      53.79
+     ],
+     [
+      44.98,
+      53.78
+     ],
+     [
+      45.11,
+      53.79
+     ],
+     [
+      45.28,
+      53.81
+     ],
+     [
+      45.65,
+      53.87
+     ],
+     [
+      45.82,
+      53.89
+     ],
+     [
+      45.85,
+      53.87
+     ],
+     [
+      45.98,
+      53.82
+     ],
+     [
+      46.03,
+      53.79
+     ],
+     [
+      46.07,
+      53.75
+     ],
+     [
+      46.11,
+      53.7
+     ],
+     [
+      46.13,
+      53.65
+     ],
+     [
+      46.24,
+      53.56
+     ],
+     [
+      46.44,
+      53.44
+     ],
+     [
+      46.72,
+      53.29
+     ],
+     [
+      47.35,
+      52.97
+     ],
+     [
+      47.52,
+      52.87
+     ],
+     [
+      47.58,
+      52.82
+     ],
+     [
+      47.55,
+      52.81
+     ],
+     [
+      47.4,
+      52.79
+     ],
+     [
+      46.75,
+      52.73
+     ],
+     [
+      46.25,
+      52.67
+     ],
+     [
+      45.56,
+      52.62
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Mukhamedova 1972"
+   ],
+   "id": "kx-spirits",
+   "name": "The house snake and the yard owner",
+   "forms": [
+    "yort yelany",
+    "yort anasy",
+    "chächäk anasy"
+   ],
+   "line": "A white snake that drinks milk under the threshold is the luck of the house, and smallpox is a mother to be welcomed.",
+   "text": "The Mishars hold that a white or yellow snake lives under each good house. It is fed milk and must not be killed. If it leaves, the family dies out. The owner of the yard, yort anasy, 'mother of the homestead', is prayed to when cattle are bought. Smallpox is Chächäk anasy, 'the Mother of Flowers', an old woman who visits: she is met with sweet words and red cloth, and no one scolds or weeps while she is in the house. These are told with Muslim blessings added.",
+   "links": [
+    "jz-iyaler",
+    "jb-snake-lore"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Mukhamedova 1972"
+   ],
+   "id": "kx-nardugan",
+   "name": "The Mishar midwinter and the girls' porridge",
+   "place": {
+    "name": "The Mishar land; told of the whole people",
+    "lat": 53.25,
+    "lon": 45.88,
+    "exact": false
+   },
+   "when": "at midwinter and in spring",
+   "line": "Mummers at the solstice and a spring feast of girls on the hill.",
+   "text": "The Mishars kept Nardugan with mummers and ring divination longer than other Muslim Tatars. In spring the girls and young women went out alone to a hill or birch wood, cooked porridge and eggs, swung, sang and plaited wreaths. No men came near. An old woman poured a ladle onto the ground for the earth. Clerics wrote against both.",
+   "links": [
+    "jz-nardugan",
+    "hq-spring-farewell"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Mukhamedova 1972"
+   ],
+   "id": "kx-kurman",
+   "name": "The vowed sheep",
+   "forms": [
+    "korban",
+    "kormannyk"
+   ],
+   "place": {
+    "name": "The Mishar land; told of the whole people",
+    "lat": 53.18,
+    "lon": 45.55,
+    "exact": false
+   },
+   "line": "In sickness or drought a sheep is vowed and killed at a spring or an old graveyard.",
+   "text": "Beside the Muslim feast of sacrifice the Mishars knew the vowed offering. A family promised a sheep or a cock if the sick recovered, and killed it at the spring, the old burial ground or a lone tree, with the hide given to the mullah and the meat to the poor. Villages did the same in common for rain. The oldest graveyards, called 'the graves of the old ones', were treated with fear and gifts, though no one knew who lay in them.",
+   "links": [
+    "jz-springs",
+    "jz-rain"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Mukhamedova 1972",
+    "Zakhoder 1962"
+   ],
+   "id": "kx-origins",
+   "name": "Where the Mishars came from",
+   "kind": "tale",
+   "line": "Heirs of the Burtas and the Meshchera, of the Majgar of the Arab writers, or of the Horde's soldiers.",
+   "text": "The Mishars live where the Arab geographers set the Burtas and the Russian chronicles the Meshchera, and their name has been joined to both, and to the Majgar, the Magyars who stayed in the east. Their own legends speak of forefathers who came 'from the Golden Horde' with a lord called Bakhmet and took land on the Tsna. The family tree of the Meshchera princes makes him Bakhmet son of Usein, of the Shirin clan, who took the Meshchera country in 1298. It is likely that all are true in part: a Turkic-speaking people formed from old dwellers of the forest steppe and new masters.",
+   "links": [
+    "jt-who",
+    "hp-name",
+    "jk-julian"
+   ],
+   "contested": "The link of the name Mishar with Meshchera or with Magyar is disputed among linguists."
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "teptyars",
+  "order": 90,
+  "name": "Teptyars",
+  "native": "Типтәрләр",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.0,
+   "lon": 53.9
+  },
+  "years": [
+   1630,
+   1950
+  ],
+  "absences": {
+   "lore": "An estate and not one people, they had no tales in common. The Muslims among them shared the lore of the Tatars. The Mari and Udmurts kept their own, told with the eastern Mari and the Udmurts beyond the Kama.",
+   "rite": "An estate and not one people, they had no rites in common. The Muslims among them shared the lore of the Tatars. The Mari and Udmurts kept their own, told with the eastern Mari and the Udmurts beyond the Kama.",
+   "festival": "An estate and not one people, they had no feasts in common. The Muslims among them shared the lore of the Tatars. The Mari and Udmurts kept their own, told with the eastern Mari and the Udmurts beyond the Kama.",
+   "god": "An estate and not one people, they had no gods in common. The Muslims among them shared the lore of the Tatars. The Mari and Udmurts kept their own, told with the eastern Mari and the Udmurts beyond the Kama.",
+   "site": "No holy place of the Teptyars is named in the books used here. The groves of the Mari and Udmurts among them are told with the eastern Mari and the Udmurts beyond the Kama."
+  },
+  "forms": [
+   "Teptyars",
+   "Tiptär"
+  ],
+  "span": "From the seventeenth century to 1950",
+  "lands": "Scattered through the west and north-west of the Bashkir country, on land held from the Bashkir clans.",
+  "summary": "The Teptyars were not a people by descent but an estate: Tatars, Mari, Udmurts, Chuvash and Mordvins who settled on the land of the Bashkir clans under written agreements, and were entered in a register of their own. Most were Muslim Tatars in speech by the nineteenth century. The Mari and Udmurts among them kept the old religion, and their prayers are told on the pages of those peoples.",
+  "witnesses": [
+   "Russian registers and the reports of the Orenburg governors, 18th century."
+  ],
+  "timeline": [
+   {
+    "when": "1631",
+    "year": 1631,
+    "text": "Teptyars are first named in a paper."
+   },
+   {
+    "when": "1790",
+    "year": 1790,
+    "text": "A Teptyar regiment is formed."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      53.67,
+      55.2
+     ],
+     [
+      53.63,
+      55.4
+     ],
+     [
+      53.74,
+      55.42
+     ],
+     [
+      53.81,
+      55.43
+     ],
+     [
+      54.12,
+      55.42
+     ],
+     [
+      54.29,
+      55.27
+     ],
+     [
+      54.33,
+      55.2
+     ],
+     [
+      54.36,
+      55.15
+     ],
+     [
+      54.36,
+      55.09
+     ],
+     [
+      54.34,
+      54.98
+     ],
+     [
+      54.32,
+      54.78
+     ],
+     [
+      54.31,
+      54.73
+     ],
+     [
+      54.29,
+      54.68
+     ],
+     [
+      54.26,
+      54.65
+     ],
+     [
+      54.14,
+      54.58
+     ],
+     [
+      54.01,
+      54.55
+     ],
+     [
+      53.91,
+      54.53
+     ],
+     [
+      53.82,
+      54.53
+     ],
+     [
+      53.77,
+      54.54
+     ],
+     [
+      53.74,
+      54.56
+     ],
+     [
+      53.73,
+      54.58
+     ],
+     [
+      53.71,
+      54.65
+     ],
+     [
+      53.69,
+      54.88
+     ],
+     [
+      53.67,
+      54.95
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

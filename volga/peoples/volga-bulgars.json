@@ -1,0 +1,680 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "volga-bulgars",
+  "order": 72,
+  "name": "Volga Bulgars",
+  "native": "Bulghar",
+  "family": "Turkic",
+  "branch": "Oghur",
+  "centre": {
+   "lat": 54.98,
+   "lon": 49.05
+  },
+  "years": [
+   650,
+   1250
+  ],
+  "absences": {
+   "festival": "No feast of the Bulgars before Islam is described."
+  },
+  "forms": [
+   "Bulghar (Arabic)",
+   "Bolgary (Russian chronicles)",
+   "Saqaliba (Ibn Fadlan's word for them)"
+  ],
+  "span": "From the late seventh century to the Mongol conquest of 1236 and the last gravestones of the 1350s",
+  "lands": "The left bank of the Volga below the Kama, the lower Kama and the Cheremshan. The meeting of the Volga and the Kama, with its islands and flood meadows, has lain since the 1950s under the Kuibyshev reservoir.",
+  "summary": "The Bulgars who moved north in the seventh and eighth centuries made the first state of the middle Volga, a trading power that sent furs, slaves and honey to Central Asia. Their ruler Almish asked the caliph for teachers of Islam, and the embassy that came in 922 had Ibn Fadlan as its secretary. He wrote down what he saw of a people among whom the new faith was still spreading: their awe of thunder and of howling dogs, their snakes, the tree that gave drink, the giant from the north. The old graves at Tankeyevka and Bolshie Tarkhany show the rites that Islam ended. The Chuvash language is the living descendant of theirs.",
+  "witnesses": [
+   "Ibn Fadlan, 922.",
+   "Ibn Rusta.",
+   "Al-Gharnati, c. 1150.",
+   "Burial grounds of the eighth to tenth centuries.",
+   "Gravestones of 1281-1357."
+  ],
+  "timeline": [
+   {
+    "when": "c. 670",
+    "year": 670,
+    "text": "Kotrag's Bulgars cross the Don. They reach the middle Volga in the eighth century."
+   },
+   {
+    "when": "922",
+    "year": 922,
+    "text": "The caliph's embassy reaches Almish."
+   },
+   {
+    "when": "985",
+    "year": 985,
+    "text": "Vladimir of Kiev makes peace with the Bulgars."
+   },
+   {
+    "when": "1236",
+    "year": 1236,
+    "text": "Batu destroys the city of Bulgar."
+   },
+   {
+    "when": "1361",
+    "year": 1361,
+    "text": "Bulgar is sacked and the country turns toward Kazan."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      47.66,
+      55.35
+     ],
+     [
+      48.94,
+      55.55
+     ],
+     [
+      49.23,
+      55.58
+     ],
+     [
+      49.94,
+      55.64
+     ],
+     [
+      50.36,
+      55.66
+     ],
+     [
+      50.75,
+      55.67
+     ],
+     [
+      51.1,
+      55.67
+     ],
+     [
+      51.41,
+      55.65
+     ],
+     [
+      52.41,
+      55.52
+     ],
+     [
+      52.53,
+      55.46
+     ],
+     [
+      52.64,
+      55.34
+     ],
+     [
+      52.75,
+      55.16
+     ],
+     [
+      52.85,
+      54.94
+     ],
+     [
+      52.88,
+      54.73
+     ],
+     [
+      52.85,
+      54.53
+     ],
+     [
+      52.76,
+      54.36
+     ],
+     [
+      52.6,
+      54.2
+     ],
+     [
+      52.43,
+      54.12
+     ],
+     [
+      52.26,
+      54.12
+     ],
+     [
+      52.08,
+      54.2
+     ],
+     [
+      51.62,
+      54.61
+     ],
+     [
+      51.26,
+      54.82
+     ],
+     [
+      51.13,
+      54.87
+     ],
+     [
+      51.02,
+      54.87
+     ],
+     [
+      50.92,
+      54.83
+     ],
+     [
+      50.83,
+      54.75
+     ],
+     [
+      50.74,
+      54.69
+     ],
+     [
+      50.64,
+      54.65
+     ],
+     [
+      50.53,
+      54.62
+     ],
+     [
+      50.41,
+      54.62
+     ],
+     [
+      50.31,
+      54.64
+     ],
+     [
+      50.22,
+      54.67
+     ],
+     [
+      50.15,
+      54.73
+     ],
+     [
+      50.0,
+      54.89
+     ],
+     [
+      49.71,
+      54.8
+     ],
+     [
+      49.62,
+      54.79
+     ],
+     [
+      49.56,
+      54.79
+     ],
+     [
+      49.51,
+      54.81
+     ],
+     [
+      49.49,
+      54.85
+     ],
+     [
+      49.46,
+      54.87
+     ],
+     [
+      49.42,
+      54.85
+     ],
+     [
+      49.37,
+      54.81
+     ],
+     [
+      49.31,
+      54.74
+     ],
+     [
+      49.26,
+      54.69
+     ],
+     [
+      49.21,
+      54.66
+     ],
+     [
+      49.16,
+      54.64
+     ],
+     [
+      49.09,
+      54.64
+     ],
+     [
+      49.04,
+      54.63
+     ],
+     [
+      48.97,
+      54.6
+     ],
+     [
+      48.95,
+      54.6
+     ],
+     [
+      48.87,
+      54.65
+     ],
+     [
+      48.81,
+      54.68
+     ],
+     [
+      48.18,
+      54.88
+     ],
+     [
+      47.76,
+      54.42
+     ],
+     [
+      47.58,
+      54.23
+     ],
+     [
+      47.5,
+      54.16
+     ],
+     [
+      47.42,
+      54.14
+     ],
+     [
+      47.32,
+      54.18
+     ],
+     [
+      47.21,
+      54.26
+     ],
+     [
+      47.08,
+      54.4
+     ],
+     [
+      47.02,
+      54.54
+     ],
+     [
+      47.01,
+      54.7
+     ],
+     [
+      47.05,
+      54.86
+     ],
+     [
+      47.15,
+      55.04
+     ],
+     [
+      47.28,
+      55.18
+     ],
+     [
+      47.45,
+      55.28
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "suvars",
+   "esegels",
+   "barsils"
+  ],
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    700,
+    1400
+   ],
+   "recorded": "10th-14th century",
+   "sources": [
+    "ibnfadlan",
+    "archaeology: Bolgar"
+   ],
+   "scholarship": [
+    "Smirnov 1951",
+    "Fakhrutdinov 1984",
+    "Khuzin 2001"
+   ],
+   "place": {
+    "name": "Bolgar",
+    "lat": 54.979,
+    "lon": 49.057,
+    "exact": true
+   },
+   "id": "jp-bolgar",
+   "name": "Bolgar",
+   "line": "The capital above the Volga, where a stone city rose in the country in which Ibn Fadlan met the ruler.",
+   "text": "Ibn Fadlan found the ruler Almish in a camp of tents by a water called Khallaja, three lakes, two large and one small, a farsakh from the Volga, where the tribes gathered to him. Whether that was the site of Bolgar is not known, and a place near the village of Tri Ozera, 'Three Lakes', has been proposed. The town that grew in this country in the tenth century became Bulgar the Great, with a cathedral mosque, baths and mausoleums of white stone, most of them built under the Golden Horde. Below the oldest layers lies a settlement of the pagan time. The ruins stand above the old course of the river. Since the 1950s the wide water of the Kuibyshev reservoir has lain at the foot of the bluff, where the meadows and the old channel of the Volga used to be. The Tatars held the ruins holy and came to the graves of saints there.",
+   "links": [
+    "jp-grave-stones",
+    "jp-fadlan"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    750,
+    1000
+   ],
+   "recorded": "8th-10th century",
+   "sources": [
+    "archaeology: Tankeyevka and Bolshie Tarkhany burial grounds"
+   ],
+   "scholarship": [
+    "Smirnov 1951",
+    "Fakhrutdinov 1984",
+    "Khuzin 2001"
+   ],
+   "place": {
+    "name": "Tankeyevka burial ground",
+    "lat": 54.83,
+    "lon": 49.6,
+    "exact": false
+   },
+   "id": "jp-tankeyevka",
+   "name": "The burial ground of Tankeyevka",
+   "line": "Nearly twelve hundred graves of the Bulgars from the age when Islam was coming, with horse hides and funeral masks.",
+   "text": "Near the village of Tankeyevka, south of the Kama mouth, on the Rytvina stream in the southern part of the village, lies the largest burial ground of the early Bulgars, used from the later ninth to the tenth century. A villager struck the first grave in 1904, and 1,172 graves, pagan and Muslim, were dug between 1961 and 1988. The dead lie in narrow pits with heads to the west. At the feet of many is the hide of a horse with skull and leg bones, by the head a clay jug and a pot with meat, and with men a sabre, axe and belt. Some faces were covered with silver masks or with plates over eyes and mouth, in the manner of the Kama peoples, who are buried here beside the Bulgars. At Bolshie Tarkhany, a century older, the same rite is seen as it came from the steppe. In the later tenth century the graves change to the Muslim form, without goods, the face turned toward Mecca.",
+   "links": [
+    "jk-masks",
+    "jk-tigany"
+   ],
+   "short": "Tankeyevka"
+  },
+  {
+   "cat": "god",
+   "years": [
+    700,
+    1000
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan",
+    "ibnrusta"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Zimonyi 1990",
+    "Davletshin 1990"
+   ],
+   "id": "jp-tengri",
+   "name": "The god of the Bulgars",
+   "line": "The Sky, to whom the Bulgars bowed before they bowed toward Mecca.",
+   "text": "No writer names the high god of the Volga Bulgars before Islam. Their kin on the Danube called him Tangra and their descendants the Chuvash call him Tura, both forms of Tengri, the Sky. Ibn Rusta says that most of them had already taken Islam about 900 and that the rest 'bow down before any friend they meet', a foreigner's way of noting the Turkic greeting. Ibn Fadlan shows the first Muslims among them still mixing old and new: the ruler's name was read in the Friday prayer with the old title, and women and men bathed together in the river.",
+   "links": [
+    "kv-tengri",
+    "jv-tura"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    700,
+    1000
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Zimonyi 1990"
+   ],
+   "id": "jp-fadlan",
+   "name": "What Ibn Fadlan saw",
+   "place": {
+    "name": "The Bulgar land; told of the whole people",
+    "lat": 55.26,
+    "lon": 48.96,
+    "exact": false
+   },
+   "line": "Thunder, howling dogs, harmless snakes and a hanged wise man: the customs of the Bulgars in the year of their conversion.",
+   "text": "Ibn Fadlan stayed with the Bulgars from May 922. He notes these things. 'They hold the howling of dogs a great blessing and rejoice at it, and say: a year of plenty, of blessing and of peace.' When lightning strikes a house, 'they do not go near it and leave it as it is, with all that is in it, man and goods, until time destroys it, and they say: this is a house on whose people there is wrath'. Snakes are very many, and no one kills them. 'When they see a man who is quick and knows things, they say: this one is fit to serve our Lord. They take him, put a rope on his neck and hang him on a tree until he falls apart.' The king's interpreter gave him a case: a clever man from Sind, who had been in the king's service, was taken by the men who travelled with him by boat and hanged from a high tree. At a death the men weep, not the women. They stand at the door of the dead man's tent and cry aloud, the slaves lash themselves with plaited leather, a banner is set at the door and his weapons are laid round the grave. They mourn for two years. Then the banner is taken down, the kin cut their hair and give a feast to show that the mourning is over, much as the Chuvash end theirs with the feast of the post.",
+   "links": [
+    "jp-bolgar",
+    "jp-wonders",
+    "jv-yupa"
+   ],
+   "contested": "The hanging of the clever man has been read as a sacrifice to the Sky, to whom the best is sent. His other notes agree with later Chuvash custom, in which a place struck by lightning is fenced and left."
+  },
+  {
+   "cat": "lore",
+   "years": [
+    922,
+    922
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Khakimzyanov 1978",
+    "Davletshin 1990"
+   ],
+   "id": "jp-wonders",
+   "name": "The wonders of the northern sky",
+   "kind": "tale",
+   "line": "Riders fighting in a red sky, nights too short to cook a pot, a tree that runs with drink, and a giant from Gog and Magog.",
+   "text": "On his first night Ibn Fadlan saw the sky turn red before sunset and heard a great noise, 'and there was a cloud like fire, and in it shapes of men and horses, with bows and swords in their hands', charging one another until late. The king told him: 'Our forefathers said that these are the believing and the unbelieving jinn, who fight every evening.' He noted the short nights, in which a pot set to boil at dusk was not done by dawn. In the forest he was shown a tall tree whose trunk, cut, gave a liquid 'sweeter than honey', which made a man drunk like wine: the birch and its sap. The king told of a giant, twelve cubits tall, who came down the river from the people of the far north, and whose glance killed children and made women miscarry. They hanged him from a high tree until he died, and Ibn Fadlan was taken to see the bones.",
+   "links": [
+    "jp-fadlan",
+    "km-wisu",
+    "yu-silent-trade"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    700,
+    1400
+   ],
+   "recorded": "c. 1150 and 19th century",
+   "sources": [
+    "arabgeog",
+    "tatarfolk",
+    "chuvashfolk"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Khakimzyanov 1978",
+    "Davletshin 1990"
+   ],
+   "id": "jp-alp",
+   "name": "The giants who built the hills",
+   "forms": [
+    "Alp",
+    "Alyp"
+   ],
+   "kind": "tale",
+   "line": "A race of giants lived before people, and one of them still served the Bulgar king.",
+   "text": "Al-Gharnati writes that he saw at Bulgar, about 1136, a man of the race of the giants, more than seven cubits tall, who could carry a horse under his arm, and that the king had a coat of mail made for him, which was carried to war on a cart. The memory of Alp, the giant, is general on the Volga. Tatars and Chuvash alike say that the isolated hills are the earth he shook from his shoe, that he waded the Volga, and that he once picked up a ploughman with horse and plough and showed him to his mother, who said: 'Put him back. These are the people who will live after us.'",
+   "links": [
+    "hz-onar",
+    "jv-ulyp"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1281,
+    1357
+   ],
+   "recorded": "1281-1357",
+   "sources": [
+    "archaeology: gravestones of Bolgar"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Khakimzyanov 1978",
+    "Davletshin 1990"
+   ],
+   "id": "jp-grave-stones",
+   "name": "The gravestones of Bolgar",
+   "kind": "object",
+   "line": "Muslim epitaphs in Arabic letters whose words are in the Bulgar tongue, the forebear of Chuvash.",
+   "text": "About three hundred carved gravestones of the years 1281 to 1357 stand at Bolgar and through the old Bulgar lands. They open with Arabic verses on death, and then give the name, the father, and the date. In most of them the dates and the words for son and daughter are in a Turkic of a special kind, with r where other Turkic has z: 'jiyeti jür', seven hundred, where Tatar would say 'jide yöz'. This is the speech of the Bulgars, and its one living descendant is Chuvash. The stones are the best sign that the unbaptised Chuvash, with their Tura and their kiremet, are heirs of the people Ibn Fadlan met.",
+   "links": [
+    "jp-bolgar",
+    "jv-tura"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    900,
+    1100
+   ],
+   "recorded": "10th-11th century",
+   "sources": [
+    "archaeology: Tigashevo"
+   ],
+   "scholarship": [
+    "Fedorov-Davydov 1962",
+    "Davletshin 1990"
+   ],
+   "place": {
+    "name": "Tigashevo",
+    "lat": 55.062,
+    "lon": 47.503,
+    "exact": true
+   },
+   "id": "jp-tigashevo",
+   "name": "The sanctuary of Tigashevo",
+   "contested": "The first report spoke of further posts round the central one, of horse and bull bones in pits and of a gate to the east. A recent study of the banks and ditches does not name them.",
+   "line": "A fenced enclosure of the tenth century with the post hole of a great image at its centre.",
+   "text": "On the river Bula, at the western edge of the village of Tigashevo, a fortified place of the Bulgar age was dug in 1956, 1958 and 1959 under A. P. Smirnov, with G. A. Fedorov-Davydov in charge in the field. In its oldest layer lay a sanctuary: an enclosure of upright boards, roughly a rectangle of some fifty-four by forty-nine metres and later sixty-nine by sixty-five. One image stood in the middle, known from the pit of its great post. A second and smaller enclosure, about forty metres by thirty-five, was afterwards set to the south-east. A round ditch, 140 to 180 metres across, was dug when the first fence had been given up. In the eleventh century the sanctuary was levelled and a fort built over it, as Islam took hold. A fenced place with an image and a place of sacrifice within is what the Chuvash kiremet was.",
+   "links": [
+    "jv-kiremet",
+    "jp-bolgar"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    650,
+    1250
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Zimonyi 1990"
+   ],
+   "place": {
+    "name": "The Bulgar land; told of the whole people",
+    "lat": 54.88,
+    "lon": 49.3,
+    "exact": false
+   },
+   "id": "jp-box",
+   "name": "The man in the box",
+   "line": "One who killed by mistake was shut in a box and hung between three poles, 'between the sky and the earth'.",
+   "text": "Ibn Fadlan tells that when one of the Bulgars killed another by mistake, they made a box of khadhank wood, shut him in it with three loaves and a jug of water and nailed it up. They set up three poles like the legs of a tripod and hung the box between them, and said: 'We set him between the sky and the earth, where the rain and the sun will reach him. Perhaps God will have mercy on him.' He stayed there until time wore him away.",
+   "links": [
+    "jp-fadlan",
+    "jp-tengri"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    650,
+    1250
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Zimonyi 1990"
+   ],
+   "place": {
+    "name": "The Bulgar land; told of the whole people",
+    "lat": 55.05,
+    "lon": 48.85,
+    "exact": false
+   },
+   "id": "jp-caps",
+   "name": "Caps off before the king",
+   "line": "When the king rode through the market, every man rose and put his cap under his arm.",
+   "text": "All the Bulgars wore caps. When the king rode through the market, alone and without a guard, everyone rose, took off his cap and put it under his arm until he had passed. Those who came into his presence did the same. The Chuvash pray to Tura in that way, with the cap under the arm.",
+   "links": [
+    "jv-tura",
+    "jp-fadlan"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    650,
+    1250
+   ],
+   "recorded": "922; c. 1150",
+   "sources": [
+    "ibnfadlan",
+    "arabgeog"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Zimonyi 1990"
+   ],
+   "id": "jp-unicorn",
+   "name": "The one-horned beast",
+   "kind": "tale",
+   "line": "Near the river lived an animal smaller than a camel with one thick horn, from which the king had bowls made.",
+   "text": "Ibn Fadlan was told of a beast that lived in the wild country near the river: smaller than a camel and larger than a bull, with one thick round horn in the middle of its head. It chased riders and tossed them. The hunters shot it from the trees with poisoned arrows. He saw at the king's table three great bowls made of its horn, and some said that the beast was the rhinoceros.",
+   "links": [
+    "jp-wonders"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    650,
+    1250
+   ],
+   "recorded": "c. 1150",
+   "sources": [
+    "arabgeog: after the judge Yaqub son of Numan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Zimonyi 1990"
+   ],
+   "id": "jp-healer",
+   "name": "The healer who converted the king",
+   "kind": "tale",
+   "line": "A Muslim merchant healed the king and queen on condition that they took his faith.",
+   "text": "Al-Gharnati, who had it from the Bulgar judge Yaqub son of Numan, tells how the Bulgars became Muslims. The king and the queen fell sick, and no cure helped. A Muslim merchant offered to heal them if they would take his faith, and did so. The king of the Khazars made war on them for it, and in the battle tall men on grey horses were seen fighting for the Bulgars. It is the people's own tale of the conversion, set beside the embassy of 922.",
+   "links": [
+    "jp-tengri"
+   ]
+  }
+ ]
+}

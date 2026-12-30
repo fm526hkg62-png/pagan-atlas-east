@@ -1,0 +1,289 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "permians",
+  "order": 21,
+  "name": "Permian peoples",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Permic",
+  "centre": {
+   "lat": 59.5,
+   "lon": 52.5
+  },
+  "years": [
+   -1000,
+   1950
+  ],
+  "absences": {
+   "festival": "The feasts that are recorded stand on the pages of the peoples beneath this one, such as the Udmurts, the northern Udmurts and the southern Udmurts."
+  },
+  "forms": [
+   "Permians",
+   "Пермь (Old Russian, of the Komi)",
+   "Beormas (Old English, perhaps)"
+  ],
+  "span": "From the Ananyino age of the eighth century BCE to the prayers recorded up to 1950",
+  "lands": "The basins of the Kama, the Vyatka, the Vychegda and the Pechora, from the Volga to the Urals and north to the tundra.",
+  "summary": "The Permian peoples are the Udmurts and the Komi, whose languages are as close as two cousins, and the older peoples of the Kama from whom they come. For two and a half thousand years the Kama was a road of metal and furs. Its people cast bronze in forms of their own, bird and elk and bear and a goddess with wings, hung dishes of Persian silver in their sanctuaries and heaped the bones of sacrifice in mounds that are still there. The Komi of the north were baptised by Stephen of Perm in the 1380s and kept the old world in hunters' lore and tales of sorcerers. The Udmurts kept their clan shrines, groves and priests into the twentieth century. This page tells what belongs to all. Each people and division has a page of its own.",
+  "witnesses": [
+   "Excavations along the Kama.",
+   "Epiphanius, Life of Stephen of Perm, c. 1396.",
+   "Müller, 1733.",
+   "The collectors of the nineteenth and twentieth centuries."
+  ],
+  "timeline": [
+   {
+    "when": "c. 750 BCE",
+    "year": -750,
+    "text": "The Ananyino age begins on the Kama and Vyatka."
+   },
+   {
+    "when": "c. 250 BCE",
+    "year": -250,
+    "text": "The bone bed of Glyadenovo grows from the third century BCE, over a first layer that is older."
+   },
+   {
+    "when": "c. 600",
+    "year": 600,
+    "text": "Silver from Persia and Byzantium reaches the Kama."
+   },
+   {
+    "when": "1379",
+    "year": 1379,
+    "text": "Stephen goes to the Permians of the Vychegda."
+   },
+   {
+    "when": "1472",
+    "year": 1472,
+    "text": "Great Perm is taken by Moscow."
+   },
+   {
+    "when": "1740s",
+    "year": 1745,
+    "text": "Mass baptism of the Udmurts."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "covers": [
+   "ananyino",
+   "glyadenovo",
+   "kama-chud",
+   "udmurts",
+   "komi"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -800,
+    1950
+   ],
+   "recorded": "14th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "komifolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Konakov 1999"
+   ],
+   "id": "pq-sky",
+   "name": "Inmar and Yen",
+   "forms": [
+    "Inmar (Udmurt)",
+    "Yen (Komi)"
+   ],
+   "line": "Two names of the sky god with one root, the old Permian word for the sky.",
+   "text": "The Udmurt word in and the Komi word yen both meant the sky. From the first the Udmurts made Inmar, 'the one of the sky', and the Komi kept Yen for the high god and then for the Christian God. The word is the same as Finnish ilma, 'air', and the name of the smith god Ilmarinen. In both peoples the god of the sky is a maker who shaped the world with the help and against the tricks of a companion, and who withdrew when it was done. He is called on for weather and corn. The lesser powers, of water, forest and house, are those met in daily life.",
+   "links": [
+    "jf-inmar",
+    "ko-yen",
+    "fz-sky"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "komifolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Konakov 1999"
+   ],
+   "id": "pq-masters",
+   "name": "The owners of water, forest and house",
+   "forms": [
+    "murt (Udmurt)",
+    "vasa, vörsa, olysya (Komi)"
+   ],
+   "line": "Not mothers here but men: the man of the water, the man of the wood, the one of the house.",
+   "text": "Where the Volga Finns speak of mothers, the Permians speak of men and dwellers. The Udmurt joins murt, 'man', to the place: Vumurt of the water, Nyulesmurt of the forest, Korkamurt of the house. The Komi says vasa, 'the one of the water', vörsa, 'the one of the forest', olysya, 'the dweller' of the house. They look like people, have wives, children and cattle, and deal with men as neighbours. A hunter shares his catch with the one of the forest and may hire himself to him, and a miller keeps on terms with the one of the water.",
+   "links": [
+    "jf-vumurt",
+    "jf-nyulesmurt",
+    "ko-vasa",
+    "ko-vorsa"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -300,
+    1300
+   ],
+   "recorded": "3rd century BCE-13th century",
+   "sources": [
+    "archaeology: sanctuaries of the Kama"
+   ],
+   "scholarship": [
+    "Oborin and Chagin 1988",
+    "Lepikhin and Melnichuk 1999",
+    "Shutova 2001"
+   ],
+   "id": "pq-bone-beds",
+   "name": "The bone beds",
+   "forms": [
+    "kostishche"
+   ],
+   "place": {
+    "name": "The Kama country; told of the whole people",
+    "lat": 59.55,
+    "lon": 52.86,
+    "exact": false
+   },
+   "line": "Hills of ash and burnt bone, grown over centuries from the remains of sacrifice.",
+   "text": "On the Kama and its tributaries there are places where the soil is a thick layer of ash, charcoal and burnt and split animal bone, full of small offerings. Russian peasants called them kostishche, 'bone bed', and carted the bone away for fertiliser. They are sanctuaries used for many generations. The animals killed were horses, cattle, pigs, bears and elk. Among the bones lie thousands of arrowheads, beads, coins and tiny figures cut from bronze sheet. Fires burnt on clay platforms, and the remains of each feast were left where they fell. The largest is at Glyadenovo near Perm. The later peoples of the Kama kept the habit: the Udmurts burnt the bones of every sacrifice in the grove and let the ash lie.",
+   "links": [
+    "ye-bone-bed",
+    "jf-lud"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    200,
+    1200
+   ],
+   "recorded": "3rd-12th century",
+   "sources": [
+    "archaeology: of the Kama and Vychegda"
+   ],
+   "scholarship": [
+    "Oborin 1976",
+    "Oborin and Chagin 1988",
+    "Darkevich 1976"
+   ],
+   "id": "pq-animal-style",
+   "name": "The Perm animal style",
+   "contested": "Most hold the makers of the castings on the upper Kama to be forefathers of the Komi-Permyaks. Another school (Belavin, Ivanov, Krylasova) holds the medieval people of the upper Kama to have been Ugrian, kin of the Magyars and Mansi.",
+   "kind": "object",
+   "line": "Small bronze plaques of bird, elk, bear and a winged goddess, cast for the shrine and the dress.",
+   "text": "From the third century to the twelfth the casters of the Kama and Vychegda made flat openwork plaques of bronze, a hand's breadth or less, of a kind found nowhere else. A bird with spread wings carries a human face on its breast. A bear lies with its head between its paws, as the bear's head is laid at the feast in its honour. People with elks' heads stand in rows on a beast like a lizard. A woman with wings, or with elk heads rising from her shoulders, holds children at her sides, and stands on the same beast under an arch of sky. The beast is the lower world, the people the middle, the birds and elk heads the upper. Many plaques have no loop and no wear, and were made to lie in a shrine. The style is held to show the world as the forefathers of the Komi and the Ob-Ugrians saw it, and the stories of those peoples are used to read it.",
+   "links": [
+    "km-goddess",
+    "km-elk-people",
+    "jj-bear-feast"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1300
+   ],
+   "recorded": "6th-13th century",
+   "sources": [
+    "archaeology: hoards of the Kama",
+    "siberianchron"
+   ],
+   "scholarship": [
+    "Oborin 1976",
+    "Oborin and Chagin 1988",
+    "Darkevich 1976"
+   ],
+   "id": "pq-silver",
+   "name": "Silver dishes of the East",
+   "kind": "object",
+   "line": "Bowls from the tables of Persian kings, carried north for furs and hung up as the faces of gods.",
+   "text": "More Sasanian silver has been found in the forests of the Kama than in Persia itself. From the sixth century dishes, ewers and bowls from Iran, Byzantium and Central Asia came north in exchange for furs. They were not used at table. They were buried in hoards at holy places, and many have figures scratched on them with a knife: men in three-horned crowns holding swords, elk, and suns. Among the Mansi and Khanty, who had the same custom, dishes were still kept in the sacred storehouses about 1900. There they were hung before the idol or tied on as its face, and stood for the sun and the moon. The shining round of silver was the sky made present.",
+   "links": [
+    "pq-animal-style",
+    "jl-mir-susne-khum"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "komifolk"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Konakov 1999"
+   ],
+   "id": "pq-two-makers",
+   "name": "The two who made the world",
+   "kind": "cosmos",
+   "line": "A maker and his rival, one who shapes and one who spoils or shapes the other half.",
+   "text": "Udmurts and Komi both tell of two beings at the beginning. Among the Udmurts they are Inmar and Keremet, or Inmar and Shaitan. Among the Komi they are Yen and Omöl, brothers or comrades, who came from two eggs of a duck that swam on the first sea. One dives for earth, or both make it by turns. Yen makes the sky, the sun, the tame beasts and the dove, and Omöl makes the swamp, the moon in some tellings, the beasts of the forest and the fish. The Komi do not make Omöl a devil outright. He is the lesser maker, whose works are needed too.",
+   "links": [
+    "fz-diver",
+    "jf-creation",
+    "ko-creation"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -1000,
+    1300
+   ],
+   "recorded": "Bronze Age to 13th century",
+   "sources": [
+    "archaeology: Kanin and Unya caves"
+   ],
+   "scholarship": [
+    "Kanivets 1964",
+    "Murygin 1992"
+   ],
+   "place": {
+    "name": "Kanin cave",
+    "lat": 62.027,
+    "lon": 58.178,
+    "exact": true
+   },
+   "id": "pq-kanin",
+   "name": "The Kanin cave",
+   "line": "A cave on the upper Pechora with two thousand years of offerings on its floor.",
+   "text": "On the upper Pechora, near the mouth of the Unya, a wide cave mouth opens in a limestone cliff. Its floor held thousands of offerings laid there from the late Bronze Age to the thirteenth century: arrowheads of bone, bronze and iron, pieces of bronze castings in the animal style, silver coins, beads, and the bones of bear, elk and reindeer. More than half of the animal bones are of bears, and most were broken by the visitors. The cave was a sanctuary of the hunters of the Urals, visited across the centuries by the forefathers of the Mansi and of the Komi. A second cave of the same kind lies on the Unya near by.",
+   "links": [
+    "pq-animal-style",
+    "jm-caves",
+    "pq-bone-beds"
+   ]
+  }
+ ]
+}

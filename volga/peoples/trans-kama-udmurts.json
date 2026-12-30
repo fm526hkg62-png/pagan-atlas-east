@@ -1,0 +1,313 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "trans-kama-udmurts",
+  "order": 32,
+  "name": "Udmurts beyond the Kama",
+  "native": "Кама сьӧр удмуртъёс",
+  "family": "Uralic",
+  "branch": "Udmurt",
+  "centre": {
+   "lat": 56.2,
+   "lon": 55.2
+  },
+  "years": [
+   1600,
+   1950
+  ],
+  "forms": [
+   "Кама сьӧр удмуртъёс",
+   "Zakamskie Udmurts"
+  ],
+  "span": "From about 1600, when Udmurts began to settle on Bashkir land, to the prayers recorded up to 1950",
+  "lands": "Villages on the Bystry Tanyp and the Buy, in the north-west of Bashkiria and the south of the Perm country.",
+  "summary": "From the end of the sixteenth century Udmurts moved across the Kama to Bashkir land, to be free of taxes and, later, of baptism. Their descendants were never baptised. Among them the public religion kept its full form: prayers of the village, of the district and of the whole land, held in turn by fixed villages, with priests in white coats and porridge cooked in rows of kettles. They live beside the eastern Mari, who did the same.",
+  "witnesses": [
+   "Travellers of the Academy, 1770s.",
+   "Munkácsi and Wichmann, 1885-1894.",
+   "Collectors of the twentieth century."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1600",
+    "year": 1600,
+    "text": "The first Udmurt villages beyond the Kama."
+   },
+   {
+    "when": "1740s",
+    "year": 1745,
+    "text": "New settlers arrive, fleeing baptism."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      55.1,
+      56.44
+     ],
+     [
+      55.07,
+      56.74
+     ],
+     [
+      55.07,
+      56.82
+     ],
+     [
+      55.09,
+      56.82
+     ],
+     [
+      55.16,
+      56.84
+     ],
+     [
+      55.18,
+      56.83
+     ],
+     [
+      55.22,
+      56.82
+     ],
+     [
+      55.31,
+      56.76
+     ],
+     [
+      55.4,
+      56.69
+     ],
+     [
+      55.52,
+      56.57
+     ],
+     [
+      55.53,
+      56.53
+     ],
+     [
+      55.54,
+      56.48
+     ],
+     [
+      55.54,
+      56.43
+     ],
+     [
+      55.5,
+      56.32
+     ],
+     [
+      55.46,
+      56.22
+     ],
+     [
+      55.46,
+      56.19
+     ],
+     [
+      55.48,
+      56.14
+     ],
+     [
+      55.34,
+      56.03
+     ],
+     [
+      55.39,
+      55.89
+     ],
+     [
+      55.39,
+      55.85
+     ],
+     [
+      55.37,
+      55.83
+     ],
+     [
+      55.33,
+      55.83
+     ],
+     [
+      55.16,
+      55.89
+     ],
+     [
+      55.11,
+      56.04
+     ],
+     [
+      55.04,
+      56.09
+     ],
+     [
+      55.1,
+      56.39
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Udmurts.",
+   "lore": "Their tales and their picture of the world are those of the Udmurts."
+  }
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Sadikov 2008",
+    "Minniyakhmetova 2000"
+   ],
+   "id": "ke-mor-vos",
+   "name": "The prayers of village, district and land",
+   "forms": [
+    "gurt vös",
+    "mör vös",
+    "elen vös"
+   ],
+   "place": {
+    "name": "The Udmurt villages beyond the Kama; told of the whole people",
+    "lat": 56.34,
+    "lon": 55.4,
+    "exact": false
+   },
+   "when": "in June after the sowing, and again in winter",
+   "line": "Three circles of prayer, each wider than the last, held on following weeks.",
+   "text": "Beyond the Kama the summer prayers rise in steps. First each village prays alone in its own fenced place, gurt vös. A week later the villages of a district, eight or ten together, meet for mör vös at a ground that all know. Last comes elen vös, 'the prayer of the land', to which every Udmurt village beyond the Kama sent its priests and its share. It was held in three villages by turns, year after year: Kirga, Altaevo and Starye Varyash. The animals differ by district: ewes in the villages about Tatyshly and Buraevo, an uncut ram in those about Yanaul. The priests stand in a row facing south with loaves on towels, the porridge is cooked in a line of kettles, one for each village, and every household carries its bowl home. In the cold of December the round was held again, smaller, with fir branches in place of birch.",
+   "links": [
+    "jf-gerber",
+    "ke-kirga",
+    "jf-vosyas"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Sadikov 2008"
+   ],
+   "place": {
+    "name": "Kirga",
+    "lat": 56.35,
+    "lon": 55.35,
+    "exact": false
+   },
+   "id": "ke-kirga",
+   "name": "The prayer ground of Kirga",
+   "line": "A fenced field with a hut for the kettles, one of the three seats of the prayer of the land.",
+   "text": "Outside the village of Kirga, in the south of the Perm country, a ground on a rise is fenced off for prayer. Inside are a small log hut for the vessels, the hearths in a row and a place where the priests stand. Here the villages of the northern district meet for their common prayer each June, and here in its turn the prayer of the whole land was held. The fence is mended each year by those who come, and cattle are kept out.",
+   "links": [
+    "ke-mor-vos"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Sadikov 2008"
+   ],
+   "place": {
+    "name": "Starye Varyash",
+    "lat": 56.083,
+    "lon": 55.283,
+    "exact": true
+   },
+   "id": "ke-varyash",
+   "name": "The grove of Starye Varyash",
+   "line": "One of the three villages where the prayer of the whole land was held in turn.",
+   "text": "Starye Varyash, near Yanaul, was one of the three seats of elen vös, the prayer of the land, with Kirga and Altaevo. When its turn came, the priests of every Udmurt village beyond the Kama met on its prayer field, an uncut ram was given, and the porridge was cooked in a line of kettles. The village kept its own fenced place for the village prayer besides.",
+   "links": [
+    "jf-lud",
+    "fz-keremet"
+   ],
+   "short": "Starye Varyash"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Sadikov 2008",
+    "Minniyakhmetova 2000"
+   ],
+   "id": "ke-unbaptised",
+   "name": "A people that stayed outside the church",
+   "place": {
+    "name": "The Udmurt villages beyond the Kama; told of the whole people",
+    "lat": 55.97,
+    "lon": 55.28,
+    "exact": false
+   },
+   "line": "Name giving, marriage and burial by the old men, with no priest of any book.",
+   "text": "Beyond the Kama the Udmurts were born, married and buried by their own rites. A child was named by the midwife or by an old woman, who spoke names until it grew quiet, and a second name was given if it sickened. A marriage was made by the meeting of the two kins, a prayer in each kuala and the bride's first visit to the spring. The dead were buried on the day of death or the next with a coin and bast shoes, and remembered on the third, seventh and fortieth day and at the yearly feasts. Thursday evening and Friday were the days of prayer, as among their Mari neighbours. They called themselves simply Udmurts, and the baptised ones 'Russian Udmurts'.",
+   "links": [
+    "jd-chimari",
+    "jf-ancestors"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Sadikov 2008",
+    "Minniyakhmetova 2000"
+   ],
+   "place": {
+    "name": "The Udmurt villages beyond the Kama; told of the whole people",
+    "lat": 56.12,
+    "lon": 55.35,
+    "exact": false
+   },
+   "id": "ke-bagysh",
+   "name": "Bagysh vös",
+   "when": "in summer, and again in winter",
+   "line": "The common prayer of a group of three to eight villages, held on a ground by the road in summer and in winter.",
+   "text": "Bagysh vös was the common prayer of the group of villages called Alga, from three to eight of them, at a ground by the road to Kyzyl-Yar. It was held in summer and again in winter, when it was called tol Bagysh, 'the winter Bagysh'. The prayer of the single village was held toward the field that bore rye that year, so that each village had three prayer places, used in turn until the 1950s.",
+   "links": [
+    "ke-mor-vos",
+    "ke-varyash"
+   ]
+  }
+ ]
+}

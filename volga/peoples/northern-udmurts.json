@@ -1,0 +1,482 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "northern-udmurts",
+  "order": 29,
+  "name": "Northern Udmurts",
+  "native": "Уйпал удмуртъёс",
+  "family": "Uralic",
+  "branch": "Udmurt",
+  "centre": {
+   "lat": 58.05,
+   "lon": 52.9
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "forms": [
+   "Уйпал удмуртъёс",
+   "Glazov Votyaks"
+  ],
+  "span": "From the sixteenth century to the prayers recorded up to 1950",
+  "lands": "The river Cheptsa and its tributaries, about the present Glazov and Igra.",
+  "summary": "The northern Udmurts live along the Cheptsa, where the forts of their forefathers stand on every bluff. They came under Vyatka and then Moscow early, were baptised in the eighteenth century, and kept beside the church the family kuala, the forest prayers and a great store of legend about the champions of the forts. Nikolai Pervukhin, a school inspector at Glazov, wrote down their beliefs in the 1880s.",
+  "witnesses": [
+   "Rychkov, 1770.",
+   "Pervukhin, 1888-1890.",
+   "Excavations at Idnakar."
+  ],
+  "timeline": [
+   {
+    "when": "c. 850",
+    "year": 850,
+    "text": "Idnakar is built."
+   },
+   {
+    "when": "c. 1250",
+    "year": 1250,
+    "text": "The forts of the Cheptsa are left."
+   },
+   {
+    "when": "1678",
+    "year": 1678,
+    "text": "Glazov is first recorded, as an Udmurt village."
+   },
+   {
+    "when": "1888",
+    "year": 1888,
+    "text": "Pervukhin begins to print his Sketches."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      54.88,
+      57.73
+     ],
+     [
+      54.9,
+      57.63
+     ],
+     [
+      54.89,
+      57.53
+     ],
+     [
+      54.84,
+      57.44
+     ],
+     [
+      54.78,
+      57.35
+     ],
+     [
+      54.68,
+      57.27
+     ],
+     [
+      54.57,
+      57.18
+     ],
+     [
+      54.42,
+      57.09
+     ],
+     [
+      54.28,
+      57.05
+     ],
+     [
+      54.14,
+      57.03
+     ],
+     [
+      53.99,
+      57.06
+     ],
+     [
+      53.84,
+      57.12
+     ],
+     [
+      53.69,
+      57.16
+     ],
+     [
+      53.54,
+      57.16
+     ],
+     [
+      53.39,
+      57.14
+     ],
+     [
+      53.12,
+      57.06
+     ],
+     [
+      53.02,
+      57.05
+     ],
+     [
+      52.96,
+      57.05
+     ],
+     [
+      52.9,
+      57.08
+     ],
+     [
+      52.77,
+      57.19
+     ],
+     [
+      52.7,
+      57.22
+     ],
+     [
+      52.63,
+      57.24
+     ],
+     [
+      52.55,
+      57.25
+     ],
+     [
+      52.45,
+      57.25
+     ],
+     [
+      52.35,
+      57.26
+     ],
+     [
+      52.25,
+      57.28
+     ],
+     [
+      52.16,
+      57.32
+     ],
+     [
+      52.07,
+      57.37
+     ],
+     [
+      51.94,
+      57.44
+     ],
+     [
+      51.91,
+      57.47
+     ],
+     [
+      51.9,
+      57.5
+     ],
+     [
+      51.91,
+      57.54
+     ],
+     [
+      51.96,
+      57.67
+     ],
+     [
+      52.0,
+      57.77
+     ],
+     [
+      52.05,
+      57.84
+     ],
+     [
+      52.11,
+      57.9
+     ],
+     [
+      52.17,
+      57.93
+     ],
+     [
+      52.23,
+      57.95
+     ],
+     [
+      52.3,
+      58.0
+     ],
+     [
+      52.37,
+      58.08
+     ],
+     [
+      52.44,
+      58.19
+     ],
+     [
+      52.51,
+      58.33
+     ],
+     [
+      52.58,
+      58.43
+     ],
+     [
+      52.63,
+      58.49
+     ],
+     [
+      52.68,
+      58.51
+     ],
+     [
+      52.75,
+      58.48
+     ],
+     [
+      53.05,
+      58.36
+     ],
+     [
+      53.09,
+      58.3
+     ],
+     [
+      53.09,
+      58.22
+     ],
+     [
+      53.02,
+      58.12
+     ],
+     [
+      52.82,
+      57.92
+     ],
+     [
+      52.73,
+      57.81
+     ],
+     [
+      52.73,
+      57.77
+     ],
+     [
+      52.74,
+      57.72
+     ],
+     [
+      52.77,
+      57.72
+     ],
+     [
+      52.8,
+      57.72
+     ],
+     [
+      52.85,
+      57.74
+     ],
+     [
+      52.92,
+      57.76
+     ],
+     [
+      52.98,
+      57.81
+     ],
+     [
+      53.03,
+      57.88
+     ],
+     [
+      53.09,
+      57.98
+     ],
+     [
+      53.14,
+      58.1
+     ],
+     [
+      53.19,
+      58.2
+     ],
+     [
+      53.24,
+      58.26
+     ],
+     [
+      53.3,
+      58.29
+     ],
+     [
+      53.41,
+      58.29
+     ],
+     [
+      53.55,
+      58.27
+     ],
+     [
+      53.6,
+      58.27
+     ],
+     [
+      53.66,
+      58.29
+     ],
+     [
+      53.83,
+      58.36
+     ],
+     [
+      53.92,
+      58.38
+     ],
+     [
+      54.02,
+      58.39
+     ],
+     [
+      54.13,
+      58.38
+     ],
+     [
+      54.24,
+      58.35
+     ],
+     [
+      54.34,
+      58.32
+     ],
+     [
+      54.42,
+      58.28
+     ],
+     [
+      54.49,
+      58.24
+     ],
+     [
+      54.55,
+      58.2
+     ],
+     [
+      54.61,
+      58.14
+     ],
+     [
+      54.75,
+      57.96
+     ],
+     [
+      54.83,
+      57.84
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Udmurts.",
+   "rite": "Their rites are those of the Udmurts."
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    850,
+    1950
+   ],
+   "recorded": "19th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Ivanova 1998"
+   ],
+   "id": "jh-dondy",
+   "name": "Dondy and his sons",
+   "forms": [
+    "Dondy",
+    "Idna",
+    "Gurya",
+    "Vesya",
+    "Zuy"
+   ],
+   "kind": "tale",
+   "line": "A champion and his four sons each took a hill on the Cheptsa, and Idna's bow was his undoing.",
+   "text": "Dondy came up the Cheptsa with his sons Idna, Gurya, Vesya and Zuy. When they grew up he gave each a hill, and the forts are named for them: Dondykar, Idnakar, Guryakar, Vesyakar and Zuykar. Idna was a hunter who went on golden skis and had a bow no one else could draw. He grew proud and wished to rule alone. His rivals could not match him, so they cut his bowstring part through in the night, or sawed the bridge over the stream. When his piebald horse fell through, he knew his time had come. He cursed, cut his clan mark on a stone, and shot his arrows to the four sides: 'Let my name be known only as far as these fall.' Dondy himself turned into a white swan when he died.",
+   "links": [
+    "jf-idnakar",
+    "jf-heroes",
+    "wu-swans"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994"
+   ],
+   "id": "jh-forest-prayer",
+   "name": "The prayer to the forest uncle",
+   "place": {
+    "name": "The Cheptsa country; told of the whole people",
+    "lat": 58.07,
+    "lon": 52.6,
+    "exact": false
+   },
+   "when": "in autumn, after the cattle come in",
+   "line": "The men of the village give a bull to the owner of the forest, in the forest.",
+   "text": "In autumn the northern Udmurts held a prayer for Nyulesmurt. The men went to a set place in the wood, a clearing by a great fir, with a bull or a goose bought in common. The meat was boiled, and the priest prayed with a loaf and a bowl of porridge laid on fir branches: 'Great uncle, forest father, we have grazed our herds on your land. Take your share. Keep the bear and the wolf from our cattle, and send squirrel and hazel hen to the hunters.' Bones and a share of the porridge were left on a platform in the tree.",
+   "links": [
+    "jf-nyulesmurt"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Shutova 2001"
+   ],
+   "place": {
+    "name": "Porvai",
+    "lat": 57.6,
+    "lon": 53.1,
+    "exact": false
+   },
+   "id": "jh-porvai",
+   "name": "The great kuala of Porvai",
+   "line": "A clan shrine of the north where prayers were held three times a year until 1942.",
+   "text": "At Porvai, in the Igra country, the great kuala was in use until 1942. Prayers were held in it at Easter, at Trinity and at the Protection in October, and at the last the forest man, Nyulesmurt, was honoured with a goose. In the Glazov country a holy place called Guber-vös, at Parzi, had been given up by the middle of the nineteenth century.",
+   "links": [
+    "jf-kuala",
+    "jf-nyulesmurt"
+   ]
+  }
+ ]
+}

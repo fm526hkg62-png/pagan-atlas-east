@@ -1,0 +1,371 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "southern-mansi",
+  "order": 57,
+  "name": "Southern Mansi of the Tavda",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Mansi",
+  "centre": {
+   "lat": 58.0,
+   "lon": 64.6
+  },
+  "years": [
+   1300,
+   1950
+  ],
+  "absences": {
+   "god": "The gods of the Tavda Mansi are those told on the page of the Mansi, as far as Kannisto could still record them.",
+   "festival": "No feast of the Tavda Mansi is described.",
+   "rite": "Their rites are those of the Mansi."
+  },
+  "forms": [
+   "Tavda Voguls"
+  ],
+  "span": "From the fourteenth century to the early twentieth, when the last speakers died",
+  "lands": "The lower Tavda and its lakes, at the southern edge of the forest.",
+  "summary": "The Mansi of the Tavda lived at the southern edge of their people, beside the Siberian Tatars, and were among the first that Yermak met. They were farmers, at Tabary already before the Russians came. In time they took up the Tatar and Russian languages. Their own dialect, the most unlike of all, died out in the twentieth century. Their small princedom of Tabary, on the middle Tavda, has a page of its own. The chronicle of Yermak's march keeps a scene at their holy place.",
+  "witnesses": [
+   "The Kungur and Remezov chronicles.",
+   "Munkácsi, 1889.",
+   "Kannisto, 1901-1906."
+  ],
+  "timeline": [
+   {
+    "when": "1583",
+    "year": 1583,
+    "text": "Yermak's men go up the Tavda to the Pelym border."
+   },
+   {
+    "when": "1904",
+    "year": 1904,
+    "text": "Kannisto records the Tavda dialect."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      66.15,
+      57.07
+     ],
+     [
+      65.86,
+      57.02
+     ],
+     [
+      65.57,
+      57.0
+     ],
+     [
+      63.23,
+      57.0
+     ],
+     [
+      62.76,
+      57.02
+     ],
+     [
+      62.35,
+      57.07
+     ],
+     [
+      62.21,
+      57.11
+     ],
+     [
+      62.14,
+      57.12
+     ],
+     [
+      61.99,
+      57.1
+     ],
+     [
+      61.36,
+      57.16
+     ],
+     [
+      61.14,
+      57.19
+     ],
+     [
+      60.93,
+      57.23
+     ],
+     [
+      60.74,
+      57.27
+     ],
+     [
+      60.34,
+      57.39
+     ],
+     [
+      60.22,
+      57.44
+     ],
+     [
+      60.06,
+      57.53
+     ],
+     [
+      59.93,
+      57.61
+     ],
+     [
+      59.77,
+      57.72
+     ],
+     [
+      59.61,
+      57.88
+     ],
+     [
+      59.53,
+      57.98
+     ],
+     [
+      59.46,
+      58.08
+     ],
+     [
+      59.42,
+      58.15
+     ],
+     [
+      59.37,
+      58.25
+     ],
+     [
+      59.46,
+      58.32
+     ],
+     [
+      59.66,
+      58.43
+     ],
+     [
+      59.96,
+      58.57
+     ],
+     [
+      60.36,
+      58.75
+     ],
+     [
+      60.72,
+      58.9
+     ],
+     [
+      61.02,
+      59.01
+     ],
+     [
+      61.28,
+      59.09
+     ],
+     [
+      61.49,
+      59.14
+     ],
+     [
+      61.7,
+      59.14
+     ],
+     [
+      61.9,
+      59.1
+     ],
+     [
+      62.1,
+      59.01
+     ],
+     [
+      62.44,
+      58.77
+     ],
+     [
+      62.63,
+      58.63
+     ],
+     [
+      62.69,
+      58.64
+     ],
+     [
+      62.78,
+      58.7
+     ],
+     [
+      62.9,
+      58.8
+     ],
+     [
+      63.32,
+      59.14
+     ],
+     [
+      63.36,
+      59.17
+     ],
+     [
+      63.4,
+      59.18
+     ],
+     [
+      64.1,
+      59.18
+     ],
+     [
+      64.36,
+      59.2
+     ],
+     [
+      64.85,
+      59.2
+     ],
+     [
+      65.24,
+      59.2
+     ],
+     [
+      65.55,
+      59.18
+     ],
+     [
+      65.78,
+      59.13
+     ],
+     [
+      65.93,
+      59.06
+     ],
+     [
+      66.01,
+      58.96
+     ],
+     [
+      66.1,
+      58.87
+     ],
+     [
+      66.22,
+      58.77
+     ],
+     [
+      66.36,
+      58.66
+     ],
+     [
+      66.67,
+      58.46
+     ],
+     [
+      66.78,
+      58.37
+     ],
+     [
+      66.88,
+      58.29
+     ],
+     [
+      66.94,
+      58.22
+     ],
+     [
+      67.0,
+      58.13
+     ],
+     [
+      67.05,
+      58.0
+     ],
+     [
+      67.08,
+      57.84
+     ],
+     [
+      67.11,
+      57.65
+     ],
+     [
+      67.06,
+      57.49
+     ],
+     [
+      66.94,
+      57.35
+     ],
+     [
+      66.72,
+      57.23
+     ],
+     [
+      66.44,
+      57.14
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1700
+   ],
+   "recorded": "c. 1700, of 1583",
+   "sources": [
+    "siberianchron"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935",
+    "Karjalainen 1921"
+   ],
+   "place": {
+    "name": "Chandyr on the Tavda",
+    "lat": 58.4,
+    "lon": 65.0,
+    "exact": false
+   },
+   "id": "jo-chandyr",
+   "name": "The prayer place of Chandyr",
+   "line": "'A great place of prayer' on the Tavda, where a shaman was stabbed with sabres and took no hurt.",
+   "text": "The Kungur chronicle tells that in 1583 Yermak went up the Tavda and came to the settlement of Chandyr, 'where there is a great prayer place, and they have an image, and a great sorcery'. Yermak asked the shaman whether he would cross the mountains back to Russia. The people bound the shaman tightly, 'thrust sabres and knives into his belly through and through', and laid him down until he had spoken his answer. Then they drew out the blades, he caught his blood in his hands, drank it and smeared himself, and was whole. He told Yermak that he would not go back, and that he would die here. The chronicle's drawing shows the scene.",
+   "links": [
+    "jj-shaman",
+    "jo-yermak"
+   ],
+   "short": "Chandyr"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1583,
+    1700
+   ],
+   "recorded": "c. 1700",
+   "sources": [
+    "siberianchron"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935"
+   ],
+   "id": "jo-yermak",
+   "name": "Yermak's mail and the gods of the rivers",
+   "kind": "tale",
+   "line": "After the conqueror drowned, his armour was shared out as holy things among the peoples he had fought.",
+   "text": "The Remezov chronicle tells that when Yermak drowned in the Irtysh in 1585 his body was found by Tatars, and wonders were seen at it. His two coats of mail, gifts of the tsar, were divided. One was given 'to the Belogorye idol', the great holy place of the Ob people, and was afterwards taken by Alach, the prince of Koda. The other went to a Tatar chief. Weapons and mail from enemies had long been laid before the guardians of the rivers, who were themselves warriors in armour, and the mail of the strongest enemy of all was the greatest of such gifts.",
+   "links": [
+    "kn-belogorye",
+    "kj-princes"
+   ]
+  }
+ ]
+}

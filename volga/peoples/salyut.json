@@ -1,0 +1,152 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "salyut",
+  "order": 123,
+  "name": "Salyut",
+  "native": "Һалйот",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.5,
+   "lon": 61.2
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "forms": [
+   "Salyut"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The lakes east of the Urals, on the Techa and the Miass.",
+  "summary": "The Salyut are a clan of the Bashkirs beyond the Urals. Their name is held to be that of the Mongol Saljiut.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1600",
+    "year": 1600,
+    "text": "After the fall of the khan of Siberia the Bashkirs of the east and beyond the Urals come under Moscow."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      61.42,
+      54.46
+     ],
+     [
+      61.14,
+      54.44
+     ],
+     [
+      61.09,
+      54.49
+     ],
+     [
+      61.02,
+      54.6
+     ],
+     [
+      60.93,
+      54.77
+     ],
+     [
+      60.73,
+      55.16
+     ],
+     [
+      60.62,
+      55.35
+     ],
+     [
+      60.62,
+      55.39
+     ],
+     [
+      60.65,
+      55.44
+     ],
+     [
+      60.69,
+      55.51
+     ],
+     [
+      60.81,
+      55.67
+     ],
+     [
+      60.86,
+      55.72
+     ],
+     [
+      60.91,
+      55.75
+     ],
+     [
+      60.98,
+      55.76
+     ],
+     [
+      61.08,
+      55.8
+     ],
+     [
+      61.3,
+      55.81
+     ],
+     [
+      61.36,
+      55.82
+     ],
+     [
+      61.44,
+      55.86
+     ],
+     [
+      61.47,
+      55.84
+     ],
+     [
+      61.49,
+      55.8
+     ],
+     [
+      61.5,
+      55.72
+     ],
+     [
+      61.5,
+      54.85
+     ],
+     [
+      61.49,
+      54.55
+     ],
+     [
+      61.49,
+      54.49
+     ],
+     [
+      61.47,
+      54.48
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,287 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "great-perm",
+  "order": 36,
+  "name": "Great Perm",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Komi",
+  "centre": {
+   "lat": 60.4,
+   "lon": 56.5
+  },
+  "years": [
+   1200,
+   1600
+  ],
+  "absences": {
+   "festival": "No feast of Great Perm is described.",
+   "rite": "Their rites are those of the Komi."
+  },
+  "forms": [
+   "Пермь Великая (Russian chronicles)",
+   "Cherdyn Perm"
+  ],
+  "span": "From the thirteenth century to the sixteenth",
+  "lands": "The upper Kama with the Kolva and the Vishera, about Cherdyn.",
+  "summary": "Great Perm was the Komi country on the upper Kama, with princes of its own and its chief places at Cherdyn, Pokcha, Uros and Iskor. It was baptised by Bishop Jonah in 1462, eighty years after the Vychegda, and taken by Moscow in 1472. A letter of the metropolitan, written in 1501, shows that the people still prayed to an idol named Voipel. The old gods of wood were later given saints' names.",
+  "witnesses": [
+   "The Vychegda-Vym chronicle.",
+   "Metropolitan Simon's letter of 1501.",
+   "Excavations at Iskor and Cherdyn."
+  ],
+  "timeline": [
+   {
+    "when": "1451",
+    "year": 1451,
+    "text": "Moscow sets a prince over Great Perm."
+   },
+   {
+    "when": "1462",
+    "year": 1462,
+    "text": "Bishop Jonah baptises Great Perm."
+   },
+   {
+    "when": "1472",
+    "year": 1472,
+    "text": "Moscow's army takes Iskor and Cherdyn."
+   },
+   {
+    "when": "1501",
+    "year": 1501,
+    "text": "Metropolitan Simon's letter."
+   }
+  ],
+  "territory": {
+   "around": 1450,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      54.41,
+      60.24
+     ],
+     [
+      54.54,
+      60.48
+     ],
+     [
+      54.75,
+      60.7
+     ],
+     [
+      55.05,
+      60.9
+     ],
+     [
+      55.4,
+      61.06
+     ],
+     [
+      55.8,
+      61.17
+     ],
+     [
+      56.25,
+      61.24
+     ],
+     [
+      56.75,
+      61.26
+     ],
+     [
+      57.19,
+      61.23
+     ],
+     [
+      57.56,
+      61.14
+     ],
+     [
+      57.88,
+      61.0
+     ],
+     [
+      58.12,
+      60.8
+     ],
+     [
+      58.3,
+      60.59
+     ],
+     [
+      58.4,
+      60.36
+     ],
+     [
+      58.42,
+      60.12
+     ],
+     [
+      58.38,
+      59.88
+     ],
+     [
+      58.24,
+      59.66
+     ],
+     [
+      58.03,
+      59.47
+     ],
+     [
+      57.74,
+      59.31
+     ],
+     [
+      57.36,
+      59.19
+     ],
+     [
+      56.94,
+      59.11
+     ],
+     [
+      56.46,
+      59.09
+     ],
+     [
+      55.94,
+      59.11
+     ],
+     [
+      55.36,
+      59.19
+     ],
+     [
+      54.92,
+      59.31
+     ],
+     [
+      54.61,
+      59.49
+     ],
+     [
+      54.42,
+      59.71
+     ],
+     [
+      54.38,
+      59.99
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1200,
+    1600
+   ],
+   "recorded": "1501",
+   "sources": [
+    "simon: the letter of Metropolitan Simon, 1501"
+   ],
+   "scholarship": [
+    "Konakov 1999",
+    "Oborin 1990"
+   ],
+   "id": "pv-letter",
+   "name": "The letter about Voipel",
+   "line": "Forty years after baptism the metropolitan still had to forbid an idol by name.",
+   "text": "In 1501 Metropolitan Simon wrote to Prince Matvei of Great Perm and to all the Permians, great and small. He had heard, he says, that they still lived by the old custom. They are not to serve idols nor accept their offerings, he writes, nor pray to the idol Voipel according to the old custom, nor make any heathen rites. He forbids also their marriages within the kin and the taking of a dead brother's wife, and he tells the women not to go bare headed. It is the only place where Voipel is named in a writing of the age. The chronicle note on Stephen's death in 1396 had counted the Golden Woman among the powers of the Permians.",
+   "links": [
+    "ko-voipel",
+    "kg-telpos",
+    "jj-golden-woman"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1200,
+    1600
+   ],
+   "recorded": "13th-16th century",
+   "sources": [
+    "archaeology: Iskor",
+    "ruschron"
+   ],
+   "scholarship": [
+    "Oborin 1990",
+    "Oborin and Chagin 1988"
+   ],
+   "place": {
+    "name": "Iskor",
+    "lat": 60.685,
+    "lon": 56.762,
+    "exact": true
+   },
+   "id": "pv-iskor",
+   "name": "Iskor and the Narrow Street",
+   "line": "A rock fort of the Perm princes with a cleft that washes away sin.",
+   "text": "Iskor stands on a flat-topped hill of rock above the Kolva, north of Cherdyn. It was the last stronghold of the princes of Great Perm, taken in 1472. Before it was a fort it was a holy place: a layer of bones, arrowheads and ornaments lies under the banks. In the rock of the summit is a cleft some fifty paces long and so narrow that a person must go sideways. People of the district called it the Narrow Street and held that whoever passed through it was freed of sin. A chapel was built on the hill, and the walk through the cleft went on as part of the feast.",
+   "links": [
+    "pq-bone-beds"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1200,
+    1600
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Oborin 1990",
+    "Oborin and Chagin 1988"
+   ],
+   "place": {
+    "name": "Polyud's Rock",
+    "lat": 60.474,
+    "lon": 57.019,
+    "exact": false
+   },
+   "id": "pv-polyud",
+   "name": "The rock of Polyud",
+   "kind": "tale",
+   "line": "A cliff like a great wave above the Vishera, where a champion sleeps who guarded Cherdyn.",
+   "text": "East of Cherdyn the long ridge called Polyud's Rock ends in a wall over the Vishera. The people of the country say that Polyud was a champion of great strength who lived on the hill and kept watch against the raiders from Siberia. He fought his friend Vetlan across the river for the love of the girl Vishera, hurling rocks, until she flowed between them. On the summit a hollow like a footprint is shown. When he saw that he was too heavy for the earth to bear, he went into the mountain with his sword, and he will come out at the last need.",
+   "links": [
+    "hz-chumbylat",
+    "ko-champions"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1600,
+    1800
+   ],
+   "recorded": "17th-18th century",
+   "sources": [
+    "church",
+    "archaeology"
+   ],
+   "scholarship": [
+    "Serebrennikov 1967"
+   ],
+   "id": "pv-wooden-gods",
+   "name": "The wooden gods of Perm",
+   "kind": "object",
+   "line": "Christ and the saints carved in the round and dressed, as the old gods had been.",
+   "text": "The churches of the upper Kama held carved and painted wooden figures of a kind the Orthodox church elsewhere discouraged: Christ seated in prison with his hand to his cheek, Saint Nicholas with sword and church, Saint Paraskeva. Many have the broad faces of the people who made them. They were dressed, given shoes that were found worn through in the morning, and carried about the fields. The synod ordered them removed in 1722 and the villages kept them. They are called 'the Perm gods'. The habit of a god with a body, who can be clothed and fed, passed from the old shrines into the church.",
+   "links": [
+    "pu-idols"
+   ]
+  }
+ ]
+}

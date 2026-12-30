@@ -1,0 +1,276 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "glyadenovo",
+  "order": 23,
+  "name": "People of the Glyadenovo and Pyany Bor age",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Early Permic",
+  "centre": {
+   "lat": 57.6,
+   "lon": 55.4
+  },
+  "years": [
+   -200,
+   500
+  ],
+  "absences": {
+   "god": "No god of this age is known by name. The small figures given at the bone bed are told under Cosmos and Lore.",
+   "festival": "No feast of this age is known. The gatherings at the bone bed are told under Sacred Sites.",
+   "rite": "Their rites are those of the Permian peoples."
+  },
+  "forms": [
+   "Glyadenovo culture",
+   "Pyany Bor (Cheganda) culture"
+  ],
+  "span": "From the third century BCE, with a first layer of about the sixth, to the fifth century",
+  "lands": "The middle and upper Kama about the present Perm, and the lower Kama and Belaya.",
+  "summary": "After the Ananyino age the people of the Kama formed two groups. Those of the upper river, named after the hill of Glyadenovo, are counted the forefathers of the Komi. Those of the lower Kama and the Belaya, named after the burial ground of Pyany Bor, are counted the forefathers of the Udmurts. Both left great sanctuaries and few rich graves. Their wealth went to the gods.",
+  "witnesses": [
+   "Excavations since 1896."
+  ],
+  "timeline": [
+   {
+    "when": "c. 550 BCE",
+    "year": -550,
+    "text": "The first offerings are laid at Glyadenovo."
+   },
+   {
+    "when": "c. 250 BCE",
+    "year": -250,
+    "text": "The great bone bed begins to grow."
+   },
+   {
+    "when": "c. 100",
+    "year": 100,
+    "text": "Glass beads from the Roman world reach the Kama in thousands."
+   },
+   {
+    "when": "c. 450",
+    "year": 450,
+    "text": "The bone bed is left."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      52.85,
+      57.95
+     ],
+     [
+      53.1,
+      58.3
+     ],
+     [
+      53.44,
+      58.61
+     ],
+     [
+      53.86,
+      58.89
+     ],
+     [
+      54.33,
+      59.09
+     ],
+     [
+      54.83,
+      59.23
+     ],
+     [
+      55.36,
+      59.3
+     ],
+     [
+      55.94,
+      59.3
+     ],
+     [
+      56.43,
+      59.22
+     ],
+     [
+      56.84,
+      59.06
+     ],
+     [
+      57.17,
+      58.81
+     ],
+     [
+      57.42,
+      58.49
+     ],
+     [
+      57.58,
+      58.16
+     ],
+     [
+      57.62,
+      57.82
+     ],
+     [
+      57.58,
+      57.48
+     ],
+     [
+      57.42,
+      57.12
+     ],
+     [
+      57.21,
+      56.79
+     ],
+     [
+      56.92,
+      56.48
+     ],
+     [
+      56.56,
+      56.19
+     ],
+     [
+      56.14,
+      55.91
+     ],
+     [
+      55.66,
+      55.71
+     ],
+     [
+      55.14,
+      55.57
+     ],
+     [
+      54.56,
+      55.5
+     ],
+     [
+      53.94,
+      55.5
+     ],
+     [
+      53.44,
+      55.56
+     ],
+     [
+      53.06,
+      55.69
+     ],
+     [
+      52.81,
+      55.88
+     ],
+     [
+      52.69,
+      56.12
+     ],
+     [
+      52.61,
+      56.42
+     ],
+     [
+      52.59,
+      56.76
+     ],
+     [
+      52.61,
+      57.14
+     ],
+     [
+      52.69,
+      57.56
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -550,
+    450
+   ],
+   "recorded": "6th century BCE-5th century",
+   "sources": [
+    "archaeology: Glyadenovo bone bed"
+   ],
+   "scholarship": [
+    "Lepikhin and Melnichuk 1999",
+    "Oborin and Chagin 1988"
+   ],
+   "place": {
+    "name": "Glyadenovo bone bed",
+    "lat": 57.93,
+    "lon": 56.08,
+    "exact": false
+   },
+   "id": "ye-bone-bed",
+   "name": "The Glyadenovo bone bed",
+   "line": "A hill above the Kama near Perm covered a metre deep in the ash and bones of a thousand years of sacrifice.",
+   "text": "The hill of Glyadenovo stands above the meeting of the Nizhnyaya Mulyanka and the Kama, near Perm. Its top is covered by a layer of ash and burnt bone up to a metre and a half thick. The digging of 1896 and 1897 alone took out 13,549 beads, more than ten thousand of them of gilt or yellow glass from the workshops of the Roman East, a thousand arrowheads of bone and iron, coins of the Kushan kings and many thousands of tiny figures of bronze sheet. Horses, cattle, pigs, bears and elk were killed here. The fires burnt on clay hearths, and round them stood posts and perhaps wooden figures. People came by river from far around. The place gave its name to the age. The first layers are of the late Ananyino age, about the sixth century BCE. The height of the offerings was about the turn of the eras, and they ended in the fifth century CE.",
+   "links": [
+    "pq-bone-beds",
+    "ye-figures"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -250,
+    450
+   ],
+   "recorded": "3rd century BCE-5th century",
+   "sources": [
+    "archaeology: Pyany Bor and Cheganda burial grounds"
+   ],
+   "scholarship": [
+    "Gening 1988"
+   ],
+   "place": {
+    "name": "Pyany Bor on the Kama",
+    "lat": 55.9,
+    "lon": 53.1,
+    "exact": false
+   },
+   "id": "ye-pyany-bor",
+   "name": "The Pyany Bor burial ground",
+   "line": "Graves of the lower Kama whose women wore a belt clasp shaped like an epaulette.",
+   "text": "The burial ground by the village of Pyany Bor, now Krasny Bor, lies on the Kama below the mouth of the Belaya. The women buried there wore a belt whose clasp ended in a heavy bronze piece shaped like a fringed epaulette, which rode on the hip, and temple pendants in the form of a question mark. Men had iron swords and belts with plaques. Beside the villages of this people were small offering places with bronze figures like those of Glyadenovo. Their clans are held to be the root of the Udmurt kindreds. The village stands on the Kama where the river has been widened by the Nizhnekamsk reservoir, and the low meadows below the burial ground are under water.",
+   "links": [
+    "jf-vorshud"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -250,
+    450
+   ],
+   "recorded": "3rd century BCE-5th century",
+   "sources": [
+    "archaeology: Glyadenovo bone bed"
+   ],
+   "scholarship": [
+    "Lepikhin and Melnichuk 1999",
+    "Oborin 1976"
+   ],
+   "id": "ye-figures",
+   "name": "The little figures of the bone bed",
+   "kind": "object",
+   "line": "Thousands of tiny people, riders, dogs, birds and bees cut from bronze sheet and given to the fire.",
+   "text": "The gifts most often brought to Glyadenovo were figures a few centimetres long, cut from thin bronze sheet with a chisel or roughly cast. There are men standing with arms at their sides, riders, horses, dogs, wolves, bears, hares, birds in flight, snakes, and bees or flies. Each is a prayer made solid: a man for health, a horse or a bee for the increase of horses and bees, a beast of the forest for luck in hunting. Round plaques with a boss stand for the sun.",
+   "links": [
+    "ye-bone-bed",
+    "pq-animal-style"
+   ]
+  }
+ ]
+}

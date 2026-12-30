@@ -1,0 +1,268 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "ural-mari",
+  "order": 19,
+  "name": "Mari of the Urals",
+  "native": "Урал марий",
+  "family": "Uralic",
+  "branch": "Mari",
+  "centre": {
+   "lat": 56.55,
+   "lon": 57.9
+  },
+  "years": [
+   1600,
+   1950
+  ],
+  "absences": {
+   "god": "The gods of the Ural Mari are those told on the page of the Mari.",
+   "lore": "The tales of the Ural Mari are those told on the page of the Mari.",
+   "rite": "Their rites are those of the Mari."
+  },
+  "forms": [
+   "Урал марий",
+   "Krasnoufimsk and Kungur Mari"
+  ],
+  "span": "From about 1600 to the prayers recorded up to 1950",
+  "lands": "The upper Ufa and the Sylva in the foothills of the middle Urals, about Krasnoufimsk and Achit.",
+  "summary": "The farthest group of the Mari lives in the foothills of the Urals, some six hundred kilometres east of their old home on the Volga. Their forefathers came with the first wave of settlers about 1600 and served as border guards. Like the Mari of Bashkiria they stayed unbaptised for the most part, and their villages kept their groves, their karts and the full round of the year.",
+  "witnesses": [
+   "Travellers of the Academy, 1770s.",
+   "Collectors of the twentieth century."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1600",
+    "year": 1600,
+    "text": "Mari settle on the Sylva and the Ufa."
+   },
+   {
+    "when": "1736",
+    "year": 1736,
+    "text": "Krasnoufimsk is built among their villages."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      56.9,
+      56.65
+     ],
+     [
+      56.9,
+      56.68
+     ],
+     [
+      56.92,
+      56.71
+     ],
+     [
+      56.94,
+      56.74
+     ],
+     [
+      56.99,
+      56.78
+     ],
+     [
+      57.19,
+      56.89
+     ],
+     [
+      57.45,
+      56.99
+     ],
+     [
+      57.54,
+      57.02
+     ],
+     [
+      57.62,
+      57.03
+     ],
+     [
+      57.74,
+      57.03
+     ],
+     [
+      57.8,
+      57.06
+     ],
+     [
+      57.82,
+      57.07
+     ],
+     [
+      57.91,
+      57.0
+     ],
+     [
+      58.09,
+      56.98
+     ],
+     [
+      58.25,
+      56.94
+     ],
+     [
+      58.34,
+      56.9
+     ],
+     [
+      58.45,
+      56.83
+     ],
+     [
+      58.48,
+      56.79
+     ],
+     [
+      58.52,
+      56.64
+     ],
+     [
+      58.54,
+      56.52
+     ],
+     [
+      58.53,
+      56.41
+     ],
+     [
+      58.52,
+      56.36
+     ],
+     [
+      58.51,
+      56.33
+     ],
+     [
+      58.49,
+      56.3
+     ],
+     [
+      58.45,
+      56.27
+     ],
+     [
+      58.31,
+      56.21
+     ],
+     [
+      58.13,
+      56.15
+     ],
+     [
+      58.07,
+      56.14
+     ],
+     [
+      58.03,
+      56.14
+     ],
+     [
+      57.98,
+      56.16
+     ],
+     [
+      57.94,
+      56.16
+     ],
+     [
+      57.72,
+      56.16
+     ],
+     [
+      57.58,
+      56.2
+     ],
+     [
+      57.49,
+      56.2
+     ],
+     [
+      57.37,
+      56.23
+     ],
+     [
+      57.22,
+      56.27
+     ],
+     [
+      56.96,
+      56.56
+     ],
+     [
+      56.91,
+      56.62
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "marifolk"
+   ],
+   "scholarship": [
+    "Popov and Tanygin 2003",
+    "Toydybekova 1997"
+   ],
+   "place": {
+    "name": "Groves of Yuva",
+    "lat": 56.6,
+    "lon": 57.9,
+    "exact": false
+   },
+   "id": "je-yuva",
+   "name": "The groves of Yuva",
+   "line": "A hill grove above the Ufa where the Mari of the Urals pray at the start of summer.",
+   "text": "By the village of Yuva, as by most of the Ural Mari villages, a grove on a height serves for the common prayer and another, lower and darker, for the keremet. The summer prayer is held on a Friday, the day of rest here. A horse was given in the great years, and in others a bull, sheep and geese. Round the edge of the grove the families have their own trees, where each prays with its loaf and its bowl before joining the rest.",
+   "links": [
+    "hz-kusoto",
+    "hz-kuso"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "marifolk"
+   ],
+   "scholarship": [
+    "Popov and Tanygin 2003"
+   ],
+   "id": "je-friday",
+   "name": "The Friday rest and the round of the year",
+   "place": {
+    "name": "The Mari villages on the Ufa and Sylva; told of the whole people",
+    "lat": 56.77,
+    "lon": 57.37,
+    "exact": false
+   },
+   "when": "every Friday, and at the feasts of plough, summer and harvest",
+   "line": "A weekly day without work, kept by an unbaptised people among Muslims and Christians.",
+   "text": "The Mari of the Urals keep Friday, kugarnya, as the day when no heavy work is done, the bath is heated and the head of the house prays at home. The great feasts are counted from it. The feast of the plough, the summer sacrifice and the thanksgiving of autumn each fall on a Friday, and the feast of the dead on a Thursday evening. Kugarnya is an old Mari name for the day, from kugu, 'great', and arnya, 'week' or 'holy day', and Fridays are named in the oldest prayers of the Volga too.",
+   "links": [
+    "hz-aga-payrem",
+    "hz-kuso"
+   ]
+  }
+ ]
+}

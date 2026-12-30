@@ -1,0 +1,168 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "balykchi",
+  "order": 116,
+  "name": "Balykchi",
+  "native": "Балыҡсы",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 56.15,
+   "lon": 56.6
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "forms": [
+   "Balykchi"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The river Ufa and the Tyuy, about Askino.",
+  "summary": "The Balykchi are a clan of the northern Bashkirs on the river Ufa and the Tyuy, about Askino. Their name means 'fishers'.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "1557",
+    "year": 1557,
+    "text": "The Bashkirs of the north and west come under Moscow, and the clans keep their lands by charter."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      56.31,
+      56.1
+     ],
+     [
+      56.31,
+      56.11
+     ],
+     [
+      56.33,
+      56.17
+     ],
+     [
+      56.37,
+      56.32
+     ],
+     [
+      56.41,
+      56.41
+     ],
+     [
+      56.43,
+      56.43
+     ],
+     [
+      56.53,
+      56.51
+     ],
+     [
+      56.63,
+      56.62
+     ],
+     [
+      56.68,
+      56.65
+     ],
+     [
+      56.73,
+      56.68
+     ],
+     [
+      56.78,
+      56.68
+     ],
+     [
+      56.85,
+      56.66
+     ],
+     [
+      56.91,
+      56.62
+     ],
+     [
+      57.16,
+      56.33
+     ],
+     [
+      57.24,
+      56.22
+     ],
+     [
+      57.27,
+      56.16
+     ],
+     [
+      57.28,
+      56.11
+     ],
+     [
+      57.28,
+      56.05
+     ],
+     [
+      57.27,
+      55.99
+     ],
+     [
+      57.24,
+      55.93
+     ],
+     [
+      57.2,
+      55.89
+     ],
+     [
+      57.14,
+      55.88
+     ],
+     [
+      57.06,
+      55.89
+     ],
+     [
+      56.87,
+      55.97
+     ],
+     [
+      56.78,
+      55.99
+     ],
+     [
+      56.72,
+      56.01
+     ],
+     [
+      56.56,
+      56.02
+     ],
+     [
+      56.34,
+      56.08
+     ],
+     [
+      56.32,
+      56.09
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,491 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "southern-udmurts",
+  "order": 30,
+  "name": "Southern Udmurts",
+  "native": "Лымшор удмуртъёс",
+  "family": "Uralic",
+  "branch": "Udmurt",
+  "centre": {
+   "lat": 56.35,
+   "lon": 53.0
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "forms": [
+   "Лымшор удмуртъёс",
+   "Sarapul, Yelabuga and Malmyzh Votyaks"
+  ],
+  "span": "From the sixteenth century to the prayers recorded up to 1950",
+  "lands": "The rivers Izh, Vala, Kilmez and Toyma, between the Vyatka and the Kama.",
+  "summary": "The southern Udmurts lived for centuries beside the Tatars, and their speech, dress and music show it. They held most firmly to the three public shrines: the great kuala of the clan, the fenced grove of Lud, and in some districts the hill of a deified forefather. Some villages were never baptised. Grigory Vereshchagin, himself an Udmurt, described them in the 1880s, and it was against southern Udmurts that the charge of human sacrifice was brought at Stary Multan in 1892, and thrown out.",
+  "witnesses": [
+   "Vereshchagin, 1886-1889.",
+   "Bogaevsky, 1890.",
+   "The Multan trial, 1892-1896.",
+   "Holmberg-Harva, 1911."
+  ],
+  "timeline": [
+   {
+    "when": "1552",
+    "year": 1552,
+    "text": "The southern Udmurts come under Moscow."
+   },
+   {
+    "when": "1740s",
+    "year": 1745,
+    "text": "Mass baptism. Some villages hold out."
+   },
+   {
+    "when": "1892",
+    "year": 1892,
+    "text": "Ten men of Stary Multan are charged with sacrificing a beggar."
+   },
+   {
+    "when": "1896",
+    "year": 1896,
+    "text": "They are acquitted at the third trial."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      52.05,
+      56.3
+     ],
+     [
+      52.22,
+      56.92
+     ],
+     [
+      52.28,
+      57.09
+     ],
+     [
+      52.36,
+      57.2
+     ],
+     [
+      52.45,
+      57.25
+     ],
+     [
+      52.55,
+      57.25
+     ],
+     [
+      52.63,
+      57.24
+     ],
+     [
+      52.7,
+      57.22
+     ],
+     [
+      52.77,
+      57.19
+     ],
+     [
+      52.9,
+      57.08
+     ],
+     [
+      52.96,
+      57.05
+     ],
+     [
+      53.02,
+      57.05
+     ],
+     [
+      53.12,
+      57.06
+     ],
+     [
+      53.39,
+      57.14
+     ],
+     [
+      53.54,
+      57.16
+     ],
+     [
+      53.69,
+      57.16
+     ],
+     [
+      53.84,
+      57.12
+     ],
+     [
+      53.99,
+      57.06
+     ],
+     [
+      54.1,
+      57.0
+     ],
+     [
+      54.17,
+      56.95
+     ],
+     [
+      54.2,
+      56.9
+     ],
+     [
+      54.18,
+      56.81
+     ],
+     [
+      54.14,
+      56.74
+     ],
+     [
+      54.09,
+      56.6
+     ],
+     [
+      53.97,
+      56.19
+     ],
+     [
+      53.9,
+      55.95
+     ],
+     [
+      53.86,
+      55.85
+     ],
+     [
+      53.81,
+      55.8
+     ],
+     [
+      53.74,
+      55.78
+     ],
+     [
+      53.66,
+      55.81
+     ],
+     [
+      53.41,
+      55.98
+     ],
+     [
+      53.38,
+      56.02
+     ],
+     [
+      53.36,
+      56.05
+     ],
+     [
+      53.33,
+      56.07
+     ],
+     [
+      53.29,
+      56.09
+     ],
+     [
+      53.19,
+      56.11
+     ],
+     [
+      53.09,
+      56.12
+     ],
+     [
+      52.96,
+      56.09
+     ],
+     [
+      52.9,
+      56.08
+     ],
+     [
+      52.67,
+      56.01
+     ],
+     [
+      52.55,
+      55.96
+     ],
+     [
+      52.48,
+      55.92
+     ],
+     [
+      52.45,
+      55.91
+     ],
+     [
+      52.41,
+      55.92
+     ],
+     [
+      52.37,
+      55.94
+     ],
+     [
+      52.27,
+      56.0
+     ],
+     [
+      52.17,
+      56.09
+     ],
+     [
+      52.12,
+      56.16
+     ],
+     [
+      52.08,
+      56.21
+     ],
+     [
+      52.06,
+      56.26
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Udmurts."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Shutova 2001",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "place": {
+    "name": "Kuzebaevo",
+    "lat": 56.26,
+    "lon": 52.72,
+    "exact": false
+   },
+   "id": "ji-kuzebaevo",
+   "name": "The three shrines of Kuzebaevo",
+   "line": "One village that kept a great kuala, a grove of Lud and a hill of Bulda, each with its own priests.",
+   "text": "The people of Kuzebaevo, in the far south near Alnashi, belong to three groups, and each keeps its own holy place. One prays in the Great Kuala, a log shrine standing in a wood of firs by a stream, three times a year, at Easter, at Saint Peter's day and at the Protection in October, with ducks. One prays in the Lud, a fenced grove with a hollow lime, where only men go, at night on Saint Peter's day, with a sheep or a ram. The third goes to the place of Bulda, some kilometres away. The families do not change from one to another, and a man knows from birth where he will pray. The village was never fully baptised, and the three prayers were held through the twentieth century.",
+   "links": [
+    "jf-kuala",
+    "jf-lud",
+    "ji-bulda"
+   ],
+   "short": "Kuzebaevo"
+  },
+  {
+   "cat": "site",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Shutova 2015",
+    "Shutova 2001"
+   ],
+   "place": {
+    "name": "The hill of Bulda near Kuzebaevo",
+    "lat": 56.3,
+    "lon": 52.8,
+    "exact": false
+   },
+   "id": "ji-bulda",
+   "name": "Bulda",
+   "forms": [
+    "Bulda"
+   ],
+   "line": "A forefather made holy, honoured at sixteen places along the southern edge of the Udmurt land.",
+   "text": "Bulda is a power of the southern Udmurts alone, held by many to be a forefather or founder made holy. Sixteen of his places are known, from Staraya Salya to Udmurt Saramak. The chief one was in the Ushkovsky wood near Pirogovo, and others were at Staraya Yumya, Varzi-Yatchi, Arlyanovo, Kuzebaevo and Nizhniye Yurashi. At Nizhniye Yurashi only men prayed, for five days about Saint Peter's day, until the middle of the twentieth century. Coins were laid under the tree and towels hung on it. They say that Bulda was brought there from Alnashi as an oak shoot or as ash of the fire, carried for three years along the watershed, since he may not cross running water. The place at Varzi-Yatchi is fenced, with its gate to the north, three hearths and a post.",
+   "links": [
+    "jf-heroes",
+    "jf-lud"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "laterfield: Lintrop and the Tartu volume of 2020"
+   ],
+   "scholarship": [
+    "Shutova 2001",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "place": {
+    "name": "Varkled-Bodya",
+    "lat": 56.35,
+    "lon": 53.2,
+    "exact": false
+   },
+   "id": "ji-varkled",
+   "name": "Varkled-Bodya",
+   "line": "A village of unbaptised Udmurts where the whole round of prayers is kept.",
+   "text": "Varkled-Bodya, near Agryz, is one of the villages of the south that never accepted baptism. Its people are of the Bodya clan. Their forefathers came more than three hundred years ago from Malaya Bodya, some forty kilometres to the north, fleeing baptism and want of land, and settled on the stream Varklet, which runs to the Izh. The village has its great kuala, its Lud and a prayer field. The year begins with Akashka in spring, when for some eleven days the priests lead a round of prayers at the kuala and in the field, and goes on through the summer sacrifice in the grove, the new porridge and the autumn thanksgiving. Each household had its small kuala in the yard.",
+   "links": [
+    "ji-akashka",
+    "jg-arsk",
+    "ji-round",
+    "ji-eru-karon"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Holmberg 1914"
+   ],
+   "id": "ji-akashka",
+   "name": "Akashka",
+   "forms": [
+    "Akashka",
+    "Akayashka",
+    "Byddzhym nunal"
+   ],
+   "place": {
+    "name": "The southern Udmurt land; told of the whole people",
+    "lat": 56.57,
+    "lon": 52.65,
+    "exact": false
+   },
+   "when": "in spring at the Great Day, for three days or a week",
+   "line": "The 'plough porridge' of spring, opened by driving out the Shaitan and ended with eggs rolled in the furrow.",
+   "text": "Akashka is the southern name for the spring feast, from a Turkic word for plough and porridge. On the eve the young men drive out the Shaitan. On the first day the families of each kuala gather in it, bringing loaves, eggs and a goose, and the priest prays to Inmar and the vorshud for a good year. On the following days, three in some villages and more than a week in others, the prayer is carried to the field. A furrow is drawn, eggs are rolled along it and buried, and the priest scatters seed over the people. Riders go from house to house and are given eggs, and the feast ends with a horse race and swinging.",
+   "links": [
+    "jf-gerber",
+    "jf-urves",
+    "hz-aga-payrem"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1892,
+    1896
+   ],
+   "recorded": "1892-1896",
+   "sources": [
+    "church: records of the Multan trials"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Geraci 2001"
+   ],
+   "id": "ji-multan",
+   "name": "The Multan case",
+   "kind": "tale",
+   "line": "Ten Udmurts were tried three times for killing a man for their gods, and were found innocent.",
+   "text": "In May 1892 the headless body of a Russian beggar was found on a path near the Udmurt village of Stary Multan. The local police decided that the Udmurts had sacrificed him in the kuala. Ten men were charged and seven convicted, twice, on rumour and forced confession. The writer Vladimir Korolenko attended the second trial, wrote down every word and fought the verdict in the press, and at the third trial, in 1896, with the best advocate in Russia for the defence, all were acquitted. Ethnographers gave evidence on both sides. What the trial left on record is the fullest description of the kuala of one village, its priests and its offerings of geese and bulls, and the proof that no one could show a case of human sacrifice among the Udmurts.",
+   "links": [
+    "jf-kuala",
+    "jf-vosyas"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "20th century",
+   "sources": [
+    "laterfield: Lintrop and the Tartu volume of 2020"
+   ],
+   "scholarship": [
+    "Lintrop 2003",
+    "Vladykin 1994"
+   ],
+   "place": {
+    "name": "Varkled-Bodya",
+    "lat": 56.35,
+    "lon": 53.2,
+    "exact": false
+   },
+   "id": "ji-eru-karon",
+   "name": "The boys' porridge and the girls' prayer",
+   "forms": [
+    "eru karon",
+    "nylyoslen kuriskonzy"
+   ],
+   "line": "At the spring feast the boys of sixteen to eighteen cook the ritual porridge and become full members of the village.",
+   "text": "In Varkled-Bodya the boys of sixteen to eighteen go from house to house at the spring feast, gather food and cook the ritual porridge themselves. After it they count as full members of the village. Two days later the girls hold a prayer of their own, 'the girls' praying', on a field south of the village called the field of Akashka.",
+   "links": [
+    "ji-varkled",
+    "ji-akashka"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "20th century",
+   "sources": [
+    "laterfield: Lintrop and the Tartu volume of 2020"
+   ],
+   "scholarship": [
+    "Lintrop 2003"
+   ],
+   "place": {
+    "name": "Varkled-Bodya",
+    "lat": 56.35,
+    "lon": 53.2,
+    "exact": false
+   },
+   "id": "ji-round",
+   "name": "The spring round of Varkled-Bodya",
+   "contested": "The round is described from visits made long after 1950, in a village where the old religion was never broken off.",
+   "when": "in spring, for some eleven days from a Friday",
+   "line": "Eleven days of prayers, each with its name, its place and its power.",
+   "text": "The spring feast of Varkled-Bodya runs for some eleven days. On the first Friday the kindreds visit one another. On Monday is the prayer for the corn, on Tuesday the feeding of the dead. Wednesday has no prayer and is called a day of blood. On Thursday leave is asked to enter the enclosure, and on Friday is the foal's prayer. Saturday belongs to Mu-Kylchin, the power of the earth, Sunday to the bowing to Inmar, the next Monday to Aktash, and on the Tuesday the dead are fed again. Most of the prayers are held on an open field south of the stream, called 'the calf's enclosure'. The great kuala stands in a fenced grove at the east end of the village, and the Lud on the north bank.",
+   "links": [
+    "ji-varkled",
+    "ji-eru-karon",
+    "jf-akshan",
+    "jf-kyldysin"
+   ],
+   "short": "Varkled-Bodya"
+  }
+ ]
+}

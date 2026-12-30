@@ -1,0 +1,401 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "yugra",
+  "order": 50,
+  "name": "Yugra",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Ugric",
+  "centre": {
+   "lat": 63.2,
+   "lon": 62.0
+  },
+  "years": [
+   1000,
+   1600
+  ],
+  "absences": {
+   "god": "The writers of the time name no god of the Yugra but the Golden Woman, told on the page of the Ugrians of the Urals and the Ob.",
+   "festival": "No feast of the Yugra is described.",
+   "rite": "No rite of the Yugra is described in the writing of the time."
+  },
+  "forms": [
+   "Югра (Russian chronicles)",
+   "Yura (Arab geographers)",
+   "Iuhra (Western maps)"
+  ],
+  "span": "From about 1000 to the founding of the Russian forts in the 1590s",
+  "lands": "The northern Urals and the lower Ob, as seen from Novgorod.",
+  "summary": "Yugra is the name under which the Mansi and Khanty first appear. Novgorod sent men there for tribute in furs from the eleventh century, sometimes to their cost, and Arab merchants at Bulgar heard of Yura by the Sea of Darkness. The reports are travellers' tales, and they are the oldest words we have about the peoples behind the Urals.",
+  "witnesses": [
+   "Primary Chronicle under 1096.",
+   "Novgorod chronicle under 1193.",
+   "Abu Hamid al-Gharnati, c. 1150.",
+   "'On the unknown people in the eastern land'.",
+   "The campaign rolls of 1483 and 1499."
+  ],
+  "timeline": [
+   {
+    "when": "1096",
+    "year": 1096,
+    "text": "Gyuryata Rogovich tells of the people shut in the mountain."
+   },
+   {
+    "when": "1193",
+    "year": 1193,
+    "text": "A Novgorod force is destroyed in Yugra."
+   },
+   {
+    "when": "1483",
+    "year": 1483,
+    "text": "Moscow's army reaches the Ob."
+   },
+   {
+    "when": "1499",
+    "year": 1499,
+    "text": "A second campaign takes the fort on the Lyapin and fifty princes."
+   }
+  ],
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      59.25,
+      62.75
+     ],
+     [
+      59.4,
+      63.25
+     ],
+     [
+      59.56,
+      63.75
+     ],
+     [
+      59.74,
+      64.25
+     ],
+     [
+      60.02,
+      64.71
+     ],
+     [
+      60.42,
+      65.12
+     ],
+     [
+      60.94,
+      65.49
+     ],
+     [
+      61.56,
+      65.81
+     ],
+     [
+      62.22,
+      66.09
+     ],
+     [
+      62.91,
+      66.31
+     ],
+     [
+      63.62,
+      66.49
+     ],
+     [
+      64.38,
+      66.61
+     ],
+     [
+      65.06,
+      66.66
+     ],
+     [
+      65.69,
+      66.62
+     ],
+     [
+      66.25,
+      66.5
+     ],
+     [
+      66.75,
+      66.3
+     ],
+     [
+      67.12,
+      66.03
+     ],
+     [
+      67.38,
+      65.67
+     ],
+     [
+      67.5,
+      65.25
+     ],
+     [
+      67.5,
+      64.75
+     ],
+     [
+      67.44,
+      64.25
+     ],
+     [
+      67.31,
+      63.75
+     ],
+     [
+      67.12,
+      63.25
+     ],
+     [
+      66.88,
+      62.75
+     ],
+     [
+      66.56,
+      62.31
+     ],
+     [
+      66.19,
+      61.94
+     ],
+     [
+      65.75,
+      61.62
+     ],
+     [
+      65.25,
+      61.38
+     ],
+     [
+      64.72,
+      61.16
+     ],
+     [
+      64.16,
+      60.97
+     ],
+     [
+      63.56,
+      60.81
+     ],
+     [
+      62.94,
+      60.69
+     ],
+     [
+      62.27,
+      60.62
+     ],
+     [
+      61.56,
+      60.62
+     ],
+     [
+      60.8,
+      60.69
+     ],
+     [
+      60.0,
+      60.81
+     ],
+     [
+      59.43,
+      61.03
+     ],
+     [
+      59.09,
+      61.34
+     ],
+     [
+      58.99,
+      61.75
+     ],
+     [
+      59.11,
+      62.25
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1000,
+    1600
+   ],
+   "recorded": "15th-16th century",
+   "sources": [
+    "ruschron: the campaign roll of 1499"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935"
+   ],
+   "place": {
+    "name": "Lombovozh on the Lyapin",
+    "lat": 63.69,
+    "lon": 61.48,
+    "exact": false
+   },
+   "id": "yu-lyapin",
+   "name": "The fort on the Lyapin",
+   "line": "A town of the Yugra princes at the foot of the Urals, taken by Moscow's army on skis in 1499.",
+   "text": "In the winter of 1499 some four thousand men from the Russian north crossed the Urals on skis by the pass at the head of the Shchugor. On the river Lyapin they took a town of the Yugra, which is commonly placed at Lombovozh, where the fort hill Us-syakhyl stands by the village, to which the princes of the country came in on reindeer to submit. From there they went on. The campaign roll counts thirty-three towns taken and fifty princes brought away. The country of the Lyapin and the Sosva is that of the northern Mansi, whose holy places lie along those rivers, and the forts of the songs are these.",
+   "links": [
+    "jj-songs",
+    "jm-lyapin"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1090,
+    1113
+   ],
+   "recorded": "c. 1113",
+   "sources": [
+    "pvl: under 1096"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935",
+    "Napolskikh 1991"
+   ],
+   "id": "yu-mountain",
+   "name": "The people shut in the mountain",
+   "kind": "tale",
+   "line": "'There are mountains that go down to an arm of the sea, high as the sky, and in them a great shouting.'",
+   "text": "The chronicler writes that Gyuryata Rogovich of Novgorod told him: 'I sent my servant to the Pechora, to people who pay tribute to Novgorod, and from there he went to the Yugra. The Yugra are a people whose tongue is not understood, and they are neighbours of the Samoyeds in the northern parts. The Yugra said to my servant: we have found a strange wonder. There are mountains that go down to an arm of the sea, as high as the sky, and in those mountains is a great shouting and talking, and they are cutting through the mountain, trying to hew their way out. A small window has been cut, and through it they speak, and their tongue cannot be understood, but they point at iron and make signs with their hands, asking for iron. If anyone gives them a knife or an axe, they give furs in return.' The chronicler took them for the peoples shut up by Alexander. It is the silent trade seen from the Russian side.",
+   "links": [
+    "yu-silent-trade",
+    "km-wisu"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1100,
+    1250
+   ],
+   "recorded": "c. 1150",
+   "sources": [
+    "arabgeog"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935",
+    "Napolskikh 1991"
+   ],
+   "id": "yu-silent-trade",
+   "name": "Yura by the Sea of Darkness",
+   "kind": "tale",
+   "line": "A people without war, who buy sword blades and throw them into the sea.",
+   "text": "Abu Hamid al-Gharnati heard at Bulgar of the land beyond Wisu. 'Beyond Wisu, by the Sea of Darkness, is a land called Yura. In summer their day is very long, so that the sun does not set for forty days, and in winter the night is as long. The merchants say that the darkness is not far from them, and that the people of Yura go into it with torches and find there a great tree like a village, and on it a great beast, which they say is a bird. They have no war and no horses, only great trees and forests where there is much honey and many sables.' The merchants bring unpolished sword blades and take sables for them. 'And the people of Yura take these swords and throw them into the Sea of Darkness, and God brings out for them a fish like a mountain,' from which they cut meat for months.",
+   "links": [
+    "yu-mountain",
+    "jj-ust-poluy"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1400,
+    1500
+   ],
+   "recorded": "late 15th century",
+   "sources": [
+    "unknownpeople"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935",
+    "Napolskikh 1991"
+   ],
+   "id": "yu-unknown",
+   "name": "The unknown people",
+   "kind": "tale",
+   "line": "A Novgorod trader's list of wonders beyond the Yugra: people who die for the winter and trade without speaking.",
+   "text": "A short Russian text of the late fifteenth century describes nine peoples 'in the eastern land beyond the Yugra'. Some eat one another and bring out their own children for a guest. Some 'die' each winter for two months, sitting where the cold takes them, and come to life when the sun turns. Some have mouths on the crown of the head. Some live under the ground and walk day and night with lights. Above a great river is a people whose town has no suburbs: a trader who comes finds goods laid out in the empty square, takes what he wants and leaves the price, and if he takes without paying he cannot find the way out. Behind the wonders stand real things: the winter sleep of the long night, pit houses, the masks of the bear feast and the silent barter.",
+   "links": [
+    "yu-silent-trade",
+    "jj-bear-feast"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1193,
+    1194
+   ],
+   "recorded": "13th century",
+   "sources": [
+    "ruschron: First Chronicle under 1193"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935",
+    "Napolskikh 1991"
+   ],
+   "id": "yu-1193",
+   "name": "The siege that failed",
+   "kind": "tale",
+   "line": "A Yugra prince tricked the men of Novgorod with fair words for five weeks.",
+   "text": "In 1193 a force from Novgorod under the commander Yadrei went into Yugra, took one town and besieged another for five weeks. The Yugra sent out word: 'We are gathering silver and sables and other goods. Do not destroy your own serfs and your tribute.' They were gathering fighters. When all was ready the prince invited the commander and twelve of the best men into the town and cut them down, then thirty more, then fifty. The hungry army outside was attacked, and eighty men came home the next year. The chronicle adds that one of their own had plotted with the prince.",
+   "links": [
+    "yu-lyapin",
+    "jj-songs"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1114,
+    1114
+   ],
+   "recorded": "12th century",
+   "sources": [
+    "ruschron: the Hypatian chronicle under 1114"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935"
+   ],
+   "id": "yu-squirrels",
+   "name": "Squirrels and reindeer that fall from the clouds",
+   "kind": "tale",
+   "line": "Old men of Ladoga had seen, beyond the Yugra, a cloud from which young squirrels fell and spread over the land.",
+   "text": "Under the year 1114 the chronicler writes what the men of Ladoga told him. Old men who had gone beyond the Yugra and the Samoyeds had seen in the northern lands a cloud come down, and out of it fell young squirrels, as if newly born, which grew up and spread over the land. From another cloud fell little reindeer. After the people shut in the mountain it is the oldest wonder tale of the north.",
+   "links": [
+    "yu-mountain"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1445,
+    1445
+   ],
+   "recorded": "15th century",
+   "sources": [
+    "ruschron: the Novgorod First Chronicle under 1445"
+   ],
+   "scholarship": [
+    "Bakhrushin 1935"
+   ],
+   "id": "yu-1445",
+   "name": "The stockade of 1445",
+   "kind": "tale",
+   "line": "The Yugra promised tribute and asked only for time to count themselves, then stormed the Russian camp.",
+   "text": "In 1445 two commanders of Novgorod, Vasily Shenkursky and Mikhail Yakovlev, came into Yugra with three thousand men of the Dvina and took many captives. The Yugra said: 'We wish to give you tribute. Let us count ourselves and show you our camps and places.' When they had gathered, they fell on Vasily's stockade and killed eighty men. It is the same answer that their fathers gave in 1193.",
+   "links": [
+    "yu-1193"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "komi-permyaks",
+  "order": 45,
+  "name": "Komi-Permyaks",
+  "native": "Коми-пермяккез",
+  "family": "Uralic",
+  "branch": "Komi",
+  "centre": {
+   "lat": 59.0,
+   "lon": 54.65
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "forms": [
+   "Коми-пермяккез",
+   "Permyaks"
+  ],
+  "span": "From the sixteenth century to 1950",
+  "lands": "The river Inva and the upper Kama about Kudymkar, with a northern group on the Kosa and the Lupya.",
+  "summary": "The Komi-Permyaks are the Komi of the upper Kama, heirs of the Chud whose forts stand in their fields. They became serfs of the Stroganov family from 1700 and lived by the plough. Their religion in the later record is a peasant Orthodoxy full of older things: bulls given at chapels, the dead who send sickness and are found out by a swinging axe, the Chud called to table, and two heroes, Kudym-Osh the founder and Pera the hunter.",
+  "witnesses": [
+   "Rogov, 1858-1860.",
+   "Smirnov, 1891.",
+   "Yanovich, 1903."
+  ],
+  "timeline": [
+   {
+    "when": "1462",
+    "year": 1462,
+    "text": "Baptism of Great Perm."
+   },
+   {
+    "when": "1558",
+    "year": 1558,
+    "text": "The Stroganovs receive lands on the Kama."
+   },
+   {
+    "when": "1700",
+    "year": 1700,
+    "text": "The Inva villages pass to the Stroganovs."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      55.49,
+      57.82
+     ],
+     [
+      55.29,
+      57.8
+     ],
+     [
+      55.18,
+      57.8
+     ],
+     [
+      55.03,
+      57.81
+     ],
+     [
+      54.87,
+      57.82
+     ],
+     [
+      54.81,
+      57.88
+     ],
+     [
+      54.66,
+      58.09
+     ],
+     [
+      54.55,
+      58.2
+     ],
+     [
+      54.49,
+      58.24
+     ],
+     [
+      54.42,
+      58.28
+     ],
+     [
+      54.34,
+      58.32
+     ],
+     [
+      54.13,
+      58.38
+     ],
+     [
+      54.04,
+      58.42
+     ],
+     [
+      53.97,
+      58.48
+     ],
+     [
+      53.92,
+      58.54
+     ],
+     [
+      53.9,
+      58.62
+     ],
+     [
+      53.88,
+      58.74
+     ],
+     [
+      53.85,
+      59.08
+     ],
+     [
+      53.84,
+      59.47
+     ],
+     [
+      53.82,
+      59.66
+     ],
+     [
+      53.8,
+      59.68
+     ],
+     [
+      53.72,
+      59.75
+     ],
+     [
+      53.55,
+      59.85
+     ],
+     [
+      53.36,
+      59.98
+     ],
+     [
+      53.16,
+      60.15
+     ],
+     [
+      53.18,
+      60.26
+     ],
+     [
+      53.32,
+      60.4
+     ],
+     [
+      53.57,
+      60.56
+     ],
+     [
+      53.95,
+      60.75
+     ],
+     [
+      54.29,
+      60.85
+     ],
+     [
+      54.6,
+      60.88
+     ],
+     [
+      54.89,
+      60.82
+     ],
+     [
+      55.15,
+      60.68
+     ],
+     [
+      55.52,
+      60.51
+     ],
+     [
+      55.62,
+      60.47
+     ],
+     [
+      55.73,
+      60.46
+     ],
+     [
+      55.76,
+      60.45
+     ],
+     [
+      55.78,
+      60.44
+     ],
+     [
+      55.8,
+      60.31
+     ],
+     [
+      55.79,
+      60.17
+     ],
+     [
+      55.9,
+      60.07
+     ],
+     [
+      56.05,
+      59.98
+     ],
+     [
+      56.16,
+      59.88
+     ],
+     [
+      56.3,
+      59.56
+     ],
+     [
+      56.4,
+      59.4
+     ],
+     [
+      56.38,
+      59.28
+     ],
+     [
+      56.39,
+      59.25
+     ],
+     [
+      56.49,
+      59.15
+     ],
+     [
+      56.58,
+      59.05
+     ],
+     [
+      56.64,
+      58.95
+     ],
+     [
+      56.67,
+      58.87
+     ],
+     [
+      56.22,
+      58.29
+     ],
+     [
+      56.06,
+      58.1
+     ],
+     [
+      55.91,
+      57.98
+     ],
+     [
+      55.79,
+      57.9
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Ozhegova 1971",
+    "Konakov 1999"
+   ],
+   "id": "ki-kudym-osh",
+   "name": "Kudym-Osh",
+   "forms": [
+    "Kudym-Osh"
+   ],
+   "kind": "tale",
+   "line": "'Kudym the Bear', the chief who taught his people to plough and make iron.",
+   "text": "Kudym-Osh was the son of a wise woman and a bear, or was called Osh, 'bear', for his strength. He was chief of the people of the Inva when they still lived by hunting. He moved them to the hill where the town stands, taught them to sow corn, which he brought from the south in exchange for furs, and to smelt iron. He went north in a great boat to the Voguls and brought back a wife, the daughter of their prince, and with her peace. He lived a hundred and fifty years, and when he died he told the people to bury him in a coffin of oak bound with iron, and said that he would come back as a bear to look at them. A bear seen near the town is not shot.",
+   "links": [
+    "km-kudymkar",
+    "ko-bear-oath"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Ozhegova 1971",
+    "Konakov 1999"
+   ],
+   "id": "ki-pera",
+   "name": "Pera the hunter",
+   "forms": [
+    "Pera"
+   ],
+   "kind": "tale",
+   "place": {
+    "name": "The Lupya country",
+    "lat": 60.3,
+    "lon": 54.3,
+    "exact": false
+   },
+   "line": "A giant of the northern forest who beat the forest man and a foreign champion, and asked for nothing but his woods.",
+   "text": "Pera lived on the Lupya, in the north of the Permyak country. He was so strong that he carried an elk home on his shoulder and used a pine for a ski pole. He hunted alone and shared with the forest man, until the forest man tried to cheat him of the catch. They quarrelled, and Pera shot him, or wrestled and beat him. When a foreign champion in the form of a great iron wheel rolled over the Russian army, the prince sent for Pera. He caught the wheel, broke it, and the enemy fled. The prince offered gold and a town. Pera asked only for a net of silk for catching martens and a charter giving his people their forests for ever. Then he went home and turned to stone on a hill above the Lupya. In one Permyak telling Pera is the first man, who set the yearly course of the sun.",
+   "links": [
+    "ko-champions",
+    "ko-vorsa"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Ozhegova 1971",
+    "Konakov 1999"
+   ],
+   "id": "ki-chud-memory",
+   "name": "The Chud called to table",
+   "kind": "otherworld",
+   "line": "The first people of the land are fed as forefathers at their old graves.",
+   "text": "The Permyaks say that the Chud who buried themselves were their own people in the time before the cross. Their graveyards and pits are known in each district. On the Thursday before Trinity, and whenever cattle sickened, people of the Inva and the Kosa went to such a place with pancakes, eggs and beer. They laid them on the ground and called: 'Chud grandfathers, Chud grandmothers, eat and drink, give us health.' A small log shrine stood at some of the places, with wooden figures inside to which the food was offered. The Chud could send sickness on those who forgot them or dug in their ground.",
+   "links": [
+    "km-chud-legend",
+    "ko-chud",
+    "ki-axe"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk",
+    "smirnov"
+   ],
+   "scholarship": [
+    "Panina 2020",
+    "Belitser 1958"
+   ],
+   "id": "ki-bulls",
+   "name": "The killing of the bulls",
+   "forms": [
+    "Prollaver",
+    "bykoboy"
+   ],
+   "place": {
+    "name": "Bolshaya Kocha",
+    "lat": 59.65,
+    "lon": 54.567,
+    "exact": true
+   },
+   "when": "on the day of Saints Florus and Laurus, 18 August, old style",
+   "line": "Bulls vowed in sickness are killed beside the chapel on the day of Florus and Laurus and eaten by the gathered people.",
+   "text": "The best known Permyak feast was held at the village of Bolshaya Kocha on the day of Florus and Laurus, the keepers of horses and cattle. People came from the whole country with bulls and calves vowed during the year for a recovery or a safe return. The animals were led round the chapel and killed on the green by men chosen for it. The meat was boiled in rows of kettles and eaten on the spot. The reports differ on the rest: the hides were sold for the chapel, the hindquarters went to the clergy and the breast to beggars, the heads were laid up in the chapel barn or went into the common stew, and some owners took meat home. Horses were bathed and blessed. The day is called Prollaver, from Frol and Laver, and the killing itself bykoboy. Smirnov gives up to eighty beasts for the 1870s. Malakhov saw twenty-two bulls killed in 1880 and twenty-five in 1881, and the priest Shestakov counted some forty-five in 1908 and one in 1911, when the church stopped it. Beasts were killed on the same day at Panina.",
+   "links": [
+    "ko-ilya",
+    "jf-gerber"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk",
+    "smirnov"
+   ],
+   "scholarship": [
+    "Konakov 1999",
+    "Belitser 1958"
+   ],
+   "id": "ki-axe",
+   "name": "Finding out the dead by the axe",
+   "forms": [
+    "cheröshlan"
+   ],
+   "place": {
+    "name": "The Komi-Permyak land on the Inva; told of the whole people",
+    "lat": 59.17,
+    "lon": 54.6,
+    "exact": false
+   },
+   "line": "An axe hung by a thread swings at the name of the forefather who has sent the sickness.",
+   "text": "When someone fell ill without cause, the Permyaks said that one of the dead had 'laid a hand' on him. To learn who, the family called a woman who knew how to ask. She hung an axe or a pair of shears by a thread from her fingers, or stuck a knife into a loaf held on a string, and spoke the names of the dead of the house one by one, then of the Chud, and of the saints and their chapels. The punishment sent by the dead is called myzh, the same word as among the Udmurts. At the right name the axe began to swing. Then a candle was lit for that one, a pancake or a hen was promised, and on the next day of remembrance it was carried to the grave.",
+   "links": [
+    "ki-chud-memory",
+    "jf-kutys"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Konakov 1999"
+   ],
+   "id": "ki-spirits",
+   "name": "The neighbour, the forest one and the water one",
+   "forms": [
+    "Suseddko",
+    "Vörys",
+    "Vakul",
+    "Kul"
+   ],
+   "line": "The house spirit is 'the neighbour', and the owners of wood and water keep their Komi names.",
+   "text": "The Permyaks call the keeper of the house Suseddko, from the Russian for neighbour, or Bobolö. He lives under the floor, plaits the mane of the horse he likes and presses on sleepers before a change of fortune: if his hand is shaggy it will be for good. Vörys or Vör-dyadya, 'forest uncle', is the owner of the forest, and people who are lost in the wood have crossed his road. Vakul lives in the mill pond and the deep reach of the river, with his children the kulpiyan, who come out at Christmas and are driven back at Epiphany. Others give the name kulpiyan to the spirit of the bath house.",
+   "links": [
+    "ko-olysya",
+    "ko-vorsa",
+    "ko-vasa"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Konakov 1999"
+   ],
+   "place": {
+    "name": "Chiskamor",
+    "lat": 58.95,
+    "lon": 54.95,
+    "exact": false
+   },
+   "id": "ki-chiskamor",
+   "name": "The kept wood of Chiskamor",
+   "line": "A wood in the Yusva country in which no tree might be felled.",
+   "text": "At Chiskamor, in the Yusva country, the Komi-Permyaks kept a wood in which no tree might be felled.",
+   "links": [
+    "ko-chovyu"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Konakov 1999"
+   ],
+   "place": {
+    "name": "The Komi-Permyak land on the Inva; told of the whole people",
+    "lat": 59.08,
+    "lon": 54.5,
+    "exact": false
+   },
+   "id": "ki-kabala",
+   "name": "The letter to the forest man",
+   "forms": [
+    "kabala"
+   ],
+   "line": "When a cow or horse was lost in the wood, a petition was written on birch bark and left for the forest spirit.",
+   "text": "When a cow or a horse was lost in the forest, the Komi-Permyaks wrote a kabala, a petition, to the forest man on a piece of birch bark, asking for the beast back, and left it in the wood for him, often with a gift. The word is that of a Russian bond of debt.",
+   "links": [
+    "ki-spirits",
+    "ko-vorsa"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Konakov 1999"
+   ],
+   "place": {
+    "name": "The Komi-Permyak land on the Inva; told of the whole people",
+    "lat": 58.92,
+    "lon": 54.8,
+    "exact": false
+   },
+   "id": "ki-chud-treading",
+   "name": "Treading out the chuds",
+   "when": "at Epiphany",
+   "line": "At Epiphany people went round trampling and driving out the chuds, here the unclean spirits of midwinter.",
+   "text": "At Epiphany the Komi-Permyaks and the Komi of the Yazva went round the yards and the fields trampling and driving out the chuds. The word has two meanings among them. The Chud are the old people of the land, who went under the earth. The chuds driven out at Epiphany are unclean spirits, who come out at Christmas with the kulpiyan.",
+   "links": [
+    "km-chud-legend",
+    "ki-spirits"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "permyakfolk"
+   ],
+   "scholarship": [
+    "Konakov 1999"
+   ],
+   "id": "ki-ikota",
+   "name": "The ikota that has a name",
+   "forms": [
+    "ikota",
+    "sheva"
+   ],
+   "line": "The being that enters a person speaks through him and gives its own name.",
+   "text": "The Komi-Permyaks tell of ikota, a being sent by a sorcerer that enters a person, most often a woman, and speaks through her in a voice not her own. It has a name of its own, such as Ivan Mikhailovich or Gut Gutovich, asks for the food it likes and foretells. The Komi of the Vychegda call the same thing sheva, and the Russians of the Pinega, like the Permyaks, ikota.",
+   "links": [
+    "ki-spirits"
+   ]
+  }
+ ]
+}

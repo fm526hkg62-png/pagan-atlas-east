@@ -1,0 +1,2502 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "mansi",
+  "order": 51,
+  "name": "Mansi",
+  "native": "Мāньси",
+  "family": "Uralic",
+  "branch": "Mansi",
+  "centre": {
+   "lat": 62.6,
+   "lon": 60.9
+  },
+  "years": [
+   1000,
+   1950
+  ],
+  "forms": [
+   "Мāньси (their own name)",
+   "Voguls (older Russian and Western writers)",
+   "Vogulichi (chronicles)"
+  ],
+  "span": "From the first notices about the year 1000 to the sacrifices recorded up to 1950",
+  "lands": "Both slopes of the Urals from the Chusovaya north to the Lyapin, and the rivers Sosva, Lozva, Pelym, Konda and Tavda.",
+  "summary": "The Mansi are the western of the two Ob-Ugrian peoples. In the fifteenth century their princes of Pelym raided across the Urals to the Vychegda, and Russian settlers on the Kama feared them. By 1900 only the northern groups, on the Sosva and the upper Lozva, lived fully in the old way, and from them come the great collections of sacred songs. Those songs tell the family of the gods more completely than any other source of the region: the father Numi-Torum, the mother Kaltash, their seven sons, each lord of a river or a land, and the youngest, Mir-susne-khum, who rides round the world each night. This page tells what all the Mansi share. Each division has a page of its own.",
+  "witnesses": [
+   "Russian chronicles, 1396-1499.",
+   "Siberian chronicles.",
+   "Novitsky, 1715.",
+   "Reguly, 1843-1844.",
+   "Gondatti, 1888.",
+   "Munkácsi, 1888-1889.",
+   "Kannisto, 1901-1906.",
+   "Chernetsov, 1925-1938."
+  ],
+  "timeline": [
+   {
+    "when": "1396",
+    "year": 1396,
+    "text": "The chronicle first names the Voguls."
+   },
+   {
+    "when": "1455",
+    "year": 1455,
+    "text": "The Pelym prince Asyka kills the bishop of Perm."
+   },
+   {
+    "when": "1483",
+    "year": 1483,
+    "text": "Moscow's army defeats the Pelym princes."
+   },
+   {
+    "when": "1593",
+    "year": 1593,
+    "text": "The fort of Pelym is built."
+   },
+   {
+    "when": "1714",
+    "year": 1715,
+    "text": "Filofey baptises the Mansi of the Pelym and Konda in 1714 and 1715."
+   },
+   {
+    "when": "1844",
+    "year": 1844,
+    "text": "Reguly records the first sacred songs."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      56.51,
+      60.98
+     ],
+     [
+      56.51,
+      60.98
+     ],
+     [
+      56.62,
+      61.19
+     ],
+     [
+      56.62,
+      61.19
+     ],
+     [
+      56.62,
+      61.19
+     ],
+     [
+      56.91,
+      61.39
+     ],
+     [
+      56.91,
+      61.39
+     ],
+     [
+      56.91,
+      61.39
+     ],
+     [
+      57.17,
+      61.47
+     ],
+     [
+      57.17,
+      61.47
+     ],
+     [
+      57.17,
+      61.47
+     ],
+     [
+      57.75,
+      61.48
+     ],
+     [
+      57.75,
+      61.48
+     ],
+     [
+      57.75,
+      61.48
+     ],
+     [
+      58.09,
+      61.39
+     ],
+     [
+      58.09,
+      61.39
+     ],
+     [
+      58.09,
+      61.39
+     ],
+     [
+      58.35,
+      61.21
+     ],
+     [
+      58.35,
+      61.2
+     ],
+     [
+      58.36,
+      61.2
+     ],
+     [
+      58.36,
+      61.2
+     ],
+     [
+      58.37,
+      61.2
+     ],
+     [
+      58.37,
+      61.2
+     ],
+     [
+      58.98,
+      61.13
+     ],
+     [
+      58.99,
+      61.13
+     ],
+     [
+      58.99,
+      61.13
+     ],
+     [
+      59.0,
+      61.13
+     ],
+     [
+      59.0,
+      61.13
+     ],
+     [
+      59.01,
+      61.13
+     ],
+     [
+      59.01,
+      61.13
+     ],
+     [
+      59.02,
+      61.13
+     ],
+     [
+      59.02,
+      61.14
+     ],
+     [
+      59.02,
+      61.14
+     ],
+     [
+      59.03,
+      61.14
+     ],
+     [
+      59.03,
+      61.15
+     ],
+     [
+      59.03,
+      61.15
+     ],
+     [
+      59.04,
+      61.16
+     ],
+     [
+      59.04,
+      61.16
+     ],
+     [
+      59.04,
+      61.17
+     ],
+     [
+      59.26,
+      62.34
+     ],
+     [
+      59.26,
+      62.34
+     ],
+     [
+      59.42,
+      63.75
+     ],
+     [
+      59.42,
+      63.75
+     ],
+     [
+      59.42,
+      63.75
+     ],
+     [
+      59.56,
+      64.19
+     ],
+     [
+      59.56,
+      64.19
+     ],
+     [
+      59.56,
+      64.19
+     ],
+     [
+      59.77,
+      64.58
+     ],
+     [
+      59.77,
+      64.58
+     ],
+     [
+      59.77,
+      64.58
+     ],
+     [
+      60.06,
+      64.91
+     ],
+     [
+      60.06,
+      64.91
+     ],
+     [
+      60.06,
+      64.91
+     ],
+     [
+      60.99,
+      65.56
+     ],
+     [
+      60.99,
+      65.56
+     ],
+     [
+      60.99,
+      65.56
+     ],
+     [
+      61.51,
+      65.74
+     ],
+     [
+      61.51,
+      65.74
+     ],
+     [
+      61.51,
+      65.74
+     ],
+     [
+      62.36,
+      65.47
+     ],
+     [
+      62.36,
+      65.47
+     ],
+     [
+      62.36,
+      65.47
+     ],
+     [
+      62.71,
+      65.27
+     ],
+     [
+      62.71,
+      65.27
+     ],
+     [
+      62.71,
+      65.27
+     ],
+     [
+      63.05,
+      64.97
+     ],
+     [
+      63.05,
+      64.97
+     ],
+     [
+      63.05,
+      64.97
+     ],
+     [
+      63.52,
+      63.87
+     ],
+     [
+      63.52,
+      63.87
+     ],
+     [
+      63.52,
+      63.87
+     ],
+     [
+      63.42,
+      62.89
+     ],
+     [
+      63.42,
+      62.88
+     ],
+     [
+      63.42,
+      62.87
+     ],
+     [
+      63.44,
+      62.7
+     ],
+     [
+      63.44,
+      62.7
+     ],
+     [
+      63.44,
+      62.7
+     ],
+     [
+      62.98,
+      62.08
+     ],
+     [
+      62.98,
+      62.08
+     ],
+     [
+      62.98,
+      62.08
+     ],
+     [
+      62.13,
+      61.28
+     ],
+     [
+      62.13,
+      61.28
+     ],
+     [
+      62.13,
+      61.28
+     ],
+     [
+      61.92,
+      61.18
+     ],
+     [
+      61.92,
+      61.18
+     ],
+     [
+      61.92,
+      61.18
+     ],
+     [
+      61.76,
+      61.16
+     ],
+     [
+      61.76,
+      61.16
+     ],
+     [
+      61.56,
+      61.16
+     ],
+     [
+      61.55,
+      61.16
+     ],
+     [
+      61.55,
+      61.16
+     ],
+     [
+      61.54,
+      61.16
+     ],
+     [
+      61.54,
+      61.16
+     ],
+     [
+      61.53,
+      61.15
+     ],
+     [
+      61.53,
+      61.15
+     ],
+     [
+      61.53,
+      61.15
+     ],
+     [
+      61.52,
+      61.15
+     ],
+     [
+      61.52,
+      61.14
+     ],
+     [
+      61.52,
+      61.14
+     ],
+     [
+      61.51,
+      61.13
+     ],
+     [
+      61.51,
+      61.13
+     ],
+     [
+      61.51,
+      61.12
+     ],
+     [
+      61.51,
+      61.12
+     ],
+     [
+      61.51,
+      61.12
+     ],
+     [
+      61.51,
+      61.11
+     ],
+     [
+      61.51,
+      61.11
+     ],
+     [
+      61.51,
+      61.1
+     ],
+     [
+      61.51,
+      61.1
+     ],
+     [
+      61.51,
+      61.09
+     ],
+     [
+      61.51,
+      61.09
+     ],
+     [
+      61.52,
+      61.08
+     ],
+     [
+      61.52,
+      61.08
+     ],
+     [
+      61.52,
+      61.07
+     ],
+     [
+      61.53,
+      61.07
+     ],
+     [
+      61.53,
+      61.07
+     ],
+     [
+      61.53,
+      61.07
+     ],
+     [
+      61.54,
+      61.06
+     ],
+     [
+      61.75,
+      60.97
+     ],
+     [
+      61.76,
+      60.97
+     ],
+     [
+      61.76,
+      60.97
+     ],
+     [
+      61.77,
+      60.97
+     ],
+     [
+      62.16,
+      60.92
+     ],
+     [
+      62.16,
+      60.92
+     ],
+     [
+      62.17,
+      60.92
+     ],
+     [
+      62.17,
+      60.92
+     ],
+     [
+      62.18,
+      60.92
+     ],
+     [
+      62.18,
+      60.92
+     ],
+     [
+      62.18,
+      60.92
+     ],
+     [
+      62.19,
+      60.92
+     ],
+     [
+      62.19,
+      60.93
+     ],
+     [
+      62.2,
+      60.93
+     ],
+     [
+      62.2,
+      60.93
+     ],
+     [
+      62.2,
+      60.94
+     ],
+     [
+      62.21,
+      60.94
+     ],
+     [
+      62.21,
+      60.95
+     ],
+     [
+      62.21,
+      60.95
+     ],
+     [
+      62.21,
+      60.95
+     ],
+     [
+      62.21,
+      60.96
+     ],
+     [
+      62.21,
+      60.96
+     ],
+     [
+      62.22,
+      61.12
+     ],
+     [
+      62.22,
+      61.12
+     ],
+     [
+      62.22,
+      61.12
+     ],
+     [
+      62.67,
+      61.27
+     ],
+     [
+      62.67,
+      61.27
+     ],
+     [
+      62.67,
+      61.27
+     ],
+     [
+      63.21,
+      61.29
+     ],
+     [
+      63.21,
+      61.29
+     ],
+     [
+      63.21,
+      61.29
+     ],
+     [
+      63.7,
+      61.15
+     ],
+     [
+      63.7,
+      61.15
+     ],
+     [
+      63.71,
+      61.15
+     ],
+     [
+      63.71,
+      61.15
+     ],
+     [
+      63.72,
+      61.15
+     ],
+     [
+      63.72,
+      61.15
+     ],
+     [
+      63.73,
+      61.15
+     ],
+     [
+      63.73,
+      61.15
+     ],
+     [
+      63.73,
+      61.16
+     ],
+     [
+      63.74,
+      61.16
+     ],
+     [
+      63.74,
+      61.16
+     ],
+     [
+      63.75,
+      61.17
+     ],
+     [
+      63.75,
+      61.17
+     ],
+     [
+      63.75,
+      61.17
+     ],
+     [
+      63.75,
+      61.18
+     ],
+     [
+      63.76,
+      61.18
+     ],
+     [
+      63.76,
+      61.19
+     ],
+     [
+      63.76,
+      61.19
+     ],
+     [
+      63.76,
+      61.2
+     ],
+     [
+      63.76,
+      61.2
+     ],
+     [
+      63.76,
+      61.21
+     ],
+     [
+      63.62,
+      62.18
+     ],
+     [
+      63.62,
+      62.18
+     ],
+     [
+      63.62,
+      62.18
+     ],
+     [
+      63.96,
+      62.25
+     ],
+     [
+      63.96,
+      62.25
+     ],
+     [
+      63.96,
+      62.25
+     ],
+     [
+      65.3,
+      61.66
+     ],
+     [
+      65.3,
+      61.66
+     ],
+     [
+      65.3,
+      61.66
+     ],
+     [
+      65.43,
+      61.51
+     ],
+     [
+      65.44,
+      61.51
+     ],
+     [
+      65.44,
+      61.5
+     ],
+     [
+      65.44,
+      61.5
+     ],
+     [
+      65.45,
+      61.5
+     ],
+     [
+      65.45,
+      61.5
+     ],
+     [
+      65.66,
+      61.41
+     ],
+     [
+      65.67,
+      61.41
+     ],
+     [
+      65.67,
+      61.41
+     ],
+     [
+      65.68,
+      61.41
+     ],
+     [
+      66.21,
+      61.36
+     ],
+     [
+      66.22,
+      61.36
+     ],
+     [
+      66.22,
+      61.36
+     ],
+     [
+      66.22,
+      61.36
+     ],
+     [
+      66.23,
+      61.36
+     ],
+     [
+      66.75,
+      61.52
+     ],
+     [
+      66.75,
+      61.52
+     ],
+     [
+      66.75,
+      61.52
+     ],
+     [
+      66.92,
+      61.51
+     ],
+     [
+      66.92,
+      61.51
+     ],
+     [
+      66.92,
+      61.51
+     ],
+     [
+      67.33,
+      61.21
+     ],
+     [
+      67.33,
+      61.21
+     ],
+     [
+      67.33,
+      61.21
+     ],
+     [
+      67.91,
+      60.46
+     ],
+     [
+      67.91,
+      60.46
+     ],
+     [
+      67.91,
+      60.46
+     ],
+     [
+      68.27,
+      60.12
+     ],
+     [
+      68.27,
+      60.12
+     ],
+     [
+      68.27,
+      60.12
+     ],
+     [
+      68.36,
+      59.98
+     ],
+     [
+      68.36,
+      59.98
+     ],
+     [
+      68.36,
+      59.98
+     ],
+     [
+      68.07,
+      59.24
+     ],
+     [
+      68.07,
+      59.24
+     ],
+     [
+      68.07,
+      59.24
+     ],
+     [
+      67.77,
+      58.81
+     ],
+     [
+      67.77,
+      58.81
+     ],
+     [
+      67.77,
+      58.81
+     ],
+     [
+      67.12,
+      58.21
+     ],
+     [
+      67.12,
+      58.21
+     ],
+     [
+      67.12,
+      58.21
+     ],
+     [
+      67.03,
+      58.19
+     ],
+     [
+      67.03,
+      58.19
+     ],
+     [
+      67.02,
+      58.19
+     ],
+     [
+      67.02,
+      58.19
+     ],
+     [
+      67.01,
+      58.18
+     ],
+     [
+      67.01,
+      58.18
+     ],
+     [
+      67.0,
+      58.18
+     ],
+     [
+      67.0,
+      58.17
+     ],
+     [
+      67.0,
+      58.17
+     ],
+     [
+      67.0,
+      58.16
+     ],
+     [
+      66.99,
+      58.16
+     ],
+     [
+      66.99,
+      58.15
+     ],
+     [
+      66.99,
+      58.15
+     ],
+     [
+      66.99,
+      58.14
+     ],
+     [
+      66.99,
+      58.14
+     ],
+     [
+      66.99,
+      58.13
+     ],
+     [
+      66.99,
+      58.13
+     ],
+     [
+      67.11,
+      57.65
+     ],
+     [
+      67.11,
+      57.65
+     ],
+     [
+      67.11,
+      57.65
+     ],
+     [
+      67.06,
+      57.49
+     ],
+     [
+      67.06,
+      57.49
+     ],
+     [
+      67.06,
+      57.49
+     ],
+     [
+      66.94,
+      57.35
+     ],
+     [
+      66.94,
+      57.35
+     ],
+     [
+      66.94,
+      57.35
+     ],
+     [
+      66.72,
+      57.23
+     ],
+     [
+      66.72,
+      57.23
+     ],
+     [
+      66.72,
+      57.23
+     ],
+     [
+      66.15,
+      57.07
+     ],
+     [
+      66.15,
+      57.07
+     ],
+     [
+      66.15,
+      57.07
+     ],
+     [
+      65.57,
+      57.0
+     ],
+     [
+      65.57,
+      57.0
+     ],
+     [
+      62.76,
+      57.02
+     ],
+     [
+      62.76,
+      57.02
+     ],
+     [
+      62.76,
+      57.02
+     ],
+     [
+      62.14,
+      57.12
+     ],
+     [
+      62.14,
+      57.12
+     ],
+     [
+      61.36,
+      57.16
+     ],
+     [
+      61.36,
+      57.16
+     ],
+     [
+      60.74,
+      57.27
+     ],
+     [
+      60.74,
+      57.27
+     ],
+     [
+      60.22,
+      57.44
+     ],
+     [
+      60.22,
+      57.44
+     ],
+     [
+      60.22,
+      57.44
+     ],
+     [
+      59.77,
+      57.72
+     ],
+     [
+      59.77,
+      57.72
+     ],
+     [
+      59.77,
+      57.72
+     ],
+     [
+      59.61,
+      57.88
+     ],
+     [
+      59.61,
+      57.88
+     ],
+     [
+      59.61,
+      57.88
+     ],
+     [
+      59.37,
+      58.25
+     ],
+     [
+      59.37,
+      58.25
+     ],
+     [
+      59.37,
+      58.25
+     ],
+     [
+      59.46,
+      58.32
+     ],
+     [
+      59.46,
+      58.32
+     ],
+     [
+      59.46,
+      58.32
+     ],
+     [
+      60.36,
+      58.75
+     ],
+     [
+      60.36,
+      58.75
+     ],
+     [
+      61.07,
+      59.03
+     ],
+     [
+      61.07,
+      59.03
+     ],
+     [
+      61.08,
+      59.03
+     ],
+     [
+      61.08,
+      59.03
+     ],
+     [
+      61.09,
+      59.04
+     ],
+     [
+      61.09,
+      59.04
+     ],
+     [
+      61.09,
+      59.04
+     ],
+     [
+      61.09,
+      59.05
+     ],
+     [
+      61.1,
+      59.05
+     ],
+     [
+      61.1,
+      59.06
+     ],
+     [
+      61.1,
+      59.06
+     ],
+     [
+      61.1,
+      59.07
+     ],
+     [
+      61.1,
+      59.07
+     ],
+     [
+      61.1,
+      59.08
+     ],
+     [
+      61.1,
+      59.08
+     ],
+     [
+      61.1,
+      59.09
+     ],
+     [
+      61.1,
+      59.09
+     ],
+     [
+      61.1,
+      59.1
+     ],
+     [
+      61.09,
+      59.1
+     ],
+     [
+      61.09,
+      59.1
+     ],
+     [
+      61.09,
+      59.11
+     ],
+     [
+      61.08,
+      59.11
+     ],
+     [
+      61.08,
+      59.11
+     ],
+     [
+      61.08,
+      59.12
+     ],
+     [
+      61.07,
+      59.12
+     ],
+     [
+      60.36,
+      59.44
+     ],
+     [
+      60.36,
+      59.44
+     ],
+     [
+      60.36,
+      59.44
+     ],
+     [
+      60.16,
+      59.63
+     ],
+     [
+      60.16,
+      59.63
+     ],
+     [
+      60.16,
+      59.63
+     ],
+     [
+      60.08,
+      59.78
+     ],
+     [
+      60.08,
+      59.79
+     ],
+     [
+      60.08,
+      59.79
+     ],
+     [
+      60.07,
+      59.8
+     ],
+     [
+      60.07,
+      59.8
+     ],
+     [
+      60.07,
+      59.8
+     ],
+     [
+      60.06,
+      59.8
+     ],
+     [
+      60.06,
+      59.81
+     ],
+     [
+      60.05,
+      59.81
+     ],
+     [
+      60.05,
+      59.81
+     ],
+     [
+      60.04,
+      59.81
+     ],
+     [
+      60.04,
+      59.81
+     ],
+     [
+      60.04,
+      59.81
+     ],
+     [
+      60.03,
+      59.81
+     ],
+     [
+      60.03,
+      59.81
+     ],
+     [
+      60.02,
+      59.81
+     ],
+     [
+      60.02,
+      59.81
+     ],
+     [
+      60.01,
+      59.8
+     ],
+     [
+      60.01,
+      59.8
+     ],
+     [
+      60.0,
+      59.8
+     ],
+     [
+      60.0,
+      59.79
+     ],
+     [
+      59.7,
+      59.45
+     ],
+     [
+      59.7,
+      59.45
+     ],
+     [
+      59.7,
+      59.45
+     ],
+     [
+      59.03,
+      59.62
+     ],
+     [
+      59.02,
+      59.62
+     ],
+     [
+      59.02,
+      59.62
+     ],
+     [
+      59.01,
+      59.62
+     ],
+     [
+      59.01,
+      59.62
+     ],
+     [
+      59.0,
+      59.62
+     ],
+     [
+      59.0,
+      59.62
+     ],
+     [
+      58.99,
+      59.62
+     ],
+     [
+      58.99,
+      59.61
+     ],
+     [
+      58.98,
+      59.61
+     ],
+     [
+      58.98,
+      59.61
+     ],
+     [
+      58.98,
+      59.61
+     ],
+     [
+      58.97,
+      59.6
+     ],
+     [
+      58.97,
+      59.6
+     ],
+     [
+      58.97,
+      59.59
+     ],
+     [
+      58.97,
+      59.59
+     ],
+     [
+      58.96,
+      59.58
+     ],
+     [
+      58.96,
+      59.58
+     ],
+     [
+      58.96,
+      59.57
+     ],
+     [
+      58.96,
+      59.57
+     ],
+     [
+      58.96,
+      59.56
+     ],
+     [
+      59.11,
+      58.78
+     ],
+     [
+      59.11,
+      58.78
+     ],
+     [
+      59.11,
+      58.78
+     ],
+     [
+      58.71,
+      58.7
+     ],
+     [
+      58.71,
+      58.7
+     ],
+     [
+      58.71,
+      58.7
+     ],
+     [
+      58.32,
+      58.72
+     ],
+     [
+      58.32,
+      58.72
+     ],
+     [
+      58.32,
+      58.72
+     ],
+     [
+      57.87,
+      58.89
+     ],
+     [
+      57.87,
+      58.89
+     ],
+     [
+      57.87,
+      58.89
+     ],
+     [
+      57.68,
+      59.06
+     ],
+     [
+      57.68,
+      59.06
+     ],
+     [
+      57.68,
+      59.06
+     ],
+     [
+      57.6,
+      59.25
+     ],
+     [
+      57.6,
+      59.25
+     ],
+     [
+      57.6,
+      59.25
+     ],
+     [
+      57.97,
+      59.67
+     ],
+     [
+      57.97,
+      59.68
+     ],
+     [
+      57.97,
+      59.68
+     ],
+     [
+      57.97,
+      59.69
+     ],
+     [
+      58.17,
+      60.12
+     ],
+     [
+      58.17,
+      60.13
+     ],
+     [
+      58.17,
+      60.13
+     ],
+     [
+      58.17,
+      60.13
+     ],
+     [
+      58.17,
+      60.14
+     ],
+     [
+      58.18,
+      60.25
+     ],
+     [
+      58.18,
+      60.25
+     ],
+     [
+      58.18,
+      60.26
+     ],
+     [
+      58.18,
+      60.26
+     ],
+     [
+      58.18,
+      60.27
+     ],
+     [
+      58.17,
+      60.27
+     ],
+     [
+      58.17,
+      60.28
+     ],
+     [
+      58.17,
+      60.28
+     ],
+     [
+      58.17,
+      60.28
+     ],
+     [
+      58.16,
+      60.29
+     ],
+     [
+      58.16,
+      60.29
+     ],
+     [
+      58.16,
+      60.29
+     ],
+     [
+      58.15,
+      60.3
+     ],
+     [
+      57.8,
+      60.49
+     ],
+     [
+      57.8,
+      60.49
+     ],
+     [
+      57.8,
+      60.49
+     ],
+     [
+      57.61,
+      60.66
+     ],
+     [
+      57.61,
+      60.66
+     ],
+     [
+      57.61,
+      60.66
+     ],
+     [
+      57.6,
+      60.67
+     ],
+     [
+      57.6,
+      60.67
+     ],
+     [
+      57.59,
+      60.67
+     ],
+     [
+      57.59,
+      60.67
+     ],
+     [
+      57.58,
+      60.67
+     ],
+     [
+      56.55,
+      60.71
+     ],
+     [
+      56.55,
+      60.71
+     ],
+     [
+      56.55,
+      60.71
+     ],
+     [
+      56.51,
+      60.98
+     ],
+     [
+      56.51,
+      60.98
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "The feasts that are recorded stand on the page of the northern Mansi, one of the peoples beneath this one.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Mansi of the Pelym principality, the western Mansi and the northern Mansi."
+  },
+  "covers": [
+   "pelym",
+   "tabory",
+   "western-mansi",
+   "northern-mansi",
+   "eastern-mansi",
+   "southern-mansi",
+   "pelym-mansi",
+   "lozva-mansi",
+   "vagil-mansi"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-numi-torum",
+   "name": "Numi-Torum",
+   "forms": [
+    "Numi-Torum",
+    "Voykan-Torum",
+    "Kors-Torum (his father)",
+    "Kosyar-Torum (his grandfather)"
+   ],
+   "line": "'The god above', the white father in the seventh sky, who lowers what the earth needs on a chain.",
+   "text": "Numi-Torum, 'Torum above', is the father of the gods. He sits in a house of gold in the highest sky, an old man in shining clothes, with a staff with a golden knob, and looks down through the smoke hole at the earth. He writes the fate of each person in a book. What the earth has, he let down on an iron or silver chain: the first house, the bear, the hero in his cradle. He ordered the world and then left its rule to his children, above all the youngest. His brother is Kul-otyr of the lower world and his wife or sister is Kaltash. He is given a white reindeer or a white horse, killed in an open place with its head to the east, but people turn to him only in the greatest need. 'Torum' is also the sky itself, the weather, and the word for an age of the world. Among the Mansi he has a father, Kors-Torum, who lives in a still higher sky, and a grandfather, Kosyar-Torum. In one telling it was Kors-Torum who made the sun, the moon and the stars.",
+   "links": [
+    "jj-three-worlds",
+    "jl-kaltash",
+    "jl-mir-susne-khum",
+    "jl-kul-otyr",
+    "kh-torum"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-kaltash",
+   "name": "Kaltash",
+   "forms": [
+    "Kaltash-Ekva",
+    "Yoli-Torum-syan, 'Mother of the Lower World', that is of the earth",
+    "Sorni-Syan"
+   ],
+   "line": "The golden mother, who sends each child's soul and marks the length of its life on a staff.",
+   "text": "Kaltash is the great mother. She was the wife, or the sister, of Numi-Torum, and lived with him in the sky until he threw her down in anger, and she bore her youngest son between sky and earth or on the earth itself, which is why she is the mother of the earth. She gives children. In the south, by the sea where the birds winter, she sits by a tree with a golden cradle hung in it, and rocks the souls that are to be born. For each she notches a staff or ties a knot in a thread, and that is its span. She helps at births, and women pray to her with cloths and kerchiefs. Her forms are the goose, the swan, the hare and the butterfly, and the birch is her tree. She is the forebear of the Mos half of the people. She is called golden, and is the Golden Woman of whom the Russians heard.",
+   "links": [
+    "jj-golden-woman",
+    "jj-moieties",
+    "km-goddess",
+    "kh-kaltas",
+    "kn-kaltysyany"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-mir-susne-khum",
+   "name": "Mir-susne-khum",
+   "forms": [
+    "Mir-susne-khum",
+    "Sorni-Otyr",
+    "Ekva-Pygris",
+    "Tarig-pesh-nimala-sov"
+   ],
+   "line": "'The man who watches the world', youngest of the god's sons, who rides round the earth each night on a winged white horse.",
+   "text": "The seventh and youngest son of Numi-Torum and Kaltash won the rule of the earth in a contest among the brothers: at dawn, whoever first tied his horse to the silver post before their father's house should be lord. He was brought up on earth, an orphan in the house of an old aunt, and the tales of his tricks as 'the woman's little son', Ekva-pygris, are told for laughter. Grown, he has a white horse with eight wings and a golden mane, whose hooves must not touch the ground. Each night he rides round the world over the tree tops to see how people live, and brings their prayers to his father. When he comes down to a shaman's call, four silver plates are set under the hooves. He is given a white horse and cloths sewn with the figure of a rider. The goose is his bird, and the Mos people call him their own. He is the god nearest to people.",
+   "links": [
+    "jj-sacrifice",
+    "pq-silver",
+    "jl-cloths",
+    "kh-ort-iki",
+    "jj-elk-hunt"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-kul-otyr",
+   "name": "Kul-otyr",
+   "forms": [
+    "Kul-otyr",
+    "Khul-otyr"
+   ],
+   "line": "The lord of the lower world, brother of the sky god, who sends sickness and receives the dead.",
+   "text": "Kul-otyr is the prince of the world below and of the cold sea in the north. He had a part in the making of the earth, and some say it was he, as the loon, who brought up the soil. He sends sickness and death by his servants, who go about as dogs or cats or as small men in black, and no one dies unless he has put the name on his list at the sky god's order. He is given black animals, in the evening, at the edge of the village toward the north, and the cloth for him is black. The Mansi do not call him wicked. He keeps his half of the world.",
+   "links": [
+    "jj-three-worlds",
+    "kh-khin-iki",
+    "ko-omol"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-polum-torum",
+   "name": "Polum-Torum",
+   "forms": [
+    "Polum-Torum",
+    "Pelym-Torum"
+   ],
+   "line": "The god of the Pelym, eldest of the brothers on his own river, keeper of the game and fish.",
+   "text": "Polum-Torum is counted the eldest son of the sky god in the telling of his own river. On the Ob the Khanty give that place to the Clawed Old Man or to the Old Man of the Ob. His seat is on the river Pelym. He has in his keeping the beasts of the forest and the fish, and lets them out to the hunters, and so he is prayed to by the people of all the rivers before the autumn hunt. Men from the Sosva travelled to his place with reindeer to sacrifice. He is pictured as a great man in a hunter's dress with a bow.",
+   "links": [
+    "yi-pelym",
+    "jl-numi-torum"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-ner-oyka",
+   "name": "Ner-oyka",
+   "forms": [
+    "Ner-oyka",
+    "Nyor-oyka"
+   ],
+   "line": "'The Old Man of the Urals', master of the mountains and of the reindeer herds.",
+   "text": "Ner-oyka lives on the ridge of the Urals, on the summit that bears his name, with his family on the peaks beside him. He is the owner of the mountain pastures and of all reindeer. The herders who drive up to the heights in summer bring him a white reindeer and ask that wolves and sickness be kept away and the calves be many. He rides a reindeer. No one climbs his summit, and at the pass below it the herders stop, feed the fire and leave coins. Kannisto's tellers give him a second seat, by the holy mountain at Lake Turvat, where he and Chokhryn-oyka had storehouses of planks.",
+   "links": [
+    "jm-ner-oyka",
+    "jl-numi-torum",
+    "jm-turvat",
+    "jl-chokhryn"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-khont-torum",
+   "name": "Khont-Torum",
+   "forms": [
+    "Khont-Torum"
+   ],
+   "line": "The god of war, founder of the fort hill at Lombovozh.",
+   "text": "Khont-Torum, 'the war god', is one of the sons of the sky. He was called on before raids in the time of the princes, and scalps and weapons were brought to him. He is told of as the founder of the fort Us-syakhyl at Lombovozh on the Lyapin.",
+   "links": [
+    "jj-songs"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-nay-ekva",
+   "name": "Nay-ekva, the fire",
+   "forms": [
+    "Nay-ekva",
+    "Nay-syan"
+   ],
+   "line": "The fire mother, a woman in a red dress with seven tongues, who must not be hurt with iron.",
+   "text": "The fire is a woman, Nay-ekva, daughter of the sky god or his sister. She is seen in the flames as a girl in a red silk dress. She warns by crackling and foretells guests and hunting luck. She is fed with fat and with the first piece of every meal, and given red cloth, which is burnt. One may not spit in the fire, throw rubbish on it, stir it with a knife or chop wood near it with an axe, lest she be cut. A fire that 'weeps' asks for food. When a household is angry at one another she leaves, and the house burns.",
+   "links": [
+    "hz-tul-ava",
+    "jk-fire"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-sun-moon",
+   "name": "The Sun Woman and the Moon Old Man",
+   "forms": [
+    "Khotal-ekva",
+    "Etpos-oyka"
+   ],
+   "line": "A wife and husband who could not agree, and travel the sky apart.",
+   "text": "The sun is a woman, Khotal-ekva, and the moon an old man, Etpos-oyka. They were married. In another telling the Moon man was torn in two between his wife the sun and an evil woman who chased him, and only the sun's half came back to life, which is why he wanes and grows. People bow to the sun at rising and women ask her for health. The moon marks the months, which are named for what happens in them: the month of the crow, of the spawning, of the small snow. In the moon are seen children with a pail, who mocked him.",
+   "links": [
+    "ko-shondi"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-shchakhel",
+   "name": "Shchakhel-Torum, the thunder",
+   "forms": [
+    "Shchakhel-Torum",
+    "Syakhyl-Torum"
+   ],
+   "line": "A god who drives the clouds like reindeer and shoots fire at the forest giants.",
+   "text": "The thunder is Shchakhel-Torum. He drives a herd of black reindeer, the storm clouds, across the sky, and carries water in casks on his sledge. When a reindeer pulls aside the water spills as rain. He hunts the evil ones of the forest with stone arrows of fire, and they hide in trees and in people's houses, so in a storm the door is shut and the dogs let out.",
+   "links": [
+    "jl-menkv",
+    "hz-kudyrcho"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-vit-khon",
+   "name": "Vit-khon, the king of the water",
+   "forms": [
+    "Vit-khon",
+    "Vit-khan"
+   ],
+   "line": "The owner of the fish, who lives in the deep with his daughter and is paid when the ice goes out.",
+   "text": "Vit-khon rules the waters. He lives at the bottom of the river or at its mouth and drives the fish up into the nets. When the ice breaks and before the autumn fishing, the men go to the bank, kill a reindeer or a cock so that the blood runs into the water, sink a piece of cloth with coins tied in it and pour drink. His daughter sends skin sickness to those who dirty the water, and marries now and then a man who pleases her.",
+   "links": [
+    "ko-vasa",
+    "kh-yink"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-menkv",
+   "name": "The menkv",
+   "forms": [
+    "menkv"
+   ],
+   "line": "Forest giants with pointed heads, hewn of larch at the first making, who eat people and are easily fooled.",
+   "text": "The menkv are the people of the first making. The sky god cut them from larch trunks, and they ran off into the forest before he could give them life in the right way. They are huge, with pointed heads and iron nails, some with two or seven heads, and they are strong and stupid. They hunt people, and the heroes of the tales trick them into the fire or the water. Fallen into water, they drown, and rise as mist. Yet the Por half of the people counts them among its forebears, and at the bear feast men in tall pointed masks dance the menkv, who come as guardians. Old images of them stand at some holy places as watchmen.",
+   "links": [
+    "jj-creation",
+    "jj-moieties",
+    "jm-man-pupu"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-mis",
+   "name": "The mis people",
+   "forms": [
+    "mis",
+    "mis-khum",
+    "mis-ne"
+   ],
+   "line": "The good folk of the forest, rich and handsome, who bring luck to a hunter one of them loves.",
+   "text": "The mis are a people like humans, living in the forest in fine houses with sables and reindeer beyond counting. They are not seen unless they wish it. A mis-woman may come to a lone hunter and stay with him as a wife. Then his traps are always full and his house rich, as long as he says nothing and does her no wrong. If he boasts, or his human wife insults her, she goes, and the luck with her. The Mos people are said to descend from them.",
+   "links": [
+    "jj-moieties",
+    "jl-menkv"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-tarn",
+   "name": "Tarn",
+   "forms": [
+    "Tarn",
+    "Taryng"
+   ],
+   "line": "The spirit of war and fire, a woman with burning hair who comes where blood is to be shed.",
+   "text": "Tarn is destruction: war, burning and sudden death. She is seen as a tall woman with loose hair of flame, howling, before a raid or a great fire. The heroic songs take their name from her, 'songs of tarn'. One must not call her by speaking of war and killing in the evening.",
+   "links": [
+    "jj-songs",
+    "jl-khont-torum"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev 1990",
+    "Lukina 1990"
+   ],
+   "id": "jl-kompolen",
+   "name": "The owners of forest and swamp",
+   "forms": [
+    "Kompolen",
+    "Vor-kul",
+    "Uchchi"
+   ],
+   "line": "A shaggy swamp spirit, the forest devil and the witch of the thicket.",
+   "text": "Kompolen lives in the swamp, covered in hair, with one side human and one a beast's, and leads people in circles. Vor-kul is the devil of the forest, who can be heard chopping and shouting. Uchchi are evil women of the thicket who steal children. Against them the hunter keeps a fire all night, hangs an axe over the door of his hut and does not answer a voice that calls only once.",
+   "links": [
+    "jl-menkv",
+    "ko-vorsa"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "gondatti",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Baulo 2004",
+    "Gemuev 1990"
+   ],
+   "id": "jl-cloths",
+   "name": "The rider on the cloth",
+   "forms": [
+    "yalpyng ulama"
+   ],
+   "place": {
+    "name": "The Mansi land; told of the whole people",
+    "lat": 61.64,
+    "lon": 61.87,
+    "exact": false
+   },
+   "line": "Squares of cloth sewn with a horseman, given at each vow and hung in the holy corner.",
+   "text": "The usual gift to Mir-susne-khum is a square cloth, yalpyng ulama, 'holy covering'. On it are sewn, in cloth of another colour, four or seven figures of a rider on a horse with a sun and moon above, sometimes with an edge of fur and small bells at the corners. It is made by the women when someone is sick or a son is born, laid on the back of the horse or reindeer at the sacrifice, and then kept in the holy chest of the house. Each new vow adds one, so that a family's chest holds the cloths of generations. With them lie the caps and belts sewn for the god, and the arrows shot for him.",
+   "links": [
+    "jl-mir-susne-khum",
+    "jj-sacrifice"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "gondatti",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Baulo 2004",
+    "Gemuev 1990"
+   ],
+   "id": "jl-holy-corner",
+   "name": "The holy side of the house",
+   "forms": [
+    "yalpyng sam",
+    "mul"
+   ],
+   "place": {
+    "name": "The Mansi land; told of the whole people",
+    "lat": 61.44,
+    "lon": 61.91,
+    "exact": false
+   },
+   "line": "The back wall, the shelf and the ground behind the house belong to the gods, and no woman steps there.",
+   "text": "In a Mansi house the wall opposite the door is holy. On a shelf there, or in the loft above it, stand the chest with the house images and the cloths. Men sit on that side. A woman does not step over it or walk behind the house on the outside, where the holy post stands for tying the sacrificial animal. She may not step over a man's things, a net or a gun, and she covers her face with her kerchief before her husband's elder kin and before the images. These rules were kept most strictly at the times of a woman's uncleanness, when she lived in a small house apart.",
+   "links": [
+    "jj-idols"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Lukina 1990",
+    "Gemuev 1990",
+    "Chernetsov 1959"
+   ],
+   "id": "jl-flood",
+   "name": "The flood of holy fire",
+   "forms": [
+    "yalpyng vit, 'holy water'"
+   ],
+   "kind": "cosmos",
+   "line": "Twice the world has been washed by burning water, and the third time is to come.",
+   "text": "The sacred songs tell that the earth has been destroyed and will be again. A flood of 'holy fiery water' came down from the north, seven days of fire and seven of water. The people who had made rafts of seven layers of larch, with ropes of willow root five hundred fathoms long and roofs of sturgeon skin, lived. Those whose ropes were short were carried off, and the ancestors of different peoples landed in different places. The menkv and the evil ones were burnt. The sky god made the world again and set his sons over it. Each age of the world is 'a Torum'. One telling names the refuge: a mountain by a tributary of the Lyapin, not far from Lombovozh.",
+   "links": [
+    "jj-creation",
+    "jl-numi-torum"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Lukina 1990",
+    "Gemuev 1990",
+    "Chernetsov 1959"
+   ],
+   "id": "jl-bear-descent",
+   "name": "How the bear came down",
+   "kind": "tale",
+   "line": "The sky god's child begged for the earth, was lowered in a cradle and broke every rule its father gave.",
+   "text": "The bear lived in the sky, in the father's house, a child with a strong will. Looking down through the hole it saw the earth golden in autumn and green in spring, and begged to go. At last the father had a cradle made of silver, set the child in it and let it down on an iron chain, with orders: do not touch the stores of people, do not dig up graves, harm only those who have sworn falsely. On earth the bear grew hungry, forgot, and broke each rule in turn. So the father let men kill it, and ordered them to feast it afterward for as many nights as it has souls. In another song the first bear is the forebear of the Por people.",
+   "links": [
+    "jj-bear-feast",
+    "jj-moieties"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Lukina 1990",
+    "Gemuev 1990",
+    "Gemuev and Sagalaev 1986"
+   ],
+   "id": "jl-seven-sons",
+   "name": "The seven sons of Numi-Torum",
+   "line": "Each son was set over a river or a land, and the youngest over people.",
+   "text": "The songs count seven sons of the sky father and give each his place. Polum-Torum has the Pelym. As-yakh-Torum has the Ob. Ner-oyka has the Urals. Aut-otyr has the river Aut, Ay-As-Torum the Little Ob, and Takht-kotl-Torum the middle Sosva. The youngest is Mir-susne-khum, the rider who watches the world, whose seat is at Belogorye. Some tellings add a daughter, the goddess of the Kazym. Each river tells the list its own way and puts its own lord first.",
+   "links": [
+    "jl-numi-torum",
+    "jl-polum-torum",
+    "jl-ner-oyka",
+    "jl-mir-susne-khum",
+    "kz-vut-imi",
+    "jj-lords"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Lukina 1990",
+    "Gemuev 1990",
+    "Gemuev and Sagalaev 1986"
+   ],
+   "id": "jl-north-wind",
+   "name": "The Old Man of the North Wind",
+   "forms": [
+    "Luy-vot-oyka (Mansi)",
+    "Vat-lunk (Khanty)"
+   ],
+   "line": "The hero overcame him, and since then the weather has been milder.",
+   "text": "The north wind is an old man, Luy-vot-oyka. In the Mansi tale the hero goes to his house, fights him and breaks his jaw, and since then the wind has blown with less than its old strength. The Khanty call him Vat-lunk, and tell that an old man sent his daughters, one after another, to be the Wind's wife, and only the one who did as she was told came back with gifts.",
+   "links": [
+    "jl-shchakhel"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Lukina 1990",
+    "Gemuev 1990",
+    "Gemuev and Sagalaev 1986"
+   ],
+   "id": "jl-tan-varup",
+   "name": "Tan-varup-ekva",
+   "line": "'The woman who twists sinew thread', an ogress of the tales and the lady of a fort hill.",
+   "text": "Tan-varup-ekva, 'the woman who twists sinew thread', is an ogress of the Mansi tales, who sits twisting thread from the sinews of those she has caught. At Lombovozh on the Lyapin she is the lady of the fort hill Us-syakhyl, and may once have been told of as a heroine and leader of the town.",
+   "links": [
+    "jm-lyapin",
+    "jl-menkv"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "gondatti",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Lukina 1990",
+    "Gemuev 1990",
+    "Gemuev and Sagalaev 1986"
+   ],
+   "id": "jl-samsay",
+   "name": "Samsay-oyka",
+   "line": "The unseen old man under the threshold, who guards the door of the house.",
+   "text": "Samsay-oyka is the spirit who lives beneath the threshold and guards the door of the house. His name is explained as 'the old man behind the eyes', that is, the unseen one. He is counted among those under Kul-otyr, yet most tellers hold him well disposed: he keeps sickness from the family, and is given offerings at the autumn slaughter. Nothing is handed across the threshold, and no one sits on it.",
+   "links": [
+    "jl-holy-corner",
+    "jj-lords"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Lukina 1990"
+   ],
+   "id": "jl-sun-fetched",
+   "name": "How the sun and moon were fetched",
+   "kind": "tale",
+   "line": "The rider brought sun, moon and stars up from the lower world, where its lord had kept them.",
+   "text": "In the first days the earth was dark, for Kul-otyr kept the sun and the moon in the lower world. Mir-susne-khum went down, by cunning or by taking another shape, seized them and brought them up, and threw them into the sky with the stars. It is one of the deeds by which the youngest son became the god to whom people pray first.",
+   "links": [
+    "jl-mir-susne-khum",
+    "jl-kul-otyr",
+    "jl-sun-moon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "kannisto",
+    "gondatti"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Gemuev 1990"
+   ],
+   "id": "jl-chokhryn",
+   "name": "Chokhryn-oyka",
+   "line": "The Old Man of the Knife, a dragonfly in summer and a man in winter, who finds lost reindeer.",
+   "text": "Chokhryn-oyka is the Old Man of the Knife, whose name is also understood as the Old Man of the Dragonfly. He is a dragonfly in summer and a man in winter. He helps in hunting, in the keeping of reindeer and in fishing, stands by people in danger on the water and those with sick ears, and finds lost reindeer. He gathers the tribute that the spirits owe to Mir-susne-khum. His seats are at Lake Turvat, at Ust-Tapsuy on the Sosva and above Vezhakary, where knives were driven into a larch for him.",
+   "links": [
+    "jm-turvat",
+    "jl-mir-susne-khum",
+    "jj-lords"
+   ]
+  }
+ ]
+}

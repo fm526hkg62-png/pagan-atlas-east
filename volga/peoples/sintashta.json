@@ -1,0 +1,325 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "sintashta",
+  "order": 132,
+  "name": "People of Sintashta and Arkaim",
+  "native": "",
+  "family": "Iranian",
+  "branch": "Early Indo-Iranian",
+  "centre": {
+   "lat": 52.65,
+   "lon": 59.55
+  },
+  "years": [
+   -2100,
+   -1750
+  ],
+  "absences": {
+   "god": "No god of the Sintashta people is known by name. Their sacrifices of horses and their chariots are told under Mysteries and Rites.",
+   "festival": "No feast of the Sintashta people is known."
+  },
+  "forms": [
+   "Sintashta culture",
+   "'The Land of Towns'"
+  ],
+  "span": "From about 2100 to 1800 BCE",
+  "lands": "The steppe east of the southern Urals, between the upper Ural and the upper Tobol.",
+  "summary": "About 2100 BCE a people of herders and bronze smiths built some twenty walled settlements on the small rivers east of the southern Urals. Each is a ring or oval of houses built wall to wall inside a rampart and ditch, with a furnace in almost every house. Beside them lie barrows in which the dead were buried with whole horses and with light chariots on spoked wheels, the oldest known anywhere. Their speech is not recorded. Their rites match in many points what the oldest hymns of India and the Avesta of Iran describe, and most scholars see in them an early Indo-Iranian people.",
+  "witnesses": [
+   "The settlement and burial grounds of Sintashta, dug 1972-1987.",
+   "Arkaim, found 1987.",
+   "Krivoye Ozero, Kamenny Ambar, Ustye."
+  ],
+  "timeline": [
+   {
+    "when": "c. 2100 BCE",
+    "year": -2100,
+    "text": "The first ringed settlements are built."
+   },
+   {
+    "when": "c. 2000 BCE",
+    "year": -2000,
+    "text": "Chariots are buried at Sintashta and Krivoye Ozero."
+   },
+   {
+    "when": "c. 1800 BCE",
+    "year": -1800,
+    "text": "The towns are left and the people spread over the steppe."
+   }
+  ],
+  "territory": {
+   "around": -2000,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      58.64,
+      52.59
+     ],
+     [
+      58.76,
+      52.93
+     ],
+     [
+      58.94,
+      53.25
+     ],
+     [
+      59.16,
+      53.55
+     ],
+     [
+      59.46,
+      53.79
+     ],
+     [
+      59.82,
+      53.98
+     ],
+     [
+      60.25,
+      54.11
+     ],
+     [
+      60.75,
+      54.19
+     ],
+     [
+      61.21,
+      54.18
+     ],
+     [
+      61.62,
+      54.09
+     ],
+     [
+      61.99,
+      53.92
+     ],
+     [
+      62.31,
+      53.67
+     ],
+     [
+      62.54,
+      53.39
+     ],
+     [
+      62.66,
+      53.08
+     ],
+     [
+      62.69,
+      52.74
+     ],
+     [
+      62.61,
+      52.36
+     ],
+     [
+      62.45,
+      52.03
+     ],
+     [
+      62.2,
+      51.74
+     ],
+     [
+      61.86,
+      51.5
+     ],
+     [
+      61.44,
+      51.3
+     ],
+     [
+      60.98,
+      51.17
+     ],
+     [
+      60.48,
+      51.11
+     ],
+     [
+      59.94,
+      51.11
+     ],
+     [
+      59.36,
+      51.19
+     ],
+     [
+      58.94,
+      51.34
+     ],
+     [
+      58.66,
+      51.56
+     ],
+     [
+      58.54,
+      51.86
+     ],
+     [
+      58.56,
+      52.24
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -2100,
+    -1800
+   ],
+   "recorded": "c. 2100-1800 BCE",
+   "sources": [
+    "archaeology: Arkaim"
+   ],
+   "scholarship": [
+    "Zdanovich and Zdanovich 2002",
+    "Gening, Zdanovich and Gening 1992",
+    "Anthony 2007"
+   ],
+   "place": {
+    "name": "Arkaim",
+    "lat": 52.649,
+    "lon": 59.571,
+    "exact": true
+   },
+   "id": "qi-arkaim",
+   "name": "Arkaim",
+   "line": "A round town of two rings of houses about a central square, built to a single plan.",
+   "text": "Arkaim lies in a valley at the meeting of two small rivers, under low hills. It was found in 1987, when the valley was to be flooded for a reservoir, and it was saved. The town was a circle about a hundred and seventy metres across. An outer wall of earth-filled timber frames and clay stood behind a ditch. Against its inner face some forty houses were built like the segments of a ring, each opening on a circular street with a drain beneath its timber paving. An inner wall enclosed a second ring of about twenty-five houses round an open square. Four gates faced the quarters, the main one by a bent passage. Every house had a well, hearths and a furnace for bronze. The whole was laid out at once, to a plan. After a few generations the people left, and the town was burnt. The square in the middle shows traces of fire and is taken as the place of the community's rites.",
+   "links": [
+    "qi-sintashta",
+    "qi-plan"
+   ],
+   "contested": "Arkaim has been called an observatory and 'the city of the Aryans'. What the digging shows is a planned fortified town of metalworkers with a ritual square."
+  },
+  {
+   "cat": "site",
+   "years": [
+    -2100,
+    -1800
+   ],
+   "recorded": "c. 2100-1800 BCE",
+   "sources": [
+    "archaeology: Sintashta"
+   ],
+   "scholarship": [
+    "Zdanovich and Zdanovich 2002",
+    "Gening, Zdanovich and Gening 1992",
+    "Anthony 2007"
+   ],
+   "place": {
+    "name": "Sintashta",
+    "lat": 52.486,
+    "lon": 60.188,
+    "exact": true
+   },
+   "id": "qi-sintashta",
+   "name": "Sintashta: the town, the barrows and the great mound",
+   "contested": "Some set the Great Barrow later than the graves beside it, in the Late Bronze Age.",
+   "line": "The site that named the culture: a ringed town, graves with chariots and horses, and a stepped temple mound.",
+   "text": "On the river Sintashta a ringed settlement, half washed away, lay beside several burial grounds. In forty graves the diggers found timbered chambers with the dead and, above and beside them, the offerings: whole horses laid as if running, heads and hooves of horses, cattle and sheep in rows, dogs, and in five or six graves a chariot, its two wheels with ten or twelve spokes set in slots cut in the floor. Beside the burial ground stood the Great Barrow, a round structure of timber and earth some eighty-five metres across. It stood four and a half metres high when dug, and its excavators reckon that it once rose to nine. At its centre a burial chamber of logs stood inside a dome of clay blocks with an entrance passage. It had been robbed, and a single shinbone was left. Afterwards the ruin served as a holy place where fire burnt over a long time, and Gening held that a stepped temple was built over it.",
+   "links": [
+    "qi-chariot",
+    "qi-horse",
+    "qh-barrow"
+   ],
+   "short": "Sintashta: the town"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -2100,
+    -1800
+   ],
+   "recorded": "c. 2100-1800 BCE",
+   "sources": [
+    "archaeology: Sintashta and Krivoye Ozero"
+   ],
+   "scholarship": [
+    "Gening, Zdanovich and Gening 1992",
+    "Anthony 2007",
+    "Kuzmina 2007"
+   ],
+   "id": "qi-chariot",
+   "name": "The chariot in the grave",
+   "place": {
+    "name": "The Land of Towns; told of the whole people",
+    "lat": 52.83,
+    "lon": 59.06,
+    "exact": false
+   },
+   "line": "A warrior was buried with his chariot and its pair of horses, bits of antler on their cheeks.",
+   "text": "The chariot burials of Sintashta and Krivoye Ozero are dated to about 2000 BCE and are the oldest yet found. The car was small, for one or two standing men, with wheels about a metre across. Only the lower parts of the wheels left their print in the earth, where they had been set in slots. Two horses lay above or beside, with the disc-shaped cheekpieces of antler that held the bit. With the dead were a spearhead, arrowheads, a bronze knife and axe. Such a grave gave its owner in death the vehicle of the gods of the oldest Indo-Iranian hymns, who drive across the sky.",
+   "links": [
+    "qi-sintashta",
+    "qi-horse"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -2100,
+    -1800
+   ],
+   "recorded": "c. 2100-1800 BCE",
+   "sources": [
+    "archaeology: Sintashta and Krivoye Ozero"
+   ],
+   "scholarship": [
+    "Gening, Zdanovich and Gening 1992",
+    "Anthony 2007",
+    "Kuzmina 2007"
+   ],
+   "id": "qi-horse",
+   "name": "The sacrifice of horses",
+   "place": {
+    "name": "The Land of Towns; told of the whole people",
+    "lat": 52.46,
+    "lon": 59.28,
+    "exact": false
+   },
+   "line": "Up to eight horses were killed for one burial, and the heads and legs laid out in order.",
+   "text": "At the edge of a grave pit, or in a pit of its own, the Sintashta people laid the remains of animals killed for the funeral. In one case eight horses were given for a single person. Often only the skull and the lower legs were laid, the hide with head and hooves, while the meat was eaten by the mourners, who were many: the meat of six horses feeds hundreds. A horse was laid with a dog, or a ram at each corner. The care, the counting and the pairing answer closely to the horse sacrifice of the Rigveda, where the victim's limbs are named one by one and a goat goes before it.",
+   "links": [
+    "qi-chariot",
+    "jk-masks"
+   ],
+   "contested": "The likeness to Vedic ritual is the main ground for calling the Sintashta people early Indo-Iranians. It is an inference from rite to speech, which the finds alone cannot prove."
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -2100,
+    -1800
+   ],
+   "recorded": "c. 2100-1800 BCE",
+   "sources": [
+    "archaeology: Arkaim and Sintashta"
+   ],
+   "scholarship": [
+    "Zdanovich and Zdanovich 2002",
+    "Kuzmina 2007"
+   ],
+   "id": "qi-plan",
+   "name": "The town as a picture of the world",
+   "contested": "",
+   "kind": "cosmos",
+   "line": "Ring within ring about a square, with gates to the four quarters.",
+   "text": "The plans of Arkaim and Sintashta are wheels: circles of houses like spokes about an open centre, closed by walls and a ditch of water, with four gates. Some of the later towns are oval or square. Scholars have set beside them the Avesta's account of the enclosure, the var, that the first king Yima built against the great winter, in three circles with streets and a single door, and the round diagrams of ancient India. The builders of the Land of Towns may have held to a sacred order of space.",
+   "links": [
+    "qi-arkaim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "meshchera",
+  "order": 4,
+  "name": "Meshchera",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Volga Finnic",
+  "centre": {
+   "lat": 55.0,
+   "lon": 40.6
+  },
+  "years": [
+   100,
+   1500
+  ],
+  "absences": {
+   "god": "No god of the Meshchera is named.",
+   "festival": "No feast of the Meshchera is described.",
+   "rite": "No rite of the Meshchera is described. Their burial customs are told under Sacred Sites."
+  },
+  "forms": [
+   "Мещера (Russian chronicles)",
+   "Mescera"
+  ],
+  "span": "From the first centuries of our era, when the burial grounds of the Oka begin, to the sixteenth century, when the name passes to a Russian country",
+  "lands": "The low, wet forest in the great bend of the Oka between Ryazan, Kasimov and Murom.",
+  "summary": "The Meshchera are the least known of the Volga Finns. The chronicle lists them beside the Merya and the Muroma, and their name clung to the marshy lowland north of the Oka long after they had become Russian or Tatar. They are thought to be the heirs of the people who buried their dead on the dunes of the middle Oka from the third century, with rich bronze ornaments and with horses.",
+  "witnesses": [
+   "The list of peoples in the later Russian chronicles.",
+   "Burial grounds of the middle Oka."
+  ],
+  "timeline": [
+   {
+    "when": "c. 200",
+    "year": 200,
+    "text": "The burial grounds of the middle Oka begin."
+   },
+   {
+    "when": "1152",
+    "year": 1152,
+    "text": "Gorodets Meshchersky, later Kasimov, is founded in their country."
+   },
+   {
+    "when": "1381",
+    "year": 1381,
+    "text": "The princes of Meshchera sell their land to Moscow."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      39.52,
+      55.27
+     ],
+     [
+      39.67,
+      55.41
+     ],
+     [
+      39.88,
+      55.51
+     ],
+     [
+      40.12,
+      55.59
+     ],
+     [
+      40.36,
+      55.63
+     ],
+     [
+      40.59,
+      55.64
+     ],
+     [
+      40.8,
+      55.62
+     ],
+     [
+      41.0,
+      55.58
+     ],
+     [
+      41.17,
+      55.49
+     ],
+     [
+      41.31,
+      55.38
+     ],
+     [
+      41.41,
+      55.24
+     ],
+     [
+      41.49,
+      55.06
+     ],
+     [
+      41.51,
+      54.9
+     ],
+     [
+      41.47,
+      54.75
+     ],
+     [
+      41.38,
+      54.61
+     ],
+     [
+      41.23,
+      54.49
+     ],
+     [
+      41.05,
+      54.39
+     ],
+     [
+      40.85,
+      54.33
+     ],
+     [
+      40.62,
+      54.3
+     ],
+     [
+      40.38,
+      54.3
+     ],
+     [
+      40.14,
+      54.32
+     ],
+     [
+      39.93,
+      54.36
+     ],
+     [
+      39.74,
+      54.41
+     ],
+     [
+      39.56,
+      54.49
+     ],
+     [
+      39.44,
+      54.59
+     ],
+     [
+      39.38,
+      54.73
+     ],
+     [
+      39.38,
+      54.9
+     ],
+     [
+      39.42,
+      55.1
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    200,
+    1200
+   ],
+   "recorded": "3rd-12th century",
+   "sources": [
+    "archaeology: burial grounds of the middle Oka"
+   ],
+   "scholarship": [
+    "Ryabinin 1997",
+    "Golubeva 1979"
+   ],
+   "place": {
+    "name": "Burial grounds of the Oka near Ryazan",
+    "lat": 54.75,
+    "lon": 40.3,
+    "exact": false
+   },
+   "id": "hp-graves",
+   "name": "The burial grounds on the Oka dunes",
+   "line": "Sand hills above the flood plain where the dead were laid with bronze, beads and bridles.",
+   "text": "Along the Oka between Ryazan and Kasimov the sand dunes above the water meadows hold burial grounds used from the third century onward. The dead were buried or burnt, and both rites lie side by side. Women wore crowns of bronze plates, breast plates with rattling pendants and bracelets with flaring ends. Men had spears, axes and bridles, and in some graves the head and legs of a horse stand for the whole animal. Later graves farther north, of the tenth to twelfth century, show a people dressed like the Muroma and Mordvins, and it is these that are called the Meshchera of the chronicle. Their holy places were not built. They lay, as with their kin, in groves and by water.",
+   "links": [
+    "fz-pendants",
+    "hk-horses"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1100,
+    1500
+   ],
+   "recorded": "12th-16th century",
+   "sources": [
+    "ruschron"
+   ],
+   "scholarship": [
+    "Ryabinin 1997",
+    "Golubeva 1979"
+   ],
+   "place": {
+    "name": "The Meshchera lowland; told of the whole people",
+    "lat": 55.2,
+    "lon": 40.3,
+    "exact": false
+   },
+   "id": "hp-name",
+   "name": "The country that kept the name",
+   "forms": [
+    "Мещёра"
+   ],
+   "kind": "tale",
+   "line": "A people that became a landscape.",
+   "text": "When the chronicles of the fifteenth century speak of 'the Meshchera', they mean a country with its own princes, of Tatar blood, on the Oka. The people of the villages there spoke Russian by then, and those of the town of Kasimov became Tatars. The lowland between the Oka and the Klyazma is called the Meshchera to this day. Its Russian villagers kept habits their neighbours noticed: a way of speech that turned ch into ts, dark women's dress with rattling ornaments, and a name for themselves, 'the Meshcheryaks'. They are held to be the old people under a new language.",
+   "links": [
+    "hp-graves",
+    "kx-origins"
+   ]
+  }
+ ]
+}

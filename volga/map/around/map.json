@@ -1,0 +1,1 @@
+{"schema": "atlas-map/1", "bounds": [55.5, 42.5, 100.5, 75.5], "feather": [3, 2.5, 5], "beneath": true, "view": {"lat": 58, "lon": 76, "distance": 0.4}, "maxHeight": 3500, "lift": 3, "land": {"high": "land-high.webp", "low": "land-low.webp"}, "relief": {"high": "relief-high.webp", "low": "relief-low.webp"}, "height": "height.webp", "tones": {}, "credits": []}

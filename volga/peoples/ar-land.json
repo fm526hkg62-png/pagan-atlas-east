@@ -1,0 +1,218 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "ar-land",
+  "order": 26,
+  "name": "Udmurts of the Ar land",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Udmurt",
+  "centre": {
+   "lat": 56.1,
+   "lon": 49.9
+  },
+  "years": [
+   1100,
+   1600
+  ],
+  "absences": {
+   "god": "No god of the Udmurts of the Ar land is named in the writing of the time. The gods of the Udmurts are told on their page.",
+   "festival": "No feast of the Udmurts of the Ar land is described.",
+   "rite": "No rite of the Udmurts of the Ar land is described."
+  },
+  "forms": [
+   "Ar (Tatar and Bulgar)",
+   "Arskaya zemlya (Russian chronicles)",
+   "Aru (al-Gharnati)"
+  ],
+  "span": "From the twelfth century to the sixteenth, when the Udmurts withdrew north and east from the Kazan country",
+  "lands": "The country north of the Kazanka about the town of Arsk, and the lower Vyatka.",
+  "summary": "To the Bulgars and Tatars the Udmurts were the Ar, and the land they held nearest to Kazan was the Ar land. The land is named in Russian chronicles from 1379 and its 'princes' in 1489. They were Tatar lords, set over Udmurt villages. Southern Udmurt tradition remembers Arsk as an old home with a great shrine. After the Russian conquest many Udmurts left that country, and the legends of their clans begin with the journey. Those who stayed are the Udmurts beyond the Vyatka, about Kukmor and Baltasi.",
+  "witnesses": [
+   "Abu Hamid al-Gharnati, c. 1150.",
+   "Russian chronicles under 1379, 1489 and 1552."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1150",
+    "year": 1150,
+    "text": "Al-Gharnati names Aru among the lands that pay the Bulgars."
+   },
+   {
+    "when": "1379",
+    "year": 1379,
+    "text": "The chronicle first names the Ar land."
+   },
+   {
+    "when": "1552",
+    "year": 1552,
+    "text": "The Ar land is taken by Moscow in the war for Kazan."
+   }
+  ],
+  "territory": {
+   "around": 1400,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      49.27,
+      56.41
+     ],
+     [
+      49.36,
+      56.54
+     ],
+     [
+      49.5,
+      56.65
+     ],
+     [
+      49.7,
+      56.75
+     ],
+     [
+      49.91,
+      56.81
+     ],
+     [
+      50.14,
+      56.84
+     ],
+     [
+      50.38,
+      56.83
+     ],
+     [
+      50.62,
+      56.77
+     ],
+     [
+      50.83,
+      56.7
+     ],
+     [
+      50.99,
+      56.6
+     ],
+     [
+      51.11,
+      56.48
+     ],
+     [
+      51.19,
+      56.33
+     ],
+     [
+      51.19,
+      56.19
+     ],
+     [
+      51.13,
+      56.08
+     ],
+     [
+      51.0,
+      55.99
+     ],
+     [
+      50.8,
+      55.91
+     ],
+     [
+      50.58,
+      55.86
+     ],
+     [
+      50.33,
+      55.84
+     ],
+     [
+      50.05,
+      55.84
+     ],
+     [
+      49.75,
+      55.86
+     ],
+     [
+      49.52,
+      55.92
+     ],
+     [
+      49.36,
+      56.01
+     ],
+     [
+      49.26,
+      56.12
+     ],
+     [
+      49.24,
+      56.27
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    1100,
+    1250
+   ],
+   "recorded": "c. 1150",
+   "sources": [
+    "arabgeog",
+    "ruschron",
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Shutova 2001"
+   ],
+   "id": "jg-aru",
+   "name": "Aru, a land of beavers",
+   "kind": "tale",
+   "line": "The first notice of the Udmurts, as a province that paid the Bulgar king in furs.",
+   "text": "Abu Hamid al-Gharnati, a traveller from Granada who lived at Bulgar about 1150, writes that the king of the Bulgars took tribute from a province called Aru, a month's journey away, 'where they hunt beavers, ermines and fine squirrels, and the day there in summer is twenty-two hours long'. Aru is the Ar of later writers, the country of the Udmurts.",
+   "links": [
+    "km-wisu"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1100,
+    1552
+   ],
+   "recorded": "19th-20th century, of earlier times",
+   "sources": [
+    "arabgeog",
+    "ruschron",
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Shutova 2001"
+   ],
+   "id": "jg-arsk",
+   "name": "Arsk, the old home",
+   "kind": "tale",
+   "place": {
+    "name": "Arsk",
+    "lat": 56.09,
+    "lon": 49.88,
+    "exact": false
+   },
+   "line": "The town on the Kazanka that southern Udmurt clans name as the place they came from.",
+   "text": "Many clans of the southern Udmurts say that their forefathers lived by Arsk, 'on the white Kazan river', until war and the new masters drove them away. There, they say, stood a great kuala, and when they left they carried its ash and its vorshud north to the Vala and the Izh. A village in the Arsk district kept an old shrine site that Udmurts from far away still visited in the nineteenth century, and the path taken by each clan is remembered in the songs sung at the carrying of the mudor.",
+   "links": [
+    "jf-mudor",
+    "jf-vorshud"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2667 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "mordvins",
+  "order": 5,
+  "name": "Mordvins",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Mordvinic",
+  "centre": {
+   "lat": 54.4,
+   "lon": 44.6
+  },
+  "years": [
+   500,
+   1950
+  ],
+  "absences": {
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the early Mordvins, the Erzya and the Moksha."
+  },
+  "forms": [
+   "Mordens (Jordanes)",
+   "Mordia (Constantine Porphyrogenitus)",
+   "Мордва (Russian chronicles)",
+   "Erzya and Moksha (their own names)"
+  ],
+  "span": "From the sixth century, when Jordanes names them, to the village prayers recorded up to 1950",
+  "lands": "The forest steppe between the Oka, the Sura and the middle Volga, and from the seventeenth century villages scattered east to the Urals.",
+  "summary": "Mordvin is a name given from outside to two peoples, the Erzya and the Moksha, who speak sister languages and do not use the word of themselves. They were farmers, bee keepers and hunters of the oak forest, with princes of their own in the thirteenth century. They were baptised by force and reward in the 1740s, and their public sacrifices ended sooner than those of the Mari. Yet the collectors of the nineteenth century still took down hundreds of prayers and songs, and saw village feasts in which the old order was plain: a high god of the sky, the mothers of every realm of nature, the keepers of house and yard, and the elders of the kin who come to table. This page tells what Erzya and Moksha share. The Erzya, the Moksha, the Shoksha, the Teryukhans and the Karatai have pages of their own.",
+  "witnesses": [
+   "Jordanes, Getica 116.",
+   "Friar Julian, 1236.",
+   "William of Rubruck, 1253.",
+   "Russian chronicles, 1103-1229.",
+   "Milkovich, 1783.",
+   "Melnikov, 1867.",
+   "Paasonen, Shakhmatov and Evsevyev, 1890-1930."
+  ],
+  "timeline": [
+   {
+    "when": "551",
+    "year": 551,
+    "text": "Jordanes names the Mordens."
+   },
+   {
+    "when": "1103",
+    "year": 1103,
+    "text": "The Mordvins defeat Prince Yaroslav of Murom."
+   },
+   {
+    "when": "1228",
+    "year": 1228,
+    "text": "The Russian princes burn the land of Purgaz."
+   },
+   {
+    "when": "1237",
+    "year": 1237,
+    "text": "The Mongols take the Mordvin country."
+   },
+   {
+    "when": "1552",
+    "year": 1552,
+    "text": "After the fall of Kazan the Mordvins come under Moscow."
+   },
+   {
+    "when": "1740s",
+    "year": 1743,
+    "text": "Mass baptism, and the rising of the Teryukhans."
+   },
+   {
+    "when": "1808",
+    "year": 1808,
+    "text": "Kuzma Alekseev preaches the return of the old faith."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      41.59,
+      54.2
+     ],
+     [
+      41.59,
+      54.2
+     ],
+     [
+      41.63,
+      54.32
+     ],
+     [
+      41.63,
+      54.32
+     ],
+     [
+      41.63,
+      54.32
+     ],
+     [
+      41.74,
+      54.4
+     ],
+     [
+      41.74,
+      54.4
+     ],
+     [
+      41.74,
+      54.4
+     ],
+     [
+      42.34,
+      54.46
+     ],
+     [
+      42.35,
+      54.46
+     ],
+     [
+      42.35,
+      54.47
+     ],
+     [
+      42.36,
+      54.47
+     ],
+     [
+      42.36,
+      54.47
+     ],
+     [
+      42.36,
+      54.47
+     ],
+     [
+      42.37,
+      54.48
+     ],
+     [
+      42.37,
+      54.48
+     ],
+     [
+      42.38,
+      54.48
+     ],
+     [
+      42.38,
+      54.49
+     ],
+     [
+      42.38,
+      54.49
+     ],
+     [
+      42.38,
+      54.5
+     ],
+     [
+      42.38,
+      54.5
+     ],
+     [
+      42.39,
+      54.51
+     ],
+     [
+      42.39,
+      54.51
+     ],
+     [
+      42.39,
+      54.52
+     ],
+     [
+      42.39,
+      54.52
+     ],
+     [
+      42.38,
+      54.53
+     ],
+     [
+      42.38,
+      54.53
+     ],
+     [
+      42.38,
+      54.53
+     ],
+     [
+      42.38,
+      54.54
+     ],
+     [
+      42.38,
+      54.54
+     ],
+     [
+      42.37,
+      54.55
+     ],
+     [
+      42.37,
+      54.55
+     ],
+     [
+      42.37,
+      54.55
+     ],
+     [
+      42.36,
+      54.56
+     ],
+     [
+      42.29,
+      54.6
+     ],
+     [
+      42.29,
+      54.6
+     ],
+     [
+      42.29,
+      54.6
+     ],
+     [
+      42.23,
+      54.73
+     ],
+     [
+      42.23,
+      54.73
+     ],
+     [
+      42.23,
+      54.73
+     ],
+     [
+      42.35,
+      54.95
+     ],
+     [
+      42.35,
+      54.95
+     ],
+     [
+      42.35,
+      54.95
+     ],
+     [
+      42.53,
+      55.05
+     ],
+     [
+      42.53,
+      55.05
+     ],
+     [
+      42.53,
+      55.05
+     ],
+     [
+      42.91,
+      55.07
+     ],
+     [
+      42.91,
+      55.07
+     ],
+     [
+      42.91,
+      55.07
+     ],
+     [
+      43.08,
+      55.04
+     ],
+     [
+      43.08,
+      55.04
+     ],
+     [
+      43.08,
+      55.04
+     ],
+     [
+      43.2,
+      54.96
+     ],
+     [
+      43.2,
+      54.96
+     ],
+     [
+      43.2,
+      54.96
+     ],
+     [
+      43.23,
+      54.84
+     ],
+     [
+      43.23,
+      54.84
+     ],
+     [
+      43.23,
+      54.83
+     ],
+     [
+      43.23,
+      54.83
+     ],
+     [
+      43.23,
+      54.82
+     ],
+     [
+      43.24,
+      54.82
+     ],
+     [
+      43.33,
+      54.71
+     ],
+     [
+      43.34,
+      54.7
+     ],
+     [
+      43.34,
+      54.7
+     ],
+     [
+      43.35,
+      54.7
+     ],
+     [
+      43.35,
+      54.69
+     ],
+     [
+      43.35,
+      54.69
+     ],
+     [
+      43.36,
+      54.69
+     ],
+     [
+      43.36,
+      54.69
+     ],
+     [
+      43.37,
+      54.69
+     ],
+     [
+      43.37,
+      54.69
+     ],
+     [
+      43.38,
+      54.69
+     ],
+     [
+      43.38,
+      54.69
+     ],
+     [
+      43.39,
+      54.69
+     ],
+     [
+      43.39,
+      54.69
+     ],
+     [
+      43.4,
+      54.69
+     ],
+     [
+      43.4,
+      54.7
+     ],
+     [
+      43.41,
+      54.7
+     ],
+     [
+      43.41,
+      54.7
+     ],
+     [
+      43.41,
+      54.71
+     ],
+     [
+      43.41,
+      54.71
+     ],
+     [
+      43.42,
+      54.72
+     ],
+     [
+      43.42,
+      54.72
+     ],
+     [
+      43.42,
+      54.72
+     ],
+     [
+      43.53,
+      55.11
+     ],
+     [
+      43.53,
+      55.11
+     ],
+     [
+      43.53,
+      55.11
+     ],
+     [
+      43.88,
+      55.16
+     ],
+     [
+      43.88,
+      55.16
+     ],
+     [
+      43.88,
+      55.16
+     ],
+     [
+      43.94,
+      55.12
+     ],
+     [
+      43.95,
+      55.12
+     ],
+     [
+      43.95,
+      55.11
+     ],
+     [
+      43.96,
+      55.11
+     ],
+     [
+      43.96,
+      55.11
+     ],
+     [
+      43.97,
+      55.11
+     ],
+     [
+      43.97,
+      55.11
+     ],
+     [
+      43.98,
+      55.11
+     ],
+     [
+      43.98,
+      55.11
+     ],
+     [
+      43.99,
+      55.11
+     ],
+     [
+      43.99,
+      55.12
+     ],
+     [
+      44.0,
+      55.12
+     ],
+     [
+      44.0,
+      55.12
+     ],
+     [
+      44.0,
+      55.12
+     ],
+     [
+      44.01,
+      55.13
+     ],
+     [
+      44.01,
+      55.13
+     ],
+     [
+      44.01,
+      55.13
+     ],
+     [
+      44.02,
+      55.14
+     ],
+     [
+      44.02,
+      55.14
+     ],
+     [
+      44.02,
+      55.15
+     ],
+     [
+      44.02,
+      55.15
+     ],
+     [
+      44.02,
+      55.16
+     ],
+     [
+      44.02,
+      55.16
+     ],
+     [
+      44.02,
+      55.17
+     ],
+     [
+      44.02,
+      55.17
+     ],
+     [
+      44.0,
+      55.25
+     ],
+     [
+      44.0,
+      55.25
+     ],
+     [
+      44.0,
+      55.25
+     ],
+     [
+      44.13,
+      55.39
+     ],
+     [
+      44.13,
+      55.39
+     ],
+     [
+      44.13,
+      55.39
+     ],
+     [
+      44.59,
+      55.63
+     ],
+     [
+      44.59,
+      55.63
+     ],
+     [
+      44.6,
+      55.64
+     ],
+     [
+      44.6,
+      55.64
+     ],
+     [
+      44.6,
+      55.64
+     ],
+     [
+      44.61,
+      55.65
+     ],
+     [
+      44.61,
+      55.65
+     ],
+     [
+      44.61,
+      55.66
+     ],
+     [
+      44.61,
+      55.66
+     ],
+     [
+      44.62,
+      55.66
+     ],
+     [
+      44.62,
+      55.66
+     ],
+     [
+      44.63,
+      55.66
+     ],
+     [
+      44.63,
+      55.66
+     ],
+     [
+      44.64,
+      55.66
+     ],
+     [
+      44.64,
+      55.66
+     ],
+     [
+      44.65,
+      55.66
+     ],
+     [
+      44.65,
+      55.66
+     ],
+     [
+      45.2,
+      55.95
+     ],
+     [
+      45.2,
+      55.95
+     ],
+     [
+      45.2,
+      55.95
+     ],
+     [
+      45.36,
+      55.79
+     ],
+     [
+      45.36,
+      55.79
+     ],
+     [
+      45.37,
+      55.78
+     ],
+     [
+      45.37,
+      55.78
+     ],
+     [
+      45.38,
+      55.78
+     ],
+     [
+      45.38,
+      55.78
+     ],
+     [
+      46.1,
+      55.59
+     ],
+     [
+      46.1,
+      55.59
+     ],
+     [
+      46.33,
+      55.5
+     ],
+     [
+      46.33,
+      55.5
+     ],
+     [
+      46.33,
+      55.5
+     ],
+     [
+      46.53,
+      55.34
+     ],
+     [
+      46.53,
+      55.34
+     ],
+     [
+      46.53,
+      55.34
+     ],
+     [
+      46.59,
+      55.21
+     ],
+     [
+      46.59,
+      55.21
+     ],
+     [
+      46.59,
+      55.21
+     ],
+     [
+      46.54,
+      54.96
+     ],
+     [
+      46.54,
+      54.96
+     ],
+     [
+      46.54,
+      54.95
+     ],
+     [
+      46.54,
+      54.95
+     ],
+     [
+      46.54,
+      54.94
+     ],
+     [
+      46.54,
+      54.94
+     ],
+     [
+      46.59,
+      54.78
+     ],
+     [
+      46.59,
+      54.77
+     ],
+     [
+      46.59,
+      54.77
+     ],
+     [
+      46.59,
+      54.77
+     ],
+     [
+      46.6,
+      54.76
+     ],
+     [
+      47.01,
+      54.19
+     ],
+     [
+      47.01,
+      54.19
+     ],
+     [
+      47.95,
+      53.21
+     ],
+     [
+      47.95,
+      53.21
+     ],
+     [
+      47.95,
+      53.21
+     ],
+     [
+      47.53,
+      52.9
+     ],
+     [
+      47.53,
+      52.9
+     ],
+     [
+      47.53,
+      52.9
+     ],
+     [
+      46.42,
+      53.45
+     ],
+     [
+      46.42,
+      53.45
+     ],
+     [
+      46.13,
+      53.65
+     ],
+     [
+      46.13,
+      53.65
+     ],
+     [
+      46.13,
+      53.65
+     ],
+     [
+      46.04,
+      53.78
+     ],
+     [
+      46.03,
+      53.78
+     ],
+     [
+      46.03,
+      53.79
+     ],
+     [
+      46.03,
+      53.79
+     ],
+     [
+      46.02,
+      53.79
+     ],
+     [
+      46.02,
+      53.8
+     ],
+     [
+      45.83,
+      53.88
+     ],
+     [
+      45.83,
+      53.89
+     ],
+     [
+      45.82,
+      53.89
+     ],
+     [
+      45.82,
+      53.89
+     ],
+     [
+      45.81,
+      53.89
+     ],
+     [
+      45.81,
+      53.89
+     ],
+     [
+      45.81,
+      53.89
+     ],
+     [
+      44.98,
+      53.78
+     ],
+     [
+      44.98,
+      53.78
+     ],
+     [
+      44.98,
+      53.78
+     ],
+     [
+      44.83,
+      53.82
+     ],
+     [
+      44.83,
+      53.82
+     ],
+     [
+      44.83,
+      53.82
+     ],
+     [
+      44.74,
+      53.9
+     ],
+     [
+      44.73,
+      53.91
+     ],
+     [
+      44.73,
+      53.91
+     ],
+     [
+      44.73,
+      53.91
+     ],
+     [
+      44.72,
+      53.92
+     ],
+     [
+      44.72,
+      53.92
+     ],
+     [
+      44.71,
+      53.92
+     ],
+     [
+      44.71,
+      53.92
+     ],
+     [
+      44.7,
+      53.92
+     ],
+     [
+      44.7,
+      53.92
+     ],
+     [
+      44.69,
+      53.92
+     ],
+     [
+      44.69,
+      53.92
+     ],
+     [
+      44.68,
+      53.91
+     ],
+     [
+      44.68,
+      53.91
+     ],
+     [
+      44.68,
+      53.91
+     ],
+     [
+      44.67,
+      53.91
+     ],
+     [
+      44.67,
+      53.9
+     ],
+     [
+      44.67,
+      53.9
+     ],
+     [
+      44.66,
+      53.9
+     ],
+     [
+      44.66,
+      53.89
+     ],
+     [
+      44.44,
+      53.46
+     ],
+     [
+      44.44,
+      53.46
+     ],
+     [
+      44.44,
+      53.46
+     ],
+     [
+      43.91,
+      52.8
+     ],
+     [
+      43.91,
+      52.8
+     ],
+     [
+      43.91,
+      52.8
+     ],
+     [
+      43.5,
+      52.8
+     ],
+     [
+      43.5,
+      52.8
+     ],
+     [
+      43.5,
+      52.8
+     ],
+     [
+      42.44,
+      53.11
+     ],
+     [
+      42.44,
+      53.11
+     ],
+     [
+      41.89,
+      53.34
+     ],
+     [
+      41.89,
+      53.34
+     ],
+     [
+      41.89,
+      53.34
+     ],
+     [
+      41.77,
+      53.44
+     ],
+     [
+      41.77,
+      53.44
+     ],
+     [
+      41.77,
+      53.44
+     ],
+     [
+      41.59,
+      54.2
+     ],
+     [
+      41.59,
+      54.2
+     ]
+    ],
+    [
+     [
+      44.58,
+      55.72
+     ],
+     [
+      44.58,
+      55.72
+     ],
+     [
+      44.57,
+      55.72
+     ],
+     [
+      44.57,
+      55.72
+     ],
+     [
+      44.56,
+      55.72
+     ],
+     [
+      44.56,
+      55.72
+     ],
+     [
+      44.56,
+      55.72
+     ],
+     [
+      44.55,
+      55.72
+     ],
+     [
+      44.55,
+      55.72
+     ],
+     [
+      44.41,
+      55.66
+     ],
+     [
+      44.41,
+      55.66
+     ],
+     [
+      44.41,
+      55.66
+     ],
+     [
+      44.1,
+      55.69
+     ],
+     [
+      44.1,
+      55.69
+     ],
+     [
+      44.09,
+      55.69
+     ],
+     [
+      44.09,
+      55.69
+     ],
+     [
+      44.08,
+      55.69
+     ],
+     [
+      44.08,
+      55.69
+     ],
+     [
+      43.87,
+      55.6
+     ],
+     [
+      43.87,
+      55.6
+     ],
+     [
+      43.87,
+      55.6
+     ],
+     [
+      43.59,
+      55.57
+     ],
+     [
+      43.59,
+      55.57
+     ],
+     [
+      43.59,
+      55.57
+     ],
+     [
+      43.34,
+      55.62
+     ],
+     [
+      43.34,
+      55.62
+     ],
+     [
+      43.34,
+      55.62
+     ],
+     [
+      43.22,
+      55.74
+     ],
+     [
+      43.22,
+      55.74
+     ],
+     [
+      43.22,
+      55.74
+     ],
+     [
+      43.24,
+      55.87
+     ],
+     [
+      43.24,
+      55.87
+     ],
+     [
+      43.24,
+      55.87
+     ],
+     [
+      43.36,
+      55.97
+     ],
+     [
+      43.36,
+      55.97
+     ],
+     [
+      43.36,
+      55.97
+     ],
+     [
+      43.73,
+      56.05
+     ],
+     [
+      43.73,
+      56.05
+     ],
+     [
+      43.74,
+      56.05
+     ],
+     [
+      43.74,
+      56.05
+     ],
+     [
+      43.75,
+      56.05
+     ],
+     [
+      43.75,
+      56.06
+     ],
+     [
+      43.75,
+      56.06
+     ],
+     [
+      43.76,
+      56.06
+     ],
+     [
+      43.76,
+      56.07
+     ],
+     [
+      43.76,
+      56.07
+     ],
+     [
+      43.77,
+      56.08
+     ],
+     [
+      43.77,
+      56.08
+     ],
+     [
+      43.77,
+      56.09
+     ],
+     [
+      43.77,
+      56.09
+     ],
+     [
+      43.77,
+      56.1
+     ],
+     [
+      43.77,
+      56.1
+     ],
+     [
+      43.77,
+      56.1
+     ],
+     [
+      43.77,
+      56.11
+     ],
+     [
+      43.76,
+      56.11
+     ],
+     [
+      43.76,
+      56.12
+     ],
+     [
+      43.76,
+      56.12
+     ],
+     [
+      43.76,
+      56.13
+     ],
+     [
+      43.75,
+      56.13
+     ],
+     [
+      43.75,
+      56.13
+     ],
+     [
+      43.75,
+      56.14
+     ],
+     [
+      43.49,
+      56.3
+     ],
+     [
+      43.49,
+      56.3
+     ],
+     [
+      43.49,
+      56.3
+     ],
+     [
+      44.02,
+      56.77
+     ],
+     [
+      44.02,
+      56.77
+     ],
+     [
+      44.02,
+      56.77
+     ],
+     [
+      44.2,
+      56.87
+     ],
+     [
+      44.2,
+      56.87
+     ],
+     [
+      44.2,
+      56.87
+     ],
+     [
+      44.34,
+      56.88
+     ],
+     [
+      44.34,
+      56.88
+     ],
+     [
+      44.34,
+      56.88
+     ],
+     [
+      44.44,
+      56.81
+     ],
+     [
+      44.44,
+      56.81
+     ],
+     [
+      44.44,
+      56.81
+     ],
+     [
+      44.55,
+      56.52
+     ],
+     [
+      44.55,
+      56.52
+     ],
+     [
+      44.55,
+      56.52
+     ],
+     [
+      44.55,
+      56.36
+     ],
+     [
+      44.55,
+      56.36
+     ],
+     [
+      44.55,
+      56.36
+     ],
+     [
+      44.31,
+      56.23
+     ],
+     [
+      44.31,
+      56.23
+     ],
+     [
+      44.3,
+      56.23
+     ],
+     [
+      44.3,
+      56.23
+     ],
+     [
+      44.3,
+      56.22
+     ],
+     [
+      44.29,
+      56.22
+     ],
+     [
+      44.29,
+      56.21
+     ],
+     [
+      44.29,
+      56.21
+     ],
+     [
+      44.29,
+      56.2
+     ],
+     [
+      44.29,
+      56.2
+     ],
+     [
+      44.28,
+      56.2
+     ],
+     [
+      44.28,
+      56.19
+     ],
+     [
+      44.28,
+      56.19
+     ],
+     [
+      44.29,
+      56.18
+     ],
+     [
+      44.29,
+      56.18
+     ],
+     [
+      44.29,
+      56.17
+     ],
+     [
+      44.29,
+      56.17
+     ],
+     [
+      44.29,
+      56.16
+     ],
+     [
+      44.29,
+      56.16
+     ],
+     [
+      44.3,
+      56.16
+     ],
+     [
+      44.3,
+      56.15
+     ],
+     [
+      44.31,
+      56.15
+     ],
+     [
+      44.31,
+      56.15
+     ],
+     [
+      44.31,
+      56.14
+     ],
+     [
+      44.32,
+      56.14
+     ],
+     [
+      44.41,
+      56.11
+     ],
+     [
+      44.41,
+      56.11
+     ],
+     [
+      44.41,
+      56.11
+     ],
+     [
+      44.65,
+      55.94
+     ],
+     [
+      44.65,
+      55.94
+     ],
+     [
+      44.65,
+      55.94
+     ],
+     [
+      44.67,
+      55.86
+     ],
+     [
+      44.67,
+      55.86
+     ],
+     [
+      44.67,
+      55.86
+     ],
+     [
+      44.59,
+      55.74
+     ],
+     [
+      44.59,
+      55.74
+     ],
+     [
+      44.59,
+      55.74
+     ],
+     [
+      44.59,
+      55.74
+     ],
+     [
+      44.58,
+      55.73
+     ],
+     [
+      44.58,
+      55.73
+     ],
+     [
+      44.58,
+      55.72
+     ],
+     [
+      44.58,
+      55.72
+     ]
+    ],
+    [
+     [
+      48.44,
+      54.94
+     ],
+     [
+      48.44,
+      54.94
+     ],
+     [
+      48.48,
+      55.1
+     ],
+     [
+      48.48,
+      55.1
+     ],
+     [
+      48.48,
+      55.1
+     ],
+     [
+      48.56,
+      55.15
+     ],
+     [
+      48.56,
+      55.15
+     ],
+     [
+      48.56,
+      55.15
+     ],
+     [
+      48.82,
+      55.18
+     ],
+     [
+      48.82,
+      55.18
+     ],
+     [
+      48.82,
+      55.18
+     ],
+     [
+      49.05,
+      55.07
+     ],
+     [
+      49.05,
+      55.07
+     ],
+     [
+      49.05,
+      55.07
+     ],
+     [
+      48.97,
+      54.87
+     ],
+     [
+      48.97,
+      54.87
+     ],
+     [
+      48.97,
+      54.87
+     ],
+     [
+      48.85,
+      54.83
+     ],
+     [
+      48.85,
+      54.83
+     ],
+     [
+      48.85,
+      54.83
+     ],
+     [
+      48.59,
+      54.85
+     ],
+     [
+      48.59,
+      54.85
+     ],
+     [
+      48.59,
+      54.85
+     ],
+     [
+      48.44,
+      54.94
+     ],
+     [
+      48.44,
+      54.94
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "mordens",
+   "erzya",
+   "moksha",
+   "shoksha",
+   "teryukhans",
+   "karatai"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-shkai",
+   "name": "Shkai",
+   "forms": [
+    "Shkai",
+    "Shkabavas",
+    "Otsyu Shkai",
+    "Vyarde Shkai"
+   ],
+   "line": "The high god of the Moksha, whose name once meant the sky and its time.",
+   "text": "Shkai is the god above all others in Moksha prayer. He is called Otsyu Shkai, 'great god', and Vyarde Shkai, 'god on high', and Shkabavas joins his name to the old word pavas, 'god' and 'good fortune'. He made the world and set its order, and he is the first to be named at every sacrifice: 'Great Shkai, feeder, look on us.' The Moksha pray to him facing the sunrise, and the same word is used for the sky and for a span of time, so that the sunrise is 'Shkai rising'. He is far off, and he does not send sickness. A white animal, bread, honey drink and beer are his.",
+   "links": [
+    "fz-sky",
+    "hq-nishke",
+    "hq-creation"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-nishke",
+   "name": "Nishke",
+   "forms": [
+    "Nishke",
+    "Nishke-pas",
+    "Ineshkipaz",
+    "Vere-pas"
+   ],
+   "line": "The high god of the Erzya, lord of the bright house in the sky.",
+   "text": "The Erzya call the high god Nishke or Nishke-pas. The name is held to be a worn form of Ine Shki-pas, 'the great creator god'. He is also Vere-pas, 'the god above'. The songs give him a household like a rich farmer's: a wife, Nishke-ava, daughters Kastargo and Vezorgo for whom the young thunder gods come courting, and a house with seven barns in the sky from which he gives out the lots of men. He has the keeping of bees, and the heaven is his bee yard. In the prayers he is asked for everything: 'Nishke-pas, great god, give us grain to the height of the fence, cattle to fill the yard, children to fill the bench.' Strahlenberg, early in the eighteenth century, wrote the name of the Erzya high god as Yumishipas, which joins the word known from Mari Yumo to shi-pas, 'sun god'. In one telling Nishke made heaven, earth, sun, moon and the world sea, and three great fish that hold up the earth.",
+   "links": [
+    "fz-sky",
+    "hq-shkai",
+    "hq-purgine",
+    "za-litova"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-chipaz",
+   "name": "Chipaz, the sun",
+   "forms": [
+    "Chi-pas (Erzya)",
+    "Shi-bavas (Moksha)"
+   ],
+   "line": "The sun, to whom the house turns its door and the plougher his first words.",
+   "text": "Chi is the sun and the day, and Chipaz is the sun as a god. The Erzya bowed to the east at rising, set the doors of their old houses to the east or south and killed sacrificial animals so that they looked at the sun. In many prayers Chipaz stands next after the high god, and in some he seems to be the same. An oath sworn 'before the sun' was binding. At a prayer for the crops red and yellow animals went to him, and a red cock in time of fire.",
+   "links": [
+    "hq-nishke",
+    "hq-kovava"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-kovava",
+   "name": "The moon",
+   "forms": [
+    "Kov-ava",
+    "Kov-pas"
+   ],
+   "line": "The moon as a mother, greeted when she is new.",
+   "text": "The new moon was greeted with a bow and a short prayer: 'Moon, mother, be new for health, as you are whole, make me whole.' Sickness was shown to her so that it should wane with her. In the songs the sun and the moon are sister and brother, or mother and daughter, and the girl who is taken up to the sky is seen in the moon with her yoke and pails.",
+   "links": [
+    "hq-chipaz"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-purgine",
+   "name": "Purgine, the thunder",
+   "forms": [
+    "Purgine-pas (Erzya)",
+    "Atyam (Moksha)"
+   ],
+   "line": "The thunder god who drives over the sky and takes a village girl to wife.",
+   "text": "Purgine-pas is the thunder of the Erzya. His name is the Baltic Perkūnas, borrowed long ago, and it is the common Erzya word for thunder. He drives a chariot with three fiery horses whose wheels strike sparks, and he is deaf and lame in some songs, born of an earthly mother. He chases the evil ones with his arrows, and a tree struck by lightning is his. The Moksha call the thunder Atyam, 'grandfather', and the rainbow is Atyamyonks, 'grandfather's bow'. In a dry summer the village prayed to him at a spring and the women poured water on one another. The best known of all Mordvin songs tells how his son, or he himself, takes the girl Litova up to the sky.",
+   "links": [
+    "za-litova",
+    "sl-perun",
+    "hz-kudyrcho"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-mastorava",
+   "name": "Mastorava, the earth",
+   "forms": [
+    "Mastor-ava",
+    "Moda-ava",
+    "Mastor-pas"
+   ],
+   "line": "The mother of the land, who feeds the people and takes them back.",
+   "text": "Mastor is the land and the country, moda the soil. Mastorava holds up the grain and the people. She is named beside the high god in the prayers for the crops: 'Mastorava, mother, what we sow, bring up.' Black animals were given to her and their blood let into a pit in the ground, and beer was poured on the earth for her before anyone drank. A person who fell on the ground and took hurt asked her pardon at the spot with a little bread and a coin. To her the dead return, and an oath taken with a lump of earth on the head or in the mouth called her to witness.",
+   "links": [
+    "fz-mothers",
+    "hq-norovava"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-norovava",
+   "name": "Norovava, mother of the field",
+   "forms": [
+    "Norov-ava (Erzya)",
+    "Paksya-ava (Moksha)",
+    "Paksya-azorava"
+   ],
+   "line": "The keeper of the standing corn, seen at noon in the rye.",
+   "text": "Norovava among the Erzya and Paksyava among the Moksha is the mother of the tilled field. She walks in the rye at noon when it is in flower, and no one may work or whistle there then. At the first ploughing bread and an egg were buried in the furrow for her. At reaping the last handful was left standing, tied and bent to the ground with bread and salt beside it, 'for Norovava, that she may bring it up again next year'. She punishes the theft of sheaves with a cramp in the hands.",
+   "links": [
+    "hq-mastorava",
+    "hq-keret-ozks"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-vedyava",
+   "name": "Vedyava, mother of water",
+   "forms": [
+    "Ved-ava",
+    "Ved-azorava"
+   ],
+   "line": "The mistress of every water, who gives children and takes the drowned.",
+   "text": "Vedyava lives in rivers, springs and wells. She is seen as a woman with long fair hair which she combs on the bank, sometimes naked, sometimes with a fish's tail. She sends rain and she gives children. A bride was led to the water on the morning after the wedding to be shown to her and to throw in a coin or a ring, and a wife who did not conceive went there at night with millet, hops and a hen. She also drowns people and sends a sickness of the eyes and skin to those who foul the water. For that sickness a healer took bread and salt to the spot and asked her pardon. There is a Ved-atya too, an old man of the water, but he is seldom called.",
+   "links": [
+    "fz-mothers",
+    "hz-vud-ava",
+    "jf-vumurt"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-viryava",
+   "name": "Viryava, mother of the forest",
+   "forms": [
+    "Vir-ava",
+    "Vir-azorava"
+   ],
+   "line": "The tall woman of the woods, with breasts thrown over her shoulders, who leads people astray.",
+   "text": "Viryava owns the forest and its beasts. She is as tall as the trees among trees and as short as the grass in grass. Her legs are like logs, her hair hangs loose and her long breasts are slung over her shoulders. She comes to the hunters' fire to warm her hands. She laughs, and whoever laughs back is tickled to death, so the tales tell of the man who escaped her by walking backward or by turning his clothes inside out. Hunters, bee men and those who gather berries ask her leave and leave bread on a stump. In the songs she is also a kind foster mother who finds lost children.",
+   "links": [
+    "fz-mothers",
+    "hz-ovda",
+    "jf-nyulesmurt"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-varmava",
+   "name": "Varmava, mother of the wind",
+   "forms": [
+    "Varma-ava"
+   ],
+   "line": "The wind, who carries sickness and carries it away.",
+   "text": "Varmava is the wind as a woman. She is asked at winnowing to blow evenly, and in drought not to scorch the corn. Sickness that comes without cause is 'from the wind', and the healer speaks to her: 'Varmava, mother, as you brought it, take it.' She is thought the kindest listener of all the mothers, since she goes everywhere and can bear a word to any other god.",
+   "links": [
+    "fz-mothers"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-tolava",
+   "name": "Tolava, mother of fire",
+   "forms": [
+    "Tol-ava"
+   ],
+   "line": "The fire of the hearth, fed and never insulted.",
+   "text": "Tolava lives in the hearth. No one may spit in the fire, poke it with a knife or leave it without a crumb at a feast. Fat and beer are thrown in for her with the words, 'Tolava, eat, drink, do not go out of your place.' When a village burned, the women walked round the fire with icons, eggs and milk and prayed to her to stay within bounds. New fire for a time of plague was made by rubbing wood.",
+   "links": [
+    "fz-mothers",
+    "hz-tul-ava"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-yurtava",
+   "name": "Yurtava, mother of the homestead",
+   "forms": [
+    "Yurt-ava (Erzya)",
+    "Kud-ava",
+    "Kud-azorava (Moksha)"
+   ],
+   "line": "The spirit of the house site, who lives under the hearth and is fed at the door post.",
+   "text": "Yurt is the place where a house stands, kud the house itself. Yurtava or Kudava lives beneath the floor by the stove, or in the main post. She keeps the family in health and warns of death by weeping at night. When a new house was built, a hen's head or a coin went under the first corner for her, and when the family moved they called her to come with them and carried coals from the old hearth. At the autumn prayer of the house, the mistress of the family set porridge and a cup at the hearth and asked her: 'Yurtava, keeper, do not be angry at our noise, keep our children.' A bride was presented to her on entering the house and asked her to love her.",
+   "links": [
+    "hq-kardaz-syarko",
+    "hq-wedding"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-kardaz-syarko",
+   "name": "Kardaz-syarko, keeper of the yard",
+   "forms": [
+    "Kardaz-syarko",
+    "Kardo-syarko",
+    "Kaldaz-ava"
+   ],
+   "line": "The lord of the yard, who lives under a stone in its middle.",
+   "text": "In the middle of an Erzya yard there was a small pit covered with a flat stone, the kardo-syarko. Under it lived the keeper of the yard and of the cattle. At every household sacrifice some of the blood was let run under the stone, and beer and a piece of the liver were put there. When cattle were bought, the hair of the new beast was laid under it so that the keeper would know it. The Moksha speak of Kaldaz-ava, mother of the cattle pen, who is asked that the animals come home in the evening 'by one road, in one herd'.",
+   "links": [
+    "hq-yurtava"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-neshkeperava",
+   "name": "The mother of the bee yard",
+   "forms": [
+    "Neshke-pas",
+    "Neshkeper-ava",
+    "Perne-azor-ava"
+   ],
+   "line": "The keeper of the hives in a country where honey was wealth.",
+   "text": "The Mordvins kept bees in hollow trees and later in log hives, and paid their oldest dues in honey and wax. The bee yard had its own keeper, Neshkeper-ava or Neshke-pas, also called Perne-azor-ava, 'mistress of the yard'. She has the first taste of the honey. The bee man prayed to her when the hives were set out in spring and when the honey was cut. He prayed bare headed, with bread, honey and an egg laid on the ground, and no stranger might come in. Honey drink, pure, was the sacred drink of every Mordvin prayer, and the first cup was poured out for the gods.",
+   "links": [
+    "hq-nishke"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-bannava",
+   "name": "The mother of the bath house",
+   "forms": [
+    "Banya-ava",
+    "Banya-azorava"
+   ],
+   "line": "The mistress of the steam bath, who is left water and a birch whisk.",
+   "text": "The bath house stood apart at the edge of the yard, and was a place for births, healing and divination. Its mistress let people wash in three turns, and the fourth was hers and her children's. Those who went late were found scalded or smothered. After washing one left a little water, a bit of soap and the whisk, and said, 'Banya-ava, wash after us.' A woman who had given birth there thanked her with bread and salt.",
+   "links": [
+    "hq-yurtava"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-keremet",
+   "name": "The keremet of the Mordvins",
+   "forms": [
+    "keremet",
+    "keremet-pas"
+   ],
+   "line": "The fenced prayer place, and the lord who is given the dark animal there.",
+   "text": "Among the Mordvins keremet first of all meant the place of public prayer, a fenced plot in the forest with a gate on each of three sides, an old oak or lime within and a spring near by. People came in by the south gate, the animals by the east and the water by the north. In the prayers Keremet-pas or Keremet-syarko is also a god, named beside the keeper of the forest and given a black bull or a dark foal. Erzya and Moksha also call him soltan, 'sultan', perhaps from the honour paid to local heroes, as the eastern Mari have their Sultan. The Mordvin telling of the creation makes the adversary Shaitan and not Keremet, and the place seems older here than the person. After the baptisms the fenced groves were cut down, and prayers moved to springs, to the fields and to the big tree left standing at the village end.",
+   "links": [
+    "fz-keremet",
+    "yc-keremet",
+    "hq-ozks",
+    "jd-sultan"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-shaitan",
+   "name": "Shaitan, the one who spoils",
+   "forms": [
+    "Shaitan",
+    "Idemevs (Erzya)"
+   ],
+   "line": "The helper who wanted to be master, and put sickness, hills and bad weather into the world.",
+   "text": "In the Mordvin stories of the beginning the adversary is called by the Arabic name Shaitan, and the Erzya also say Idemevs, 'the cursed one'. He came from the spittle of the high god, floating on the first water, and was made his helper. Sent to fetch sand for the earth, he hid some in his mouth. When God made the body of man he spat on it, and so there is sickness. When God made useful beasts he made harmful ones. He is not prayed to. The thunder hunts him, and he hides under trees and stones, which is why they are struck.",
+   "links": [
+    "hq-creation",
+    "fz-diver"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-alganzhei",
+   "name": "The spirits of sickness",
+   "forms": [
+    "alganzhei",
+    "alganzhat"
+   ],
+   "line": "A swarm of small evil ones who creep into people and are bought off at the crossroads.",
+   "text": "Sickness without a known cause was laid to the alganzhei, small beings who live in damp places, under the bath house floor and in ravines, and who fasten on a person who stumbles, is frightened or curses there. The healer, most often an old woman, found the place by pouring wax or dropping embers in water. She then went to it at dawn with bread, salt and a few coins, bowed to the four sides and asked pardon in the sick one's name: 'If he fell here, if he was frightened here, forgive him, let him go.' The offering was left on the ground.",
+   "links": [
+    "hq-vedyava"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "1867",
+   "sources": [
+    "melnikov"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Devyatkina 1998"
+   ],
+   "id": "hq-ange-patyai",
+   "name": "Ange-Patyai",
+   "forms": [
+    "Ange-Patyai",
+    "Angepatyai"
+   ],
+   "line": "The mother of the gods in Melnikov's account, who spins on a silver distaff and sends children.",
+   "text": "Pavel Melnikov described a great goddess of the Erzya named Ange-Patyai, mother of the gods and source of all life. She is young and fair in her house in the sky, from which she scatters the seeds of living things, and an old woman of great strength when she comes down to earth to help women in childbed. She spins on a silver distaff with a golden spindle, and children, lambs and chicks are in her keeping. Feasts for her were kept by the women and girls at Christmas and at the spring ploughing. The name means something like 'elder sister, mother'.",
+   "contested": "Later collectors did not find a goddess of this name among the Erzya. Uno Harva and others held that Melnikov, who also wrote novels, built her from scattered words of prayers and gave the Mordvin gods a tidier family than the people did. Some of the customs he sets under her name, such as the Christmas feasts of women and girls, are confirmed by others. The entry gives his account as he printed it.",
+   "links": [
+    "hq-babanj-kasha",
+    "hq-roshtuvan"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "milkovich"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998"
+   ],
+   "id": "hq-ozks",
+   "name": "The ozks, the village prayer",
+   "forms": [
+    "ozks",
+    "velen ozks",
+    "oznomat"
+   ],
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.24,
+    "lon": 45.18,
+    "exact": false
+   },
+   "when": "at ploughing, before haymaking, after harvest and in time of need",
+   "line": "The whole village prays and eats together on the grass, led by its chosen elders.",
+   "text": "Ozks means prayer, and velen ozks is the prayer of the village. Several were held each year: before ploughing, when the corn was in ear, before haymaking, after harvest, and in drought or cattle plague. Money and grain were gathered from every house, beer and honey drink were brewed in common, and a bull, a horse or sheep were bought. On the day the people went out in clean white linen to the prayer place by a spring or under an old tree. The elders chosen to lead, the ozatya or inyatya, saw to the killing and the cooking and spoke the prayers with their faces to the east while all knelt. Each family then sat by its own cloth, and the meat, the broth and the porridge were shared out to every soul, with shares sent home for those who could not come. The hide was sold for next year's animal. Big prayers of several villages together were held in the eighteenth century.",
+   "links": [
+    "fz-grove-prayer",
+    "hq-keremet",
+    "yc-molyan",
+    "za-keren-shochkon"
+   ],
+   "short": "The ozks"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "milkovich"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998"
+   ],
+   "id": "hq-keret-ozks",
+   "name": "The prayer of the plough",
+   "forms": [
+    "keret ozks",
+    "soka ozks"
+   ],
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.27,
+    "lon": 44.38,
+    "exact": false
+   },
+   "when": "in spring before the first furrow",
+   "line": "Before anyone ploughs, the village eats together in the field and buries an egg.",
+   "text": "When the earth was ready, an elder was chosen to make the first furrow for all. The village gathered at the field edge with bread, eggs and a pot of porridge. They prayed to the high god, to the mother of the earth and the mother of the field for 'a root like a hoof and an ear like a fist', rolled eggs over the ground, and buried one with a piece of bread in the first furrow. Until this was done no household might plough for itself. A second prayer, when the rye was in ear, asked for rain without hail.",
+   "links": [
+    "hq-norovava",
+    "hq-mastorava"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "milkovich"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998"
+   ],
+   "id": "hq-babanj-kasha",
+   "name": "The old women's porridge",
+   "forms": [
+    "baban kasha",
+    "avan ozks"
+   ],
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.46,
+    "lon": 44.14,
+    "exact": false
+   },
+   "when": "in spring, and at the feast of the Protection in autumn",
+   "line": "A prayer by women alone, for children, at which the midwife is honoured.",
+   "text": "Baban kasha, 'the old women's porridge', was kept by the married women with no man present. Each brought millet, butter, eggs and a hen. They cooked a great pot of porridge at a spring or in the house of a widow, and the eldest prayed for the health of children and for easy births, lifting the pot three times toward the sun. The midwives of the village sat in the place of honour and were given cloth and money by the mothers of the children they had brought into the world. Then the women ate, drank beer and sang, and anything left was thrown to the birds.",
+   "links": [
+    "hq-ange-patyai",
+    "hq-yurtava"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "milkovich"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998"
+   ],
+   "id": "hq-roshtuvan",
+   "name": "The Christmas house",
+   "forms": [
+    "roshtuvan kudo"
+   ],
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.48,
+    "lon": 44.97,
+    "exact": false
+   },
+   "when": "from Christmas for two weeks",
+   "line": "The young people hire a house for the winter feast, where songs are sung for the grain and a bear is led in.",
+   "text": "For the two weeks after Christmas the young people of an Erzya village rented a house from a widow, the roshtuvan kudo, and brought wood, light and food to it by turns. There they sang, played and danced every evening under the eye of an old woman who was mistress of the house. Bands of children went round the yards singing the kalyada songs that wish grain, cattle and sons, and were given small cakes baked in the shape of animals. On the last nights maskers came in: an old man and woman, a horse, and above all a bear in a fur coat turned inside out, who rolled on the floor and whose touch brought children to the house. The last evening ended with a prayer led by the old woman for the harvest of the coming year.",
+   "links": [
+    "hq-ange-patyai"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "milkovich"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998"
+   ],
+   "id": "hq-spring-farewell",
+   "name": "Seeing off the spring",
+   "forms": [
+    "tundon ilyaftoma"
+   ],
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.38,
+    "lon": 44.28,
+    "exact": false
+   },
+   "when": "at Trinity and the week after",
+   "line": "A girl dressed in birch leaves is led through the village and the summer is welcomed.",
+   "text": "At Trinity the girls went to the forest, plaited wreaths and dressed one of their number, or a young birch, from head to foot in green boughs and ribbons. She was 'the spring'. They led her from house to house with songs, and each household gave eggs, butter and flour and poured water over her for rain. In the evening the girls ate what they had gathered on a hill outside the village, stripped the boughs and threw them with their wreaths into the river, watching whose sank.",
+   "links": [
+    "hq-vedyava"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Evsevyev 1966"
+   ],
+   "id": "hq-dead-feast",
+   "name": "The dead one comes home on the fortieth day",
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.68,
+    "lon": 44.9,
+    "exact": false
+   },
+   "line": "A living stand-in wears the dead man's clothes, eats at his table and is walked back to the grave.",
+   "text": "On the fortieth day after a death the family brewed and baked as for a wedding. One of the kin who was like the dead in age and build put on his clothes. The family went to the grave, called him by name, and led the stand-in home as the dead man himself, holding him under the arms. He was set in the corner of honour, fed from every dish and asked how the elders did in the other world and what he had seen there. He answered, gave advice about the farm and blessed the children. At dusk all walked him back to the graveyard with loud weeping, set him on the grave for a moment and left food there. After this the dead man was one of the elders of the kin, the atyat, who are named in every house prayer.",
+   "links": [
+    "fz-dead-at-table",
+    "hq-ancestors",
+    "kc-kalmazorava"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Evsevyev 1966"
+   ],
+   "id": "hq-ancestors",
+   "name": "The beer of the elders",
+   "forms": [
+    "atyan poza",
+    "pokshtyat-babat"
+   ],
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.79,
+    "lon": 44.39,
+    "exact": false
+   },
+   "when": "at Easter, in the week after Easter, and at the autumn feast of the kin",
+   "line": "The whole kin brews together and drinks with its dead.",
+   "text": "The elders of the kin, pokshtyat and babat, 'grandfathers and grandmothers', were honoured together several times a year. The households of one descent brewed beer in common, and the oldest man prayed at the table before the lighted candle of the kin: 'Grandfathers, grandmothers, come, sit, eat with us. Keep our cattle, keep our children, do not send us dreams.' A cup and a piece of every dish stood on the window sill for them. Afterward the family went to the graves, spread the food on a cloth, ate there and poured beer on the earth.",
+   "links": [
+    "hq-dead-feast",
+    "za-shtatol"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Evsevyev 1966"
+   ],
+   "id": "hq-wedding",
+   "name": "The bride shown to the gods of the house",
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.34,
+    "lon": 44.86,
+    "exact": false
+   },
+   "line": "A bride laments her way out of one house and is given into the keeping of another's spirits.",
+   "text": "A Mordvin wedding was a long drama of songs. For days before, the bride went round her kin lamenting, and on the last morning she bowed to the hearth and the door posts of her father's house and took leave of its keeper. At the bridegroom's house she was led round the hearth and presented to the mother of the house, and a new name was given her by which the husband's family would call her. Next morning the women took her to the spring. She threw in a coin and a ring of bread for the mother of water, drew her first pails and splashed those who stood by. Only then did she belong to the house.",
+   "links": [
+    "hq-yurtava",
+    "hq-vedyava"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mordvinfolk"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Mokshin 1998",
+    "Evsevyev 1966"
+   ],
+   "id": "hq-prayer-leaders",
+   "name": "Those who lead the prayer",
+   "forms": [
+    "ozatya",
+    "inyatya",
+    "vozatya",
+    "ozava"
+   ],
+   "place": {
+    "name": "The Mordvin land; told of the whole people",
+    "lat": 54.64,
+    "lon": 44.81,
+    "exact": false
+   },
+   "line": "No priests, but elders chosen for a day or a year to stand before the gods.",
+   "text": "The Mordvins had no priestly order. For each village prayer the assembly named men, and for the women's prayers women, who were to serve. The chief was the ozatya or inyatya, 'the prayer elder', an old man of good life who knew the long prayers by heart. Under him were helpers who gathered the offerings from house to house, bought the animal, kept the knives and ladles of the prayer place, brewed the beer and shared out the meat. Melnikov gives the Teryukhan names of a dozen such offices. A healer or seer, the sodytsya, 'the one who knows', was a different person, called in for sickness and for finding what was lost.",
+   "links": [
+    "hq-ozks",
+    "yc-collectors",
+    "yc-molyan"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "melnikov"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Devyatkina 1998",
+    "Maskaev 1964"
+   ],
+   "id": "hq-creation",
+   "name": "The making of the world and of man",
+   "kind": "cosmos",
+   "line": "God floats on a stone over the water, spits, and has a companion and a rival.",
+   "text": "In the beginning there was only water, and the high god floated on it on a stone, thinking how to make the world. He spat, and the spittle grew into a hill. He struck it with his staff and Shaitan came out and asked to be his brother. 'Be my helper,' said God, and sent him down for sand. Twice the water washed the sand from his hands, because he would not take it in God's name. The third time he brought it but hid some in his cheek. The earth grew from the sand God scattered, and the hidden part swelled in Shaitan's mouth until he spat it out as mountains. God made the body of man from clay and went to fetch a soul, leaving a dog on guard. Shaitan sent such cold that the dog, which then had no fur, took a coat from him and let him near, and he spat on the body. God turned it inside out, so that the sickness is within. The sorcerers of 1071 told Yan a story of the same kind.",
+   "links": [
+    "fz-diver",
+    "yb-creation",
+    "hq-shaitan"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "melnikov"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Devyatkina 1998",
+    "Maskaev 1964"
+   ],
+   "id": "hq-tyushtya",
+   "name": "Tyushtya, the chosen king",
+   "forms": [
+    "Tyushtya",
+    "Tyushtyan"
+   ],
+   "kind": "tale",
+   "line": "A ploughman made king by a sign, who led his people over the water and left his horn behind.",
+   "text": "When the Mordvins had grown many and quarrelled, the old men sought a ruler. They found Tyushtya ploughing. He would not come: 'When this stick I drive the oxen with puts out leaves, I will be your king.' He stuck it in the ground, went to the end of the furrow, and when he turned it was a green apple tree. He ruled well and in his time the bread grew by itself. When a stronger enemy came, he led the people to the sea, struck it with his staff or threw his kerchief over it, and they crossed dry. Those who stayed behind are the Mordvins of today. Before he went he left a horn, or he lives still under a hill, and when the worst need comes the horn will sound and he will return. The songs of the Erzya and the Moksha both know him.",
+   "links": [
+    "za-tyushtya"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "melnikov"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Devyatkina 1998",
+    "Maskaev 1964"
+   ],
+   "id": "hq-great-tree",
+   "name": "The great birch",
+   "forms": [
+    "Ine chuvto",
+    "Kelu"
+   ],
+   "kind": "cosmos",
+   "line": "A tree at the middle of the earth with roots round the world and a bee swarm in its top.",
+   "text": "Many songs begin: 'In a great field stands a great birch', or an oak, or an apple tree. 'Its roots go round all the earth, its branches cover all the sky. Its leaves are as broad as a hand, its buds as long as a whip.' A spring rises at its foot, a bee swarm hangs in its crown, and in the song something is then seen from it, the gods at their meeting, or the lots of men being shared. The birch was the cleanest of trees to the Mordvins. Prayers were held under one, the sick were brushed with its branches, and a birch stood for the bride at the girls' feast of spring.",
+   "links": [
+    "hq-nishke",
+    "hq-spring-farewell"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "melnikov"
+   ],
+   "scholarship": [
+    "Harva 1952",
+    "Devyatkina 1998",
+    "Maskaev 1964"
+   ],
+   "id": "hq-other-world",
+   "name": "That world",
+   "forms": [
+    "tona chi",
+    "tona shi"
+   ],
+   "kind": "otherworld",
+   "line": "The dead live as on earth, in villages by kin, under the same sun.",
+   "text": "The Mordvins called the land of the dead tona chi, 'that day' or 'that sun'. It lies under the earth, or beyond a river crossed by a narrow bridge. The dead live there by kin in villages, plough, keep bees and marry, and what was put in the grave and given at the feasts is their store. So the dead were buried with a knife, a pipe, bast shoes for the road and a little money to buy a place, and a girl who died unmarried was given her wedding clothes. The grave was 'the house', with a small window cut in the lid of the coffin. The graveyard has a keeper, the first person buried in it, who is asked to open the gates to the newcomer.",
+   "links": [
+    "hq-dead-feast",
+    "kc-kalmazorava"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "mordvinfolk"
+   ],
+   "scholarship": [
+    "Devyatkina 1998",
+    "Mokshin 1998"
+   ],
+   "id": "hq-chopacha",
+   "name": "The soul, chopacha",
+   "forms": [
+    "chopacha (Erzya)",
+    "shopacha (Moksha)"
+   ],
+   "kind": "otherworld",
+   "line": "The soul that goes on after death, often in the shape of a bird.",
+   "text": "The Erzya call the soul that outlives the body chopacha, the Moksha shopacha. It leaves at death and is often seen as a bird or a butterfly, and for forty days it visits the house, where a towel is hung at the window for it and water set out. At the feasts of the dead it comes home with the forebears.",
+   "links": [
+    "hq-dead-feast"
+   ]
+  }
+ ]
+}

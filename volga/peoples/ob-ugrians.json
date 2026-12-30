@@ -1,0 +1,546 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "ob-ugrians",
+  "order": 48,
+  "name": "Ugrians of the Urals and the Ob",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Ugric",
+  "centre": {
+   "lat": 61.5,
+   "lon": 65.0
+  },
+  "years": [
+   -300,
+   1950
+  ],
+  "forms": [
+   "Ob-Ugrians",
+   "Yugra (Old Russian)",
+   "Voguls and Ostyaks (older names of the Mansi and Khanty)"
+  ],
+  "span": "From the sanctuary of Ust-Poluy, about 300 BCE, and the first notices of the Yugra about the year 1000, to the bear feasts and sacrifices recorded up to 1950",
+  "lands": "Both slopes of the northern Urals and the basin of the Ob with the Irtysh, from the Pechora to the Vakh.",
+  "summary": "The Mansi and the Khanty are hunters, fishers and reindeer keepers of the forest east of the Urals, and the nearest kin in speech to the Hungarians. To the Russians of Novgorod they were the Yugra, a people rich in furs behind the mountains. They had princes who fought in mail from wooden forts, and their religion kept this heroic cast. Each river has its lord, a champion of old who now sits as an image of wood and cloth in a storehouse on posts, dressed in coats and hung with silver. Above them is a family of great gods: the father in the sky, the mother who gives souls, and their youngest son, the rider who watches the world. When a bear is killed it is welcomed as a guest from the sky with nights of songs and plays. Missionaries burnt the images after 1712, and the people made them again. This page tells what Mansi and Khanty share. Each has a page of its own, and so has each of their divisions.",
+  "witnesses": [
+   "Primary Chronicle under 1096.",
+   "Russian and Siberian chronicles.",
+   "Novitsky, 1715.",
+   "Castrén and Reguly, 1840s.",
+   "Gondatti, 1888.",
+   "Munkácsi, Karjalainen and Kannisto, 1888-1906.",
+   "Chernetsov, 1925-1960."
+  ],
+  "timeline": [
+   {
+    "when": "1096",
+    "year": 1096,
+    "text": "A Novgorod man tells the chronicler of the Yugra."
+   },
+   {
+    "when": "1483",
+    "year": 1483,
+    "text": "Moscow's army crosses the Urals to the Ob."
+   },
+   {
+    "when": "1582-1583",
+    "year": 1582,
+    "text": "Yermak's men come to the Irtysh, and in spring 1583 to the Ob."
+   },
+   {
+    "when": "1593",
+    "year": 1593,
+    "text": "Pelym and Berezov are founded."
+   },
+   {
+    "when": "1712-1726",
+    "year": 1715,
+    "text": "Filofey Leshchinsky burns the idols and baptises along the rivers."
+   },
+   {
+    "when": "1888",
+    "year": 1888,
+    "text": "Gondatti describes the bear feast."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "covers": [
+   "magna-hungaria",
+   "yugra",
+   "mansi",
+   "khanty"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "goldenbaba",
+    "simon",
+    "siberianchron"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Bakhrushin 1935",
+    "Baulo 2004"
+   ],
+   "id": "jj-golden-woman",
+   "name": "The Golden Woman",
+   "forms": [
+    "Zlata Baba",
+    "Zolotaya Baba",
+    "Sorni-Nay",
+    "Sorni-Ekva"
+   ],
+   "line": "An image of gold, or a goddess called golden, sought by travellers for four hundred years.",
+   "text": "The Russian chronicle, noting the death of Stephen of Perm in 1396, says that he lived among heathens 'who pray to idols, to fire and water and to the Golden Woman'. From 1517 Western writers placed her beyond the Urals. Matthias of Miechów set her 'beyond the land called Viatka, on the way into Scythia'. Herberstein, who never went there, put her on his map near the mouth of the Ob: an old woman holding a child in her lap, with a second child beside, 'her grandson', and trumpets set up near her that sound of themselves. Yermak's Cossacks heard of her at Belogorye in the spring of 1583, which the chronicle counts as 1582: 'a great goddess, naked, with her son, sitting on a throne', to whom the people brought gifts, and who was hidden away at their coming. No outsider ever saw her. Among the Mansi and Khanty the title Sorni, 'golden', belongs to the great gods, and above all to the mother who gives children, Kaltash. Her images were of wood or cast metal, laid in furs within a chest. The Golden Woman of the reports is she, seen from far off.",
+   "links": [
+    "jl-kaltash",
+    "kn-belogorye",
+    "ko-voipel",
+    "km-goddess"
+   ],
+   "contested": "Whether there was ever an image of solid gold is not known. Some have thought of a statue brought from the south, as Persian silver was. The Ob-Ugrian tradition itself needs no such object, since 'golden' is how the gods are named."
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "novitsky",
+    "gondatti",
+    "munkacsi",
+    "karjalainen",
+    "kannisto",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Bakhrushin 1935",
+    "Baulo 2004"
+   ],
+   "id": "jj-lords",
+   "name": "The lords of the rivers",
+   "forms": [
+    "otyr, oyka, ekva (Mansi)",
+    "iki, imi, urt (Khanty)"
+   ],
+   "line": "Every river and village has its Old Man or Old Woman, a champion of the first days who now guards it.",
+   "text": "The gods met most often by the Mansi and Khanty are local. Each river, and each village on it, has a guardian called simply 'the Old Man' or 'the Old Woman' of that place: the Old Man of the middle Sosva, the Old Woman of the Kazym, the Old Man of the Yugan. They are the heroes of the songs, princes who fought in mail in the time when the earth was young and at the end 'turned to stone', that is, became spirits. Many are counted as children or grandchildren of the sky god, sent down to hold a piece of the world. Each has an image in a storehouse in the forest, a keeper from one family, an animal form that the people of the place may not harm, and a road by which he visits his kin at the feasts. The people of a river are his people, and he is asked for fish, game and health as a kinsman in a high place.",
+   "links": [
+    "jj-idols",
+    "jj-songs",
+    "jl-numi-torum",
+    "kh-torum"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "gondatti",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Chernetsov 1965",
+    "Schmidt 1989",
+    "Sokolova 2009"
+   ],
+   "id": "jj-bear-feast",
+   "name": "The bear feast",
+   "forms": [
+    "uy yikv, 'the beast's dance' (Mansi)",
+    "pupi-khot, 'the bear's house' (Khanty)"
+   ],
+   "place": {
+    "name": "The Ob-Ugrian land; told of the whole people",
+    "lat": 61.89,
+    "lon": 64.79,
+    "exact": false
+   },
+   "when": "whenever a bear is killed, and at midwinter in a cycle of seven years at certain holy villages",
+   "line": "The slain bear sits as a guest at the head of the house while songs, dances and masked plays are given in its honour.",
+   "text": "The bear is the child of the sky god, let down to earth in a cradle on a chain, and it understands human speech. When hunters kill one they do not say so. They 'bring down the guest', undo its 'coat' along the 'buttons', and carry the head and hide home with shouts that tell the village, where everyone is splashed with water or snow. The head is laid on its paws in the holy corner, with silver over the eyes and rings on the claws, and food and drink are set before it. For five nights if it is a he-bear, four for a she-bear, the house is full. First come the bear songs, sung by men in threes with linked fingers: how the bear was born in the sky, longed for the earth, was warned by its father and broke his rules. Then dances, and scores of short plays by men in birch-bark masks with long noses, who mock everyone, the hunters and the strangers and the spirits. On the last night the gods themselves come in, each danced by a man in the god's own robes, ending with the great mother. The skull is taken to the forest. At Vezhakary on the Ob, and a few other villages, such plays were held every winter for seven years and then not for seven.",
+   "links": [
+    "kn-vezhakary",
+    "jj-moieties",
+    "ko-bear-oath",
+    "pq-animal-style"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "novitsky",
+    "karjalainen",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev and Sagalaev 1986",
+    "Sokolova 2009"
+   ],
+   "id": "jj-idols",
+   "name": "Images and storehouses",
+   "forms": [
+    "pupyg (Mansi)",
+    "lungkh, tonkh (Khanty)",
+    "ura-sumyakh, 'storehouse on posts'"
+   ],
+   "place": {
+    "name": "The Ob-Ugrian land; told of the whole people",
+    "lat": 61.54,
+    "lon": 64.69,
+    "exact": false
+   },
+   "line": "A wooden figure wrapped in many coats, kept in a small house on stilts deep in the forest.",
+   "text": "The image of a guardian is most often a post or a bundle with a face of wood, metal or cloth. Each year, and at each vow, a new coat, kerchief or piece of cloth is put on it, with coins sewn in, so that an old image is a great bale of gifts. Arrows, sabres, silver dishes and furs lie about it. It lives in a windowless storehouse raised on two or four posts, in the forest away from the village, by a larch or cedar hung with cloths and the skulls of sacrificed animals. Only men go there, led by the keeper. Smaller images of the house spirits are kept in a chest in the holy corner at home, or on the sacred sledge of the reindeer keepers. Novitsky saw such images burnt by the hundred from 1712. Some keepers gave up a copy and hid the old one.",
+   "links": [
+    "jj-lords",
+    "pu-idols",
+    "pq-silver"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "novitsky",
+    "karjalainen",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev and Sagalaev 1986",
+    "Sokolova 2009"
+   ],
+   "id": "jj-sacrifice",
+   "name": "Blood and steam: the two offerings",
+   "forms": [
+    "yir, pory (both peoples)"
+   ],
+   "place": {
+    "name": "The Ob-Ugrian land; told of the whole people",
+    "lat": 61.68,
+    "lon": 65.11,
+    "exact": false
+   },
+   "line": "An animal turned sunwise and given with shouts, or a steaming dish set out with a bow.",
+   "text": "There are two ways of giving. Pory is the bloodless offering: cooked food, bread, tea or vodka set before the image or on the ground while the steam rises, for the gods eat the steam. The people bow, turning sunwise, and after a little while eat the food themselves. Yir is the blood offering, of a reindeer or, for the highest gods, a horse. The animal is tied to the holy tree, a cloth is laid on its back, and the men stand in a row facing the tree. The keeper speaks the prayer and all shout together, seven times, to call the god. The animal is stunned and stabbed in the heart so that it falls toward the tree. Blood is smeared on the image's mouth, the meat is boiled and eaten there, and the hide with head and hooves is hung in the tree. A white animal goes to the gods of the sky, a dark one to those below. The gift for the rider of the sky is a white horse, brought by peoples who otherwise keep no horses.",
+   "links": [
+    "jl-mir-susne-khum",
+    "jj-idols",
+    "fz-grove-prayer"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "novitsky",
+    "karjalainen",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev and Sagalaev 1986",
+    "Sokolova 2009"
+   ],
+   "id": "jj-shaman",
+   "name": "Those who drum and those who see",
+   "forms": [
+    "nyayt (Mansi)",
+    "chirta-ku, yol-ta-ku (Khanty)"
+   ],
+   "place": {
+    "name": "The Ob-Ugrian land; told of the whole people",
+    "lat": 61.66,
+    "lon": 65.51,
+    "exact": false
+   },
+   "line": "Men and women chosen by the spirits, who ask them in the dark what is wanted.",
+   "text": "The shamans of the Ob-Ugrians had less outward show than those of Siberia farther east. Many had no dress of their own, only a cap or a kerchief for the séance. The drum, round or oval with a handle inside, was 'the reindeer' or 'the boat' on which the helping spirits came. The seer sat in the dark house, warmed the drum, called, and questioned the spirits about a sickness or a loss. They answered through his mouth, saying which god asked for what. Others worked without a drum, with an axe or a sabre held upright, a zither, or the dried fly agaric, eaten to see and to sing through the night. The great images had their own keepers, who were not shamans. Novitsky wrote in 1715 that the sorcerer was bound, beat the drum and cried out until, as it seemed to those watching, a smoke came on him and he spoke.",
+   "links": [
+    "jj-idols",
+    "kq-seers"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "novitsky",
+    "karjalainen",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Gemuev and Sagalaev 1986",
+    "Sokolova 2009"
+   ],
+   "id": "jj-ittarma",
+   "name": "The house of the dead one's soul",
+   "forms": [
+    "ittarma (Mansi)",
+    "ittyrma, shongot (Khanty)"
+   ],
+   "place": {
+    "name": "The Ob-Ugrian land; told of the whole people",
+    "lat": 61.48,
+    "lon": 65.48,
+    "exact": false
+   },
+   "line": "A small doll in which one of the dead person's souls lives for four or five years, fed and put to bed.",
+   "text": "When a person dies, the family makes a small figure of wood or of the dead one's hair and clothing, dressed in tiny coats. In it lives the soul that stays near the home. It is kept on the dead person's sleeping place, set at table at meals, and laid down at night. A widow slept with her husband's beside her. This lasts four years for a woman and five for a man, the same numbers as their souls. Then the doll is taken to the grave house or burnt, or, if the dead was a person of weight, is put in a small storehouse of its own and joins the guardians of the kin. The grave itself is a low log house with a window, in which the dead is laid in a boat cut across.",
+   "links": [
+    "jj-souls",
+    "kh-lower-world"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Chernetsov 1959",
+    "Lukina 1990"
+   ],
+   "id": "jj-three-worlds",
+   "name": "The three worlds",
+   "forms": [
+    "Torum-ma, Yalpyng-ma, Khamal-ma"
+   ],
+   "kind": "cosmos",
+   "line": "A sky of seven floors, a holy middle earth hung between, and a dark land below and downstream.",
+   "text": "The world of the Ob-Ugrians has three parts. Above is the sky, with seven floors, where the father lives in a house of gold and silver and looks down through a hole. The middle earth is a round island that floats on the water and was steadied when the father threw down his belt with its heavy buttons, which lies as the Ural mountains. In one telling he did so because his sister, the Mother of the Lower World, asked him to make the earth firm. Below, and also far in the north where the Ob runs into the cold sea, is the land of the dead and of the lord of sickness. A river joins the three: it rises in the south, where the birds winter and the mother of life lives, and runs down to the north. Souls come from upstream and leave downstream, and the migrating birds carry them.",
+   "links": [
+    "jl-numi-torum",
+    "jl-kul-otyr",
+    "kh-lower-world",
+    "yd-river"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Chernetsov 1959",
+    "Lukina 1990"
+   ],
+   "id": "jj-creation",
+   "name": "The loon that brought up the earth",
+   "kind": "cosmos",
+   "line": "A loon and a grebe dive in turn, and the earth grows from a crumb in a beak.",
+   "text": "The father and mother of the sky let down a house on a chain onto the endless water, with an old man and woman in it, or the first pair lived on a tussock that turned in the wind. A red-throated loon, or an iron loon sent from the sky, dived three times and came up with blood on its breast and a crumb of earth in its beak. It wiped its beak on the tussock, and the earth began to grow, a day's journey more each day. The old man sent out a white raven to measure it. When the raven came back after three days black, having stopped to eat of a dead thing, the earth was grown. The earth rocked on the water until the father girded it with his belt. Then came trees, then the giants hewn of larch, who ran into the forest, and last people, shaped of clay or woven of willow and given breath by the mother.",
+   "links": [
+    "fz-diver",
+    "jl-menkv",
+    "jl-kaltash"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Chernetsov 1959",
+    "Lukina 1990"
+   ],
+   "id": "jj-elk-hunt",
+   "name": "The hunt across the sky",
+   "kind": "cosmos",
+   "line": "The Milky Way is the ski track of the man who chased the six-legged elk.",
+   "text": "When the world was new the elk had six legs and no hunter could overtake it. The sky father sent the Mos-man, or the youngest son of the gods, after it on skis. Other tellings name other hunters: a son of Torum among the Khanty, the Old Man Torstor, and among the Mansi Paster. He chased it across the whole sky from the Urals to the east, caught it, and cut off the hind pair of legs: 'Let people be able to kill you.' The elk can be seen in the stars of the Great Bear, with the hunter and his kettle near it. The two streaks of the Milky Way are the tracks of his skis.",
+   "links": [
+    "jl-mir-susne-khum",
+    "km-elk-people"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Chernetsov 1959",
+    "Lukina 1990"
+   ],
+   "id": "jj-moieties",
+   "name": "Por and Mos",
+   "kind": "tale",
+   "line": "Two halves of the people, the Bear's kin and the kin of the Mother, who marry each other and play different parts at the feasts.",
+   "text": "The northern Mansi and Khanty are divided into two halves, Por and Mos. A person belongs to the father's half and must marry into the other. The Por people come from the first bear, or from a woman who ate a plant sprung from a bear's blood, and their centre is Vezhakary on the Ob, where the bear plays were given. They are spoken of in the tales as raw-meat eaters, rough and strong. The Mos people come from the great mother Kaltash, whose forms are the goose, the hare and the butterfly, and their hero is the rider of the sky. In the songs the Mos-woman and the Por-woman live side by side, and the Mos-woman is always the wise one. At the bear feast each half has its own songs.",
+   "links": [
+    "jj-bear-feast",
+    "jl-kaltash",
+    "kn-vezhakary"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Chernetsov 1959",
+    "Lukina 1990"
+   ],
+   "id": "jj-souls",
+   "name": "The souls",
+   "forms": [
+    "is, lili (both peoples)"
+   ],
+   "kind": "otherworld",
+   "line": "A man has five souls and a woman four, each with its own road after death.",
+   "text": "The Ob-Ugrians hold that a person has several souls. One is the shadow, which goes with the body to the grave. One travels in sleep in the shape of a bird, a grouse, and lives outside the body, in the forest. To keep it, a bird was tattooed on the shoulder. If it does not come back, the person sickens. One goes down the river to the land of the dead and lives there a second life as long as the first, growing smaller, until it returns to earth as a beetle. One is the breath of the kin, which lives in the hair of the head and is born again in a child of the same family. The old women find out by lots whose soul a newborn has. Men have a fifth. Hence the numbers five and four in every rite.",
+   "links": [
+    "jj-ittarma",
+    "kh-lower-world"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "patkanov",
+    "munkacsi",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Patkanov 1897",
+    "Karjalainen 1921",
+    "Chernetsov 1959",
+    "Lukina 1990"
+   ],
+   "id": "jj-songs",
+   "name": "Songs of the champions",
+   "forms": [
+    "tarnyng eryg (Mansi)",
+    "tarnyng ar (Khanty)"
+   ],
+   "kind": "tale",
+   "line": "Princes in ringing mail, forts on the river bluffs, and wars for brides, sung in the first person.",
+   "text": "The heroic songs tell of the age of the princes. A hero grows up as an orphan in a fort of larch logs, puts on his father's coat of mail, 'ringing with rings', takes sword and bow and goes by boat or on a winged horse to win a bride from a distant town. He fights her brothers for days, scalps the fallen, and comes home with the woman and their goods. The song is sung as the hero's own words: 'I, the man of such a town, set out.' It ends when he becomes the guardian of his river. The singer's zither is 'the singing tree'. The songs keep the memory of the small princedoms that the Russians found on the Ob and the Irtysh in the sixteenth century.",
+   "links": [
+    "jj-lords",
+    "kp-songs"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    300
+   ],
+   "recorded": "last centuries BCE to first centuries CE",
+   "sources": [
+    "archaeology: Ust-Poluy"
+   ],
+   "scholarship": [
+    "Moshinskaya 1965",
+    "Chernetsov 1953",
+    "Fedorova 2003"
+   ],
+   "place": {
+    "name": "Ust-Poluy",
+    "lat": 66.54,
+    "lon": 66.6,
+    "exact": false
+   },
+   "id": "jj-ust-poluy",
+   "name": "Ust-Poluy",
+   "line": "A sanctuary on the cape where the Poluy meets the Ob, with thousands of carved bones and bronzes.",
+   "text": "On a high cape at the mouth of the Poluy, now inside the town of Salekhard, a place was dug from 1935 that had been used for offerings some two thousand years ago. No one lived there. Within a ditch were hearths, the skulls and bones of many dogs, reindeer and birds, and thousands of objects: spoons of antler with handles carved as birds of prey and beasts, combs, a breastplate of whalebone with engraved warriors, knife handles shaped as walrus and reindeer, bronze castings of birds and of faces under pointed helmets, and the oldest harness for decoy reindeer. People had come from the forest and from the sea coast alike. The carvings show already the eagle, the bear, the helmeted champion and the elk that the peoples of the Ob honoured afterward.",
+   "links": [
+    "pq-animal-style",
+    "jj-lords",
+    "yu-silent-trade"
+   ]
+  }
+ ]
+}

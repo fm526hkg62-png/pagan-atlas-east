@@ -1,0 +1,1543 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "udmurts",
+  "order": 25,
+  "name": "Udmurts",
+  "native": "Удмуртъёс",
+  "family": "Uralic",
+  "branch": "Udmurt",
+  "centre": {
+   "lat": 57.1,
+   "lon": 52.9
+  },
+  "years": [
+   800,
+   1950
+  ],
+  "forms": [
+   "Удмурт, удмуртъёс (their own name)",
+   "Votyaks (older Russian)",
+   "Ar (Tatar)",
+   "Otyaki (chronicles)"
+  ],
+  "span": "From the ninth century, when their forts rise on the Cheptsa, to the prayers recorded up to 1950",
+  "lands": "The land between the Vyatka and the Kama, with villages beyond the Kama in Bashkiria and the Perm country.",
+  "summary": "The Udmurts are a people of clans. Each of their seventy or so kindreds bears a woman's name, has its guardian, the vorshud, and keeps or kept a log shrine, the kuala, where the vorshud lives in a box on a shelf. Above the clans are three high gods, Inmar of the sky, Kyldysin of the earth and its fruit, and Kuaz of the weather. Apart, in a fenced grove, lives the stern lord called Lud. They had priests for each shrine, chosen by a seer in trance. Baptised in the eighteenth century, most Udmurts kept both the church and the kuala, and those who had moved beyond the Kama kept only the old way. This page tells what all Udmurts share. Each division has a page of its own.",
+  "witnesses": [
+   "Russian chronicles on the Ar and Otyaki.",
+   "Müller, 1733.",
+   "Rychkov and Georgi, 1770s.",
+   "Vereshchagin, 1886-1889.",
+   "Pervukhin, 1888-1890.",
+   "Holmberg-Harva, 1911."
+  ],
+  "timeline": [
+   {
+    "when": "c. 850",
+    "year": 850,
+    "text": "Idnakar and the other forts of the Cheptsa are built."
+   },
+   {
+    "when": "1379",
+    "year": 1379,
+    "text": "The chronicle first names the Ar land."
+   },
+   {
+    "when": "1489",
+    "year": 1489,
+    "text": "Vyatka and the northern Udmurts come under Moscow, and the Ar princes are named."
+   },
+   {
+    "when": "1552",
+    "year": 1552,
+    "text": "The southern Udmurts come under Moscow with Kazan."
+   },
+   {
+    "when": "1740s",
+    "year": 1745,
+    "text": "Mass baptism."
+   },
+   {
+    "when": "1892-1896",
+    "year": 1894,
+    "text": "The Multan trial: Udmurts are accused of human sacrifice and at last acquitted."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      50.15,
+      57.94
+     ],
+     [
+      50.35,
+      58.21
+     ],
+     [
+      50.53,
+      58.36
+     ],
+     [
+      50.99,
+      58.52
+     ],
+     [
+      51.02,
+      58.95
+     ],
+     [
+      51.22,
+      59.02
+     ],
+     [
+      51.55,
+      59.05
+     ],
+     [
+      51.81,
+      59.01
+     ],
+     [
+      52.05,
+      58.9
+     ],
+     [
+      51.79,
+      58.58
+     ],
+     [
+      52.1,
+      58.48
+     ],
+     [
+      52.31,
+      58.5
+     ],
+     [
+      52.56,
+      58.42
+     ],
+     [
+      52.68,
+      58.51
+     ],
+     [
+      53.05,
+      58.36
+     ],
+     [
+      53.1,
+      58.21
+     ],
+     [
+      53.19,
+      58.21
+     ],
+     [
+      53.3,
+      58.29
+     ],
+     [
+      53.6,
+      58.27
+     ],
+     [
+      54.02,
+      58.39
+     ],
+     [
+      54.34,
+      58.32
+     ],
+     [
+      54.61,
+      58.14
+     ],
+     [
+      54.83,
+      57.84
+     ],
+     [
+      54.9,
+      57.63
+     ],
+     [
+      54.89,
+      57.53
+     ],
+     [
+      54.78,
+      57.35
+     ],
+     [
+      54.57,
+      57.18
+     ],
+     [
+      54.42,
+      57.09
+     ],
+     [
+      54.1,
+      57.03
+     ],
+     [
+      54.2,
+      56.9
+     ],
+     [
+      54.18,
+      56.81
+     ],
+     [
+      53.86,
+      55.85
+     ],
+     [
+      53.74,
+      55.78
+     ],
+     [
+      53.29,
+      56.09
+     ],
+     [
+      53.09,
+      56.12
+     ],
+     [
+      52.9,
+      56.08
+     ],
+     [
+      52.45,
+      55.91
+     ],
+     [
+      52.27,
+      56.0
+     ],
+     [
+      52.05,
+      56.27
+     ],
+     [
+      51.94,
+      56.21
+     ],
+     [
+      51.57,
+      56.22
+     ],
+     [
+      51.38,
+      56.26
+     ],
+     [
+      51.14,
+      56.42
+     ],
+     [
+      50.9,
+      56.49
+     ],
+     [
+      50.69,
+      56.81
+     ],
+     [
+      50.42,
+      57.42
+     ],
+     [
+      50.48,
+      57.5
+     ],
+     [
+      50.87,
+      57.68
+     ],
+     [
+      51.16,
+      57.75
+     ],
+     [
+      50.8,
+      57.86
+     ],
+     [
+      50.43,
+      57.86
+     ]
+    ],
+    [
+     [
+      49.16,
+      58.64
+     ],
+     [
+      49.22,
+      58.77
+     ],
+     [
+      49.45,
+      58.94
+     ],
+     [
+      49.78,
+      59.02
+     ],
+     [
+      50.11,
+      59.0
+     ],
+     [
+      50.1,
+      58.44
+     ],
+     [
+      50.03,
+      58.01
+     ],
+     [
+      49.91,
+      58.13
+     ],
+     [
+      49.59,
+      58.17
+     ],
+     [
+      49.36,
+      58.27
+     ],
+     [
+      49.18,
+      58.46
+     ]
+    ],
+    [
+     [
+      49.9,
+      56.51
+     ],
+     [
+      50.03,
+      56.6
+     ],
+     [
+      50.38,
+      56.38
+     ],
+     [
+      50.66,
+      56.45
+     ],
+     [
+      50.92,
+      56.36
+     ],
+     [
+      50.74,
+      56.05
+     ],
+     [
+      50.3,
+      55.97
+     ],
+     [
+      50.06,
+      56.12
+     ]
+    ],
+    [
+     [
+      55.04,
+      56.09
+     ],
+     [
+      55.1,
+      56.39
+     ],
+     [
+      55.07,
+      56.82
+     ],
+     [
+      55.16,
+      56.84
+     ],
+     [
+      55.52,
+      56.57
+     ],
+     [
+      55.54,
+      56.43
+     ],
+     [
+      55.46,
+      56.22
+     ],
+     [
+      55.48,
+      56.14
+     ],
+     [
+      55.34,
+      56.03
+     ],
+     [
+      55.37,
+      55.83
+     ],
+     [
+      55.16,
+      55.89
+     ],
+     [
+      55.11,
+      56.04
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "ar-land",
+   "vatka",
+   "kalmez",
+   "northern-udmurts",
+   "southern-udmurts",
+   "besermyans",
+   "trans-kama-udmurts",
+   "kukmor-udmurts"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mueller",
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-inmar",
+   "name": "Inmar",
+   "forms": [
+    "Inmar",
+    "Immar",
+    "Inmar-Kylchin"
+   ],
+   "line": "The god of the sky, kind and far away, who gives light and warmth.",
+   "text": "Inmar is 'the one of the sky'. He lives in the sun, or above it, and is so good that there is no need to fear him. He gives light, warmth and the souls of children, and he made the world. The Udmurts pray to him first, facing south, in the clan shrine, in the field and on the hill, and give him white animals: a white ram, a goose, a foal, and in the great prayers a white horse. 'Osto Inmare', 'O my Inmar', opens every prayer. He does not himself send harm, and he has no image. The Christian God was called by his name.",
+   "links": [
+    "pq-sky",
+    "jf-kyldysin",
+    "jf-kuaz",
+    "jf-creation"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-kyldysin",
+   "name": "Kyldysin",
+   "forms": [
+    "Kyldysin",
+    "Kylchin",
+    "Mu-Kylchin"
+   ],
+   "line": "The giver of the earth's fruit and of children, who once walked the fields among men.",
+   "text": "Kyldysin is the power that makes things be born: corn from the earth, calves, children. His name means something like 'the maker' or 'the one who makes fruitful'. In the prayers he is Mu-Kylchin, Kyldysin of the earth, to whom a black bull is given into a pit, and there is a Kyldysin of each clan who gives it children. A story tells that he once lived on earth, an old man in white who walked the field boundaries and set upright the ears of corn that had fallen. Then people grew many, began to dye their clothes blue with indigo and to quarrel, and he went away, some say into the sky and some under the ground. They begged him to return and he showed himself once, in the top of a birch, as a red squirrel. They shot the squirrel and it became a hazel hen, and the hen, shot, a perch in the stream.",
+   "links": [
+    "jf-inmar",
+    "jf-kyldysin-leaves",
+    "jf-mumy"
+   ],
+   "contested": "Kyldysin appears as male in the story and in many prayers, while some writers hold the name to hide an old goddess of birth, because of the ending and the link with the mothers of the clans. The Udmurts' own usage is not uniform."
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-kuaz",
+   "name": "Kuaz",
+   "forms": [
+    "Kuaz",
+    "Kvaz"
+   ],
+   "line": "The weather and the air between sky and earth.",
+   "text": "Kuaz is the Udmurt word for the weather and the open air, and Kuaz as a god rules rain, wind and the middle space where people live. He is asked for warm rain in season and for dry days at haymaking. With Inmar and Kyldysin he makes the three named together in the prayers of the fields: sky, weather and earth. A sheep or a goose is his.",
+   "links": [
+    "jf-inmar",
+    "jf-kyldysin",
+    "jf-gudyri"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-mumy",
+   "name": "The mothers",
+   "forms": [
+    "Shundy-mumy",
+    "Gudyri-mumy",
+    "Muzyem-mumy",
+    "Invu-mumy",
+    "Vu-mumy",
+    "Tolez-mumy"
+   ],
+   "line": "Sun, thunder, earth, the water of the sky and the moon each have a mother.",
+   "text": "Mumy means mother, and the Udmurts name a mother for each great thing of nature. Shundy-mumy is the mother of the sun, prayed to for warmth and for the healing of sores. Gudyri-mumy is the mother of thunder. Muzyem-mumy is the mother of the earth, who is given a black sheep and whose soil no one may strike in anger. Invu-mumy is the mother of the water of the sky, the rain and the dew, and the tune sung at the great prayers is 'the melody of Invu'. Vu-mumy is the mother of the rivers, Tolez-mumy of the moon. Women pray to Kaldyk-mumy or Kyldysin-mumy for children. They are named after the three high gods and have their share of the porridge.",
+   "links": [
+    "fz-mothers",
+    "jf-kyldysin",
+    "jf-gudyri"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-gudyri",
+   "name": "The thunder",
+   "forms": [
+    "Gudyri",
+    "Gudyri-mumy",
+    "In-gudyri"
+   ],
+   "line": "The thunder that hunts the evil one, and is asked to pass quietly over the corn.",
+   "text": "Gudyri is the thunder. In it Inmar, or the thunder's own mother, chases Shaitan, who hides in trees, under stones and behind people, so that in a storm no one stands under a lone tree or keeps a cat or dog close. A house set alight by lightning was put out only with milk. At the prayers of early summer the priest asks: 'Mother of thunder, pass softly, bring warm rain, do not beat the corn with hail.' The first thunder of spring is greeted by rolling on the ground for strength.",
+   "links": [
+    "hz-kudyrcho",
+    "jf-mumy"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-vorshud",
+   "name": "The vorshud",
+   "forms": [
+    "vorshud",
+    "shud vordys"
+   ],
+   "line": "The keeper of a clan's luck, who lives in a box in the kuala and bears a woman's name.",
+   "text": "Vorshud means 'the keeper of luck'. Each Udmurt kindred has one, and its name is the name of the kindred: Mozhga, Purga, Bigra, Pelga, Ucha, Egra, Chabya and some seventy more. All are held to be women's names, those of the first mothers. The vorshud has no shape that all agree on. In the kuala it is a box of bast or wood on a shelf at the back wall, holding a silver coin or plate, a squirrel skin, feathers of a hazel hen, a spoon, a bit of each sacrifice. To some clans it showed itself as a swan, a bull, a bee or a bird. People of one vorshud did not marry one another, and a woman kept the vorshud name of her birth all her life and was called by it in her husband's house. In the prayers the vorshud is asked for the health and increase of the clan, and it punished those who neglected the shrine with sores and failing eyes.",
+   "links": [
+    "jf-kuala",
+    "jf-mudor",
+    "ye-pyany-bor"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "mueller",
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-lud",
+   "name": "Lud, the lord of the grove",
+   "forms": [
+    "Lud",
+    "Keremet",
+    "Lud-murt",
+    "Sultan"
+   ],
+   "line": "A stern power in a fenced wood, prayed to at dusk by men alone, with a dark horse.",
+   "text": "Lud is both the fenced grove and the one who lives in it. The southern Udmurts also say Keremet. He is an owner of wild land, hard and easily offended, who sends sickness on those who break a twig, curse or pass drunk. The grove is fenced, with a gate, and inside is a table and a hearth. Only men go in, led by a priest whose office is passed down in one family. The prayer is held in summer toward evening, the animal is a foal or a dark ram, and the men pray facing north or west, bare headed, and eat everything there. Many groves are said to belong to a named lord, a champion or a foreign prince. The Udmurts did not call him evil. He was the master of his own house.",
+   "links": [
+    "fz-keremet",
+    "pq-bone-beds",
+    "ji-kuzebaevo"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-vumurt",
+   "name": "Vumurt, the man of the water",
+   "forms": [
+    "Vumurt",
+    "Vu-kuzyo"
+   ],
+   "line": "The owner of rivers and mill ponds, who keeps herds under the water and comes to market.",
+   "text": "Vumurt lives in deep rivers and ponds with a wife, children and rich herds. He is seen as a naked man or woman with long black hair combing on the bank, or as a pike of huge size. He comes to fairs dressed as a peasant, known by the left skirt of his coat, which is always wet, and he marries his daughters to men. To see him by day foretells death. In spring, when the ice goes out, the village gives him a duck or throws bread, eggs and porridge into the water, and a miller buries a horse's head under the dam. A bride is shown to him at the river on the first morning. At midwinter he comes up to visit the bath houses and is seen off at Epiphany with torches and noise.",
+   "links": [
+    "pq-masters",
+    "hq-vedyava",
+    "jf-vozho"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-nyulesmurt",
+   "name": "Nyulesmurt, the man of the forest",
+   "forms": [
+    "Nyulesmurt",
+    "Nyules-nyunya",
+    "Byddzhym nyunya"
+   ],
+   "line": "'Great uncle' of the woods, who owns the game and travels in the whirlwind.",
+   "text": "Nyulesmurt is the owner of the forest. He looks like a man, but he can be as tall as the firs, and he goes in a whirlwind when he moves house or holds a wedding. He has a household in the deep wood with stores of gold and herds of beasts, which he drives from one forest to another when he loses them at cards to his neighbour. Hunters call him Nyules-nyunya, 'forest uncle', or 'great uncle', and do not say his name. Before the season they lay bread, a pancake and a pinch of tobacco on a stump and ask him to send game. Those who are lost turn their clothes inside out. In autumn the northern Udmurts held a prayer in the forest for him, with a bull or a goose, so that the cattle should graze safely.",
+   "links": [
+    "pq-masters",
+    "hq-viryava",
+    "hz-ovda"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-palesmurt",
+   "name": "Palesmurt, the half man",
+   "forms": [
+    "Palesmurt"
+   ],
+   "line": "One eye, one arm, one leg and half a body, calling in the forest at dusk.",
+   "text": "Palesmurt is half of a man split down the middle: one eye, one arm, one leg, and his insides showing. He lives in the forest and comes to the edge of the fields in the evening, calling like a person. Whoever answers is caught and tickled or squeezed to death. He fears the rowan. Some say he is a servant of the forest man, others a soul without rest.",
+   "links": [
+    "jf-nyulesmurt",
+    "hz-targyltysh"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-korkamurt",
+   "name": "The keepers of house, shed and bath",
+   "forms": [
+    "Korkamurt",
+    "Gidmurt",
+    "Munchomurt",
+    "Korka-kuzyo"
+   ],
+   "line": "Small masters of the homestead, each with his own corner and his dislikes.",
+   "text": "Korkamurt, 'the house man', lives under the floor by the stove and looks like the master of the house. He spins the yarn left out at night, presses on sleepers and plaits their hair, and is fed with porridge under the floor when a new house is entered and each autumn. Gidmurt keeps the stable, loves horses of one colour and rides the others thin. Munchomurt lives in the bath house, a tall figure with one eye, who hides clothes, changes babies left alone there, and washes after midnight. For each a small offering is made on moving in: a black hen, a coin, a spoonful of the first porridge.",
+   "links": [
+    "hz-vodyzh",
+    "hq-yurtava"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-vozho",
+   "name": "The vozho",
+   "forms": [
+    "vozho",
+    "invozho"
+   ],
+   "line": "Beings of the turning of the year, who come out at midsummer noon and midwinter dusk.",
+   "text": "Vozho are spirits of the two dangerous seasons, the weeks about the summer and the winter solstice, each called vozhodyr, 'the time of the vozho'. In winter they live in empty houses and bath houses and walk the streets at dusk, small, shaggy and quick. No one goes out alone then or makes noise by the water, and the young people who go masking from house to house are dressed as they are. At Epiphany they go back under the ice, seen off by the whole village with torches: 'Go away from us.' In summer the vozho time is the flowering of the rye. Then no one may dig, mow, pick a flower or bathe at noon, and the month is Invozho, 'the vozho of the sky'.",
+   "links": [
+    "jf-vozhodyr",
+    "jf-vumurt",
+    "hz-earth-days"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-ubir",
+   "name": "Ubir",
+   "forms": [
+    "ubir",
+    "vedin"
+   ],
+   "line": "A sorcerer's soul that flies as fire, drinks blood and swallows the sun.",
+   "text": "The ubir is the soul of a sorcerer, living or dead, that goes out at night as a ball of fire, a cat or a pig. It sucks the blood of people and cattle and the milk of cows, and at an eclipse it is the ubir that eats the sun or moon. A dead sorcerer's grave is known by a hole. To stop him the heel sinews were cut or a stake of rowan driven in. The living sorcerer, vedin, can send harm on food or wind and turn into a wolf by somersaulting over a knife.",
+   "links": [
+    "hz-buber",
+    "jv-vupar"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-kutys",
+   "name": "Kutys and the spirits of sickness",
+   "forms": [
+    "kutys",
+    "cher",
+    "kyl",
+    "myzh"
+   ],
+   "line": "Things that 'catch' at springs and ravines, and the plagues that walk as people.",
+   "text": "Kutys means 'the one that seizes'. It lives at the heads of streams and in ravines and catches those who fall, shout or foul the place, with sores, swellings and aching bones. The cure is to 'throw' for it: bread, an egg, feathers or a coin are carried to the spot before sunrise, thrown over the left shoulder and left without looking back. Cher and kyl are the great sicknesses, which walk from village to village as tall figures or dogs. Against them a furrow was ploughed round the village at night. Myzh is the sickness sent by a dead forefather or a neglected shrine, which only a sacrifice will lift.",
+   "links": [
+    "hq-alganzhei",
+    "jf-tuno"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-akshan",
+   "name": "Akshan and Aktash",
+   "forms": [
+    "Akshan",
+    "Aktash"
+   ],
+   "line": "The spirit of twilight, who punishes work and quarrels at sundown.",
+   "text": "At dusk, when the sun has gone and the stars are not yet out, a power is abroad that the northern Udmurts call Akshan and the southern Aktash. One should not sleep at that hour, begin work, scold children or carry out the rubbish. Whoever does may be struck with a sudden weakness or a twisted mouth. The prayers of the grove, held at evening, name him among those to be kept content. In Varkled-Bodya Aktash has a prayer day of his own at the end of the spring round, on the Monday after the bowing to Inmar. Whether Akshan and Aktash are one being is not certain.",
+   "links": [
+    "jf-lud"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-gerber",
+   "name": "Gerber",
+   "forms": [
+    "Gerber",
+    "Gyron bydton",
+    "Kuarsur"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.28,
+    "lon": 52.77,
+    "exact": false
+   },
+   "when": "at the end of the spring field work, about Saint Peter's day",
+   "line": "The feast of 'after the plough', when the village prays in the fields before haymaking.",
+   "text": "Gerber means 'after the plough'. When the sowing is done and the rye stands in flower, the last day the earth may be touched before haymaking, the whole village goes out to the field. Each house brings groats, butter and eggs, and an animal is bought in common: a bull calf, a ewe or geese. The priests kill it by a fire, cook porridge with the meat in great kettles, and pray toward the south with loaves held up on a towel, asking Inmar, Kyldysin and Kuaz for 'a grain root of thirty stalks and an ear of silver'. The first spoonfuls go into the fire. Then the people sit on the grass by families and eat, the young married women of the year are dipped in the river, and there is singing and horse racing.",
+   "links": [
+    "hz-aga-payrem",
+    "jf-vosyas",
+    "ji-akashka"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-vyl-zhuk",
+   "name": "The new porridge",
+   "forms": [
+    "Vyl zhuk",
+    "Vyl nyan"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.02,
+    "lon": 53.15,
+    "exact": false
+   },
+   "when": "in August, when the first corn is threshed",
+   "line": "The first grain of the year is cooked and offered before anyone eats of it.",
+   "text": "When the new barley or oats are threshed, each household cooks porridge of them. The head of the house stands before the open door or in the kuala with the bowl and a loaf of the new rye, thanks Inmar and Kyldysin for the harvest and asks that it last. A spoonful goes into the fire for the vorshud and one out of the door for the dead. In many villages the first sheaves were cut by the priest and the new porridge was eaten in common in the field.",
+   "links": [
+    "hz-uginde",
+    "jf-kuala"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-sizyl-yuon",
+   "name": "The autumn feast",
+   "forms": [
+    "Sizyl yuon",
+    "Pukrol"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.26,
+    "lon": 52.37,
+    "exact": false
+   },
+   "when": "at the end of the field work, about the Protection of the Virgin",
+   "line": "Thanksgiving in the kuala when the corn is in, with a goose or duck for the clan's keeper.",
+   "text": "When the corn is in the barn the families of each kuala gather there. A goose or a duck is killed for the vorshud, beer is brought by every household, and the priest thanks the gods for the year and asks for health through the winter. The feast runs for days as kin visit one another in turn, eating at every house of the clan. It is the time for the remembrance of the dead and for weddings.",
+   "links": [
+    "jf-vorshud",
+    "jf-kuala"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-vozhodyr",
+   "name": "The midwinter season",
+   "forms": [
+    "Vozhodyr",
+    "Tol sur",
+    "Vozho keltan"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 56.9,
+    "lon": 52.76,
+    "exact": false
+   },
+   "when": "from Christmas to Epiphany",
+   "line": "Twelve nights of masking, riddles and fortune telling, ended by driving the vozho back to the water.",
+   "text": "The winter vozho time opens with Tol sur, 'the winter beer', a feast of the clan in the kuala. In the evenings the young people go round the houses masked, in coats turned inside out and men's and women's clothes changed about, banging on the walls, and are given food. Riddles and tales are told only in these weeks. Girls listen at crossroads and bath houses for their fate. On the eve of Epiphany the whole village goes down to the river with torches and sticks, shouts and beats on the ice, and sees the vozho off under it.",
+   "links": [
+    "jf-vozho",
+    "hz-shorykyol"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Lintrop 2003"
+   ],
+   "id": "jf-urves",
+   "name": "Driving out the Shaitan",
+   "forms": [
+    "Urves ullyan",
+    "Shaitan ullyan"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.31,
+    "lon": 52.62,
+    "exact": false
+   },
+   "when": "in spring, at the Great Day",
+   "line": "The young men beat every house and fence with sticks and chase the unclean one beyond the fields.",
+   "text": "On the eve of the spring feast the young men gathered at one end of the village with sticks, whips and rattles. They went through every yard, striking the corners of the house, the gate and the cattle shed, shouting to the Shaitan to be off, and the mistress gave them eggs and groats. At the far end they threw the sticks into a ravine or a river or burnt them with last year's bast shoes, and jumped over the fire. Then the house was clean for the feast.",
+   "links": [
+    "hz-surem",
+    "jv-seren"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Shutova 2001"
+   ],
+   "id": "jf-kuala",
+   "name": "The kuala",
+   "forms": [
+    "kuala",
+    "pokchi kuala",
+    "byddzhym kuala"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.26,
+    "lon": 53.51,
+    "exact": false
+   },
+   "line": "A windowless log hut with an open hearth, shrine of the family and of the clan.",
+   "text": "The kuala is a square log building with an earthen floor, no ceiling and no window, a hearth of stones in the middle under a kettle on a chain, and a shelf on the back wall. On the shelf stands the box of the vorshud, and on it the offerings are laid. Every yard had its small kuala, where the family cooked in summer and prayed on feast days. Each clan had a great kuala in the village from which it had spread, to which all its families came once or more a year with a common sacrifice. A priest of the kuala and his helpers served it. Things of the kuala were not taken out: its ash was heaped in one corner and its dishes used for nothing else. It is the old house of the forefathers kept for the gods.",
+   "links": [
+    "jf-vorshud",
+    "jf-mudor",
+    "hz-kudo"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Shutova 2001"
+   ],
+   "id": "jf-mudor",
+   "name": "Carrying the mudor",
+   "forms": [
+    "mudor",
+    "mudor syuan"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.03,
+    "lon": 52.65,
+    "exact": false
+   },
+   "line": "A daughter shrine is founded by bringing ash and a stone from the mother hearth, with a wedding.",
+   "text": "Mudor is the centre of the kuala: the back wall with the shelf and what lies on it, and the hearth beneath. When families of a clan moved away and built a kuala of their own, they could not simply begin. They went back to the old shrine with gifts, prayed there, and took ash from its hearth, a hearth stone or a chip of the shelf. This was carried home with a wedding train, with songs, bells and riders, and the journey was called mudor syuan, 'the mudor wedding'. The ash was laid on the new hearth. In this way each kuala remembered its mother, and the chain of shrines mapped the spread of the clan.",
+   "links": [
+    "jf-kuala",
+    "jf-vorshud"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Shutova 2001"
+   ],
+   "id": "jf-vosyas",
+   "name": "The priests",
+   "forms": [
+    "vösyas",
+    "tylas",
+    "parchas",
+    "utis"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 56.74,
+    "lon": 53.26,
+    "exact": false
+   },
+   "line": "A man who prays, one who keeps the fire, one who kills and shares, and a keeper of the shrine.",
+   "text": "Each Udmurt holy place has its own set of servants. The vösyas prays: he stands before the people in a white coat with a belt, a loaf on a towel in his hands and a twig of birch in his hat, and speaks the kuriskon, the long prayer. The tylas tends the fire and throws in the gods' share. The parchas kills the animal and divides the meat. The utis keeps the shrine or the grove and its vessels. The offices of the kuala and of the Lud are kept apart and often run in families. When a priest grows old the people ask the seer to name the next.",
+   "links": [
+    "jf-tuno",
+    "jf-kuala",
+    "jf-lud"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Shutova 2001"
+   ],
+   "id": "jf-tuno",
+   "name": "The seer",
+   "forms": [
+    "tuno"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.12,
+    "lon": 52.38,
+    "exact": false
+   },
+   "line": "The one who knows, who names the angry power and, dancing in trance, chooses the priests.",
+   "text": "The tuno is a seer, man or woman, born with the gift or taught by the lord of the forest at night. People come when someone is sick, cattle die or something is lost. The tuno looks into a cup of water or vodka with a silver coin in it, or lays out beans, and tells which spirit or dead kinsman is offended and what must be given. When a village needed new priests, the tuno was called to the kuala. He was girded with a white towel, a sword and a whip were put in his hands, and a musician played the old tune on the zither. He danced until he fell or cried out, and in that state called the names of the men who were to serve. Müller described the tuno in 1733, and the travellers of the 1770s after him.",
+   "links": [
+    "jf-vosyas",
+    "jf-kutys"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Shutova 2001"
+   ],
+   "id": "jf-yyr-pyd",
+   "name": "Giving the head and legs",
+   "forms": [
+    "yyr-pyd seton"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.05,
+    "lon": 53.37,
+    "exact": false
+   },
+   "line": "A horse for a father, a cow for a mother, and their bones carried to the graveyard as to a wedding.",
+   "text": "Some years after a parent's death, when the children could afford it, they owed a last gift. For a father a horse was killed, for a mother a cow. The kin were called and the meat was cooked and eaten at night. The head and the leg bones were not broken. They were put in a bast basket and carried at dawn to the graveyard with wedding songs, since it was the dead one's wedding in the other world, and hung on a tree or left by the grave. Some villages have a small wood kept for this alone, called 'the giving of head and legs'. 'Father, here is your horse. Do not ask more of us. Keep our herds.' Only then was the debt to the dead paid, and they would no longer send sickness.",
+   "links": [
+    "jf-ancestors",
+    "fz-dead-at-table"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994",
+    "Shutova 2001"
+   ],
+   "id": "jf-ancestors",
+   "name": "Remembering the dead",
+   "forms": [
+    "kuyaskon",
+    "kisyton"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.44,
+    "lon": 52.96,
+    "exact": false
+   },
+   "line": "A trough at the door, a candle for each name, and food 'thrown' for the forefathers.",
+   "text": "The Udmurts feed their dead at the spring and autumn days of remembrance and whenever a dream or the seer says they are hungry. A trough is set by the door. The head of the house lights a small candle for each of the dead he can name and one for those forgotten, breaks a piece of every dish into the trough and pours beer: 'Old ones, eat and drink, do not send sores, keep the cattle.' The trough is emptied in the yard for the dogs. To pay off a sickness sent by the dead, a hen or a cock is killed and its pieces 'thrown' in the same way.",
+   "links": [
+    "jf-yyr-pyd",
+    "hz-kugeche"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Holmberg 1914",
+    "Lintrop 2003"
+   ],
+   "id": "jf-creation",
+   "name": "Inmar, Shaitan and the first people",
+   "kind": "cosmos",
+   "line": "Inmar steers a boat on the first water and sends his companion down for earth.",
+   "text": "Before the earth there was water, and Inmar sailed on it in a boat with Shaitan, or Keremet, at the oar. He told him to dive and bring up earth. Shaitan brought it in his mouth and kept some back, and when the earth spread he spat out the mountains. Inmar made the first man, Urom, of red clay, and when he grew lonely, a woman. He forbade them to drink the home-brewed beer for a year. Shaitan talked the woman into it, and death came in. Inmar also made giants, the Alangasar, before he made people. They walked through the forest as through nettles and did not know fire. When one of them found a small man ploughing and carried him home in his pocket, his mother said, 'Take him back. These will live after us.' Then the giants went away to the north.",
+   "links": [
+    "fz-diver",
+    "pq-two-makers",
+    "hz-creation",
+    "hz-onar"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Holmberg 1914",
+    "Lintrop 2003"
+   ],
+   "id": "jf-kyldysin-leaves",
+   "name": "How Kyldysin left the earth",
+   "kind": "tale",
+   "line": "The giver of corn walked the fields until people changed their white clothes and their ways.",
+   "text": "In the first days Kyldysin lived among the Udmurts. He wore white, as they did, and walked along the strips between the fields, lifting each fallen ear, so that the corn was heavy and there was no want. Then people multiplied. They began to plough up the boundary strips, and to dye their coats blue, and when Kyldysin came he could not tell them from the earth. He was hurt and left. The old men went to the birch where he had last been seen and prayed for years. At last he showed himself in its top as a red squirrel, then as a hazel hen, then as a perch in the stream. The hunters among them shot each in turn. The Udmurts kept the skin, the feathers and the scales in the box of the vorshud.",
+   "links": [
+    "jf-kyldysin",
+    "jf-vorshud"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Holmberg 1914",
+    "Lintrop 2003"
+   ],
+   "id": "jf-lost-book",
+   "name": "The book that the cow ate",
+   "kind": "tale",
+   "line": "The Udmurts once had their prayers written on bark, and lost them to a hungry cow.",
+   "text": "Long ago, the story says, the Udmurts had a book written on birch bark in which were set down the prayers and the judgments. It lay on a white stone at the place of assembly, and the old men read from it. When the Russians began to press the faith on them, the Udmurts feared for the book and gave it to a great cow, who swallowed it, or the cow came out of the river and ate it. So nothing is written, and the prayers must be kept in the head. The only letters left are the pus, the clan marks cut on boundary posts, beehives and the edges of the priest's bowls.",
+   "links": [
+    "jf-vosyas"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Holmberg 1914",
+    "Lintrop 2003"
+   ],
+   "id": "jf-heroes",
+   "name": "The champions of old",
+   "forms": [
+    "batyr"
+   ],
+   "kind": "tale",
+   "line": "Strong men who founded the forts, wrestled for the land and quarrelled over a bride.",
+   "text": "Each part of the Udmurt country has its champions. They live on the bluffs in forts, throw iron weights and logs from hill to hill and walk on skis of gold that carry them a day's journey in an hour. Eshterek could pull up pines and was drowned through a rival's trick. Mardan led his clan across the Vyatka. Their strength is tied to a place, and they lose it when they leave their hill. They are not gods, but offerings were laid at their forts, and the seer sometimes named one as the owner of a grove.",
+   "links": [
+    "jh-dondy",
+    "kl-heroes",
+    "jf-lud"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994",
+    "Holmberg 1914",
+    "Lintrop 2003"
+   ],
+   "id": "jf-other-world",
+   "name": "The world of the dead",
+   "forms": [
+    "sopal dunne"
+   ],
+   "kind": "otherworld",
+   "line": "'The world on that side', where the kin live together and wait to be fed.",
+   "text": "The dead live in sopal dunne, 'the world on that side', under the earth or beyond a stream, where it is dusk when it is day here. They keep house by clans as they did in life. What they have is what was put in the grave and what the living send at the feasts. A bridge of thread or a narrow log leads there. The coffin is a house, with a window cut by the head, and into it go a kettle, a spoon, bast shoes, a little money and, for a man, his tobacco. On the way home from the burial no one looks back, and the path is crossed with an axe.",
+   "links": [
+    "jf-ancestors",
+    "jf-yyr-pyd"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    850,
+    1300
+   ],
+   "recorded": "9th-13th century; legends 19th century",
+   "sources": [
+    "archaeology: Idnakar",
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Ivanova 1998",
+    "Shutova 2001"
+   ],
+   "place": {
+    "name": "Idnakar",
+    "lat": 58.15,
+    "lon": 52.62,
+    "exact": false
+   },
+   "id": "jf-idnakar",
+   "name": "Idnakar",
+   "forms": [
+    "Idnakar",
+    "Soldyr hillfort"
+   ],
+   "line": "The fort of the champion Idna, largest of the strongholds on the Cheptsa.",
+   "text": "Idnakar stands on a high spur where the Pyzep meets the Cheptsa, near Glazov. Three lines of bank and ditch cut it off, and within them lay a town of smiths, bone carvers and fur traders that lived from the ninth century to the thirteenth. Near the middle the diggers found a space kept clear of houses, with hearths and pits of offerings: skulls and jaws of animals, arrowheads, ornaments. The Udmurts of the villages round held the hill for the home of Idna. It was a place where no one ploughed.",
+   "links": [
+    "jh-dondy",
+    "pq-bone-beds"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1914",
+    "Vladykin 1994"
+   ],
+   "id": "jf-wild-ones",
+   "name": "Obyda and the people of field and wind",
+   "forms": [
+    "Obyda",
+    "Iskal-pydo-murt",
+    "Kuz-pinyo-murt",
+    "Ludmurt",
+    "Tol-peri",
+    "Vu-kuzyo"
+   ],
+   "line": "The wild woman of the forest, the cow-footed man, the long-toothed man, the small man of the field and the whirlwind.",
+   "text": "Beside the great owners the Udmurts tell of lesser beings. Obyda is the wild woman of the forest, known to the southern Udmurts as she is to the Mari. Iskal-pydo-murt, 'the cow-footed man', is a man to the waist and a beast below. Kuz-pinyo-murt, 'the long-toothed man', is the man-eater of the tales. Ludmurt is the small man of the field, no bigger than a child, dressed in white, who walks the strips and grows tall with the corn. Tol-peri is the wind, above all the whirlwind, at which one throws a knife. Vu-kuzyo, 'the master of the water', is a by-name of the water man.",
+   "links": [
+    "jf-nyulesmurt",
+    "jf-vumurt",
+    "hz-ovda"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.02,
+    "lon": 53.1,
+    "exact": false
+   },
+   "id": "jf-voydyr",
+   "name": "Voydyr",
+   "forms": [
+    "Voydyr",
+    "Vöy"
+   ],
+   "when": "in the week before Lent",
+   "line": "'Butter time', the last week of winter, with sledge rides and the women's feast.",
+   "text": "Voydyr, 'butter time', is the Udmurt Shrovetide. People rode in sledges down the hills and through the village, 'so that the flax should grow long', visited kin and ate pancakes and butter. In many places it was above all the women's feast, when the married women went from house to house together.",
+   "links": [
+    "ji-akashka"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Vladykin 1994"
+   ],
+   "place": {
+    "name": "The Udmurt land; told of the whole people",
+    "lat": 57.18,
+    "lon": 52.7,
+    "exact": false
+   },
+   "id": "jf-guzhdor",
+   "name": "Guzhdor",
+   "forms": [
+    "Guzhdor"
+   ],
+   "when": "in spring, when the first grass shows where the snow has gone",
+   "line": "The feast of the first bare ground, before the plough goes out.",
+   "text": "Guzhdor is the first patch of ground that shows green when the snow goes. The feast of that name was kept on it, in the open, with porridge and eggs and a prayer for the year, before the great feast of the plough. The summer feast after the ploughing, Gerber, is also called Kuarsur, 'leaf beer'.",
+   "links": [
+    "ji-akashka",
+    "jf-gerber"
+   ]
+  }
+ ]
+}

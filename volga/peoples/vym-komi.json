@@ -1,0 +1,262 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "vym-komi",
+  "order": 37,
+  "name": "Komi of the Vym",
+  "native": "Емватас",
+  "family": "Uralic",
+  "branch": "Komi",
+  "centre": {
+   "lat": 62.75,
+   "lon": 50.9
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "absences": {
+   "god": "The spirits of the Vym Komi are those told on the page of the Komi.",
+   "festival": "The feasts of the Vym Komi are those told on the page of the Komi.",
+   "rite": "The rites of the Vym Komi are those told on the page of the Komi."
+  },
+  "forms": [
+   "Емватас"
+  ],
+  "span": "From the sixteenth century to 1950",
+  "lands": "The river Vym, a northern tributary of the Vychegda.",
+  "summary": "The Vym was the heart of the bishops' country: Stephen's seat stood at its mouth, and Pam the sorcerer is said to have lived up the river at Knyazhpogost. The Komi of the Vym were hunters and salt boilers. Their best known story is of Yirkap, the hunter of Lake Sindor.",
+  "witnesses": [
+   "The Vychegda-Vym chronicle.",
+   "Komi legends."
+  ],
+  "timeline": [
+   {
+    "when": "1383",
+    "year": 1383,
+    "text": "Ust-Vym becomes the seat of the bishops of Perm."
+   },
+   {
+    "when": "1564",
+    "year": 1564,
+    "text": "The see is moved to Vologda."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      49.96,
+      62.9
+     ],
+     [
+      49.95,
+      63.08
+     ],
+     [
+      49.95,
+      63.33
+     ],
+     [
+      50.02,
+      64.13
+     ],
+     [
+      50.25,
+      64.17
+     ],
+     [
+      50.43,
+      64.19
+     ],
+     [
+      50.69,
+      64.2
+     ],
+     [
+      50.95,
+      64.17
+     ],
+     [
+      51.09,
+      64.15
+     ],
+     [
+      51.22,
+      64.12
+     ],
+     [
+      51.45,
+      64.04
+     ],
+     [
+      51.59,
+      63.97
+     ],
+     [
+      51.67,
+      63.93
+     ],
+     [
+      51.75,
+      63.88
+     ],
+     [
+      51.89,
+      63.77
+     ],
+     [
+      52.06,
+      63.73
+     ],
+     [
+      52.26,
+      63.67
+     ],
+     [
+      52.36,
+      63.66
+     ],
+     [
+      52.88,
+      63.31
+     ],
+     [
+      52.96,
+      63.13
+     ],
+     [
+      52.92,
+      62.91
+     ],
+     [
+      52.77,
+      62.65
+     ],
+     [
+      52.15,
+      61.98
+     ],
+     [
+      52.08,
+      61.91
+     ],
+     [
+      52.05,
+      61.9
+     ],
+     [
+      51.77,
+      61.9
+     ],
+     [
+      51.51,
+      61.93
+     ],
+     [
+      51.4,
+      61.9
+     ],
+     [
+      51.35,
+      61.9
+     ],
+     [
+      51.13,
+      61.94
+     ],
+     [
+      51.01,
+      61.99
+     ],
+     [
+      50.87,
+      62.07
+     ],
+     [
+      50.71,
+      62.19
+     ],
+     [
+      50.27,
+      62.57
+     ],
+     [
+      50.16,
+      62.69
+     ],
+     [
+      50.06,
+      62.76
+     ],
+     [
+      50.0,
+      62.79
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "komifolk"
+   ],
+   "scholarship": [
+    "Konakov 1999",
+    "Rochev 1984"
+   ],
+   "place": {
+    "name": "Lake Sindor",
+    "lat": 62.8,
+    "lon": 51.9,
+    "exact": false
+   },
+   "id": "yg-sindor",
+   "name": "Lake Sindor",
+   "line": "A broad shallow lake in the forest, home water of the hunter Yirkap and the place of his death.",
+   "text": "Lake Sindor lies in marshy forest east of the Vym. The people of the Vym held it for Yirkap's lake. On its shore, they say, stood his hut, and in its water he drowned. Fishermen there kept the rules of the water strictly and gave the first fish back. An old settlement on the shore has given finds from the Stone Age to the Middle Ages, and from the Vis peat bog beside the lake came a wooden ski tip carved as an elk's head, some eight thousand years old.",
+   "links": [
+    "yg-yirkap",
+    "ko-vasa"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "komifolk"
+   ],
+   "scholarship": [
+    "Konakov 1999",
+    "Rochev 1984"
+   ],
+   "id": "yg-yirkap",
+   "name": "Yirkap",
+   "forms": [
+    "Yirkap",
+    "Jirkap"
+   ],
+   "kind": "tale",
+   "line": "The hunter whose skis, made from his own tree, ran faster than thought.",
+   "text": "Yirkap was a hunter of Sindor. A stranger, or the forest man himself, showed him a tree in the wood that was 'his own'. When he struck it with an axe it bled. From it he made a pair of skis, or one ski. They went of themselves, so fast that he lit his stove, ran to the Urals and back with an elk, and found the fire still burning. He had to throw his cap or his mittens before them to make them stop. He killed every beast he saw, and the forest grew empty. A witch, or his stepmother, gave him drink in which foot cloths had been washed, and his lightness left him. Chasing the last blue elk over the spring ice of the lake, he fell through. He cut the straps of the skis and they flew off and went through seven pines.",
+   "links": [
+    "ko-champions",
+    "yg-sindor"
+   ]
+  }
+ ]
+}

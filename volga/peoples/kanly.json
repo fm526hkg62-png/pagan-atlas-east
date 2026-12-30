@@ -1,0 +1,184 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "kanly",
+  "order": 110,
+  "name": "Kanly",
+  "native": "Ҡаңлы",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.0,
+   "lon": 54.9
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "forms": [
+   "Kanly"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The left bank of the Belaya west of Ufa, on the Chermasan and the Karmasan.",
+  "summary": "The Kanly are a clan of the western Bashkirs. They bear the name of the Kangly, an old Turkic people of the steppe by the Syr Darya, part of whom came north with the Kipchaks.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "1557",
+    "year": 1557,
+    "text": "The Bashkirs of the north and west come under Moscow, and the clans keep their lands by charter."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      55.14,
+      54.67
+     ],
+     [
+      54.73,
+      54.6
+     ],
+     [
+      54.51,
+      54.63
+     ],
+     [
+      54.38,
+      54.66
+     ],
+     [
+      54.35,
+      54.69
+     ],
+     [
+      54.33,
+      54.73
+     ],
+     [
+      54.32,
+      54.78
+     ],
+     [
+      54.33,
+      54.85
+     ],
+     [
+      54.35,
+      55.03
+     ],
+     [
+      54.38,
+      55.13
+     ],
+     [
+      54.39,
+      55.16
+     ],
+     [
+      54.4,
+      55.17
+     ],
+     [
+      54.48,
+      55.19
+     ],
+     [
+      54.75,
+      55.29
+     ],
+     [
+      54.83,
+      55.31
+     ],
+     [
+      54.87,
+      55.31
+     ],
+     [
+      54.97,
+      55.36
+     ],
+     [
+      55.02,
+      55.38
+     ],
+     [
+      55.06,
+      55.38
+     ],
+     [
+      55.12,
+      55.38
+     ],
+     [
+      55.17,
+      55.37
+     ],
+     [
+      55.22,
+      55.35
+     ],
+     [
+      55.25,
+      55.32
+     ],
+     [
+      55.27,
+      55.29
+     ],
+     [
+      55.28,
+      55.24
+     ],
+     [
+      55.32,
+      55.15
+     ],
+     [
+      55.39,
+      55.06
+     ],
+     [
+      55.4,
+      55.01
+     ],
+     [
+      55.4,
+      54.96
+     ],
+     [
+      55.38,
+      54.91
+     ],
+     [
+      55.34,
+      54.85
+     ],
+     [
+      55.26,
+      54.76
+     ],
+     [
+      55.22,
+      54.73
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  }
+ },
+ "entries": []
+}

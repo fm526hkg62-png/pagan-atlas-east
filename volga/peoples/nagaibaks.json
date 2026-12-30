@@ -1,0 +1,330 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "nagaibaks",
+  "order": 86,
+  "name": "Nagaibaks",
+  "native": "Нагайбәкләр",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 53.5,
+   "lon": 59.3
+  },
+  "years": [
+   1730,
+   1950
+  ],
+  "absences": {
+   "god": "The powers named by the Nagaibaks are those told with the Kryashens.",
+   "site": "No holy place of the Nagaibaks is described."
+  },
+  "forms": [
+   "Нагайбәкләр"
+  ],
+  "span": "From the early eighteenth century to 1950",
+  "lands": "First the river Ik in the east of the Kama country. From 1842 and 1843 Cossack villages on the steppe east of the southern Urals.",
+  "summary": "The Nagaibaks are baptised Tatars who served as Cossacks. They were formed in the 1730s round the fort of Nagaybak on the Ik, and in 1842 and 1843 were moved to the new frontier line beyond the Urals, where their villages were named after battles: Paris, Fershampenuaz, Kassel. Far from both mosque and old neighbours, they kept the customs they had brought, close to those of the Kryashens.",
+  "witnesses": [
+   "Rychkov, 1762.",
+   "Bekteeva, 1902.",
+   "Later ethnographers."
+  ],
+  "timeline": [
+   {
+    "when": "1736",
+    "year": 1736,
+    "text": "The Nagaibak fort is founded, and a decree of 11 February puts its baptised people in Cossack service."
+   },
+   {
+    "when": "1842",
+    "year": 1842,
+    "text": "They are resettled beyond the Urals in 1842 and 1843."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      58.76,
+      53.71
+     ],
+     [
+      58.8,
+      53.71
+     ],
+     [
+      59.0,
+      53.62
+     ],
+     [
+      59.04,
+      53.61
+     ],
+     [
+      59.07,
+      53.61
+     ],
+     [
+      59.1,
+      53.65
+     ],
+     [
+      59.14,
+      53.67
+     ],
+     [
+      59.19,
+      53.67
+     ],
+     [
+      59.32,
+      53.66
+     ],
+     [
+      59.39,
+      53.67
+     ],
+     [
+      59.45,
+      53.7
+     ],
+     [
+      59.48,
+      53.72
+     ],
+     [
+      59.57,
+      53.84
+     ],
+     [
+      59.72,
+      54.02
+     ],
+     [
+      59.87,
+      53.98
+     ],
+     [
+      59.96,
+      53.95
+     ],
+     [
+      60.01,
+      53.92
+     ],
+     [
+      60.04,
+      53.89
+     ],
+     [
+      60.09,
+      53.83
+     ],
+     [
+      60.12,
+      53.78
+     ],
+     [
+      60.13,
+      53.73
+     ],
+     [
+      60.12,
+      53.66
+     ],
+     [
+      60.11,
+      53.63
+     ],
+     [
+      60.08,
+      53.59
+     ],
+     [
+      60.03,
+      53.54
+     ],
+     [
+      59.94,
+      53.48
+     ],
+     [
+      59.9,
+      53.42
+     ],
+     [
+      59.83,
+      53.36
+     ],
+     [
+      59.74,
+      53.31
+     ],
+     [
+      59.52,
+      53.23
+     ],
+     [
+      59.43,
+      53.21
+     ],
+     [
+      59.32,
+      53.2
+     ],
+     [
+      59.22,
+      53.2
+     ],
+     [
+      59.11,
+      53.22
+     ],
+     [
+      59.01,
+      53.26
+     ],
+     [
+      58.93,
+      53.3
+     ],
+     [
+      58.77,
+      53.29
+     ],
+     [
+      58.75,
+      53.3
+     ],
+     [
+      58.73,
+      53.39
+     ],
+     [
+      58.71,
+      53.55
+     ],
+     [
+      58.73,
+      53.7
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "years": [
+    1730,
+    1950
+   ],
+   "recorded": "1902; 20th century",
+   "sources": [
+    "tatarfolk: Bekteeva on the Nagaibaks"
+   ],
+   "scholarship": [
+    "Atnagulov 2007"
+   ],
+   "id": "qb-year",
+   "name": "The Nagaibak feasts",
+   "when": "through the year",
+   "place": {
+    "name": "The Nagaibak villages; told of the whole people",
+    "lat": 53.59,
+    "lon": 58.79,
+    "exact": false
+   },
+   "line": "Nardugan mummers, the great day, and a summer prayer with porridge by the river.",
+   "text": "Bekteeva, a village teacher, described the Nagaibak year in 1902. At Nardugan the young went round masked. At 'the great day' eggs were rolled. In early summer the women cooked porridge by the river 'for rain', the old men prayed bareheaded toward the east, and water was thrown. On the Thursday before Trinity the graves were visited with food.",
+   "links": [
+    "ky-year",
+    "jz-rain"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1730,
+    1950
+   ],
+   "recorded": "1902; 20th century",
+   "sources": [
+    "tatarfolk: Bekteeva on the Nagaibaks"
+   ],
+   "scholarship": [
+    "Atnagulov 2007"
+   ],
+   "id": "qb-dead",
+   "name": "The Nagaibak dead and the house owner",
+   "place": {
+    "name": "The Nagaibak villages; told of the whole people",
+    "lat": 53.72,
+    "lon": 59.63,
+    "exact": false
+   },
+   "line": "The feast of the fortieth day and a yearly hen for the owner under the floor.",
+   "text": "The Nagaibaks kept the fortieth-day feast with a candle for each of the dead and a bowl of crumbled food carried out past the gate. Each autumn the mistress killed a hen for the owner of the house and laid its bones under the floor. A new house was entered with bread, an icon and a handful of ash from the old hearth.",
+   "links": [
+    "ky-dead",
+    "jz-iyaler"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1730,
+    1950
+   ],
+   "recorded": "20th century",
+   "sources": [
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Atnagulov 2007"
+   ],
+   "place": {
+    "name": "The Nagaibak villages; told of the whole people",
+    "lat": 53.55,
+    "lon": 59.45,
+    "exact": false
+   },
+   "id": "qb-ash-biru",
+   "name": "Ash biru, the giving of food",
+   "when": "in summer, and for the dead",
+   "line": "The common meal of the village, with the meat of the sacrifice boiled in cauldrons and horse races.",
+   "text": "Ash biru, 'the giving of food', is the common meal of a Nagaibak village. The meat of the animals given is boiled in cauldrons in the open and shared by all, and horse races are run. In November the related families meet for the goose help: they kill and pluck the geese together, and end the day with a supper.",
+   "links": [
+    "qb-year",
+    "qb-dead"
+   ],
+   "short": "Ash biru"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1730,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Atnagulov 2007"
+   ],
+   "id": "qb-origin",
+   "name": "The queen's guard",
+   "kind": "tale",
+   "line": "The Nagaibaks tell that they come from Nogais, the guard of Queen Söyembikä.",
+   "text": "The Nagaibaks tell that their forefathers were Nogais, and in some tellings the guard that came to Kazan with Queen Söyembikä. They were baptised after the city fell. Their name is taken from a forefather Nagaybak, or from the fort on the Ik.",
+   "links": [
+    "kw-syuyumbike"
+   ]
+  }
+ ]
+}

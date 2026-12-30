@@ -1,0 +1,2230 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "khanty",
+  "order": 61,
+  "name": "Khanty",
+  "native": "Ханты",
+  "family": "Uralic",
+  "branch": "Khanty",
+  "centre": {
+   "lat": 62.0,
+   "lon": 69.5
+  },
+  "years": [
+   1000,
+   1950
+  ],
+  "forms": [
+   "Ханты, Кантэк, Хантэ (their own names)",
+   "Ostyaks (older Russian and Western writers)"
+  ],
+  "span": "From the first notices about the year 1000 to the sacrifices recorded up to 1950",
+  "lands": "The Ob from the Vakh to its mouth, with the lower Irtysh and the tributaries Kazym, Yugan, Agan, Tromyogan and Vasyugan.",
+  "summary": "The Khanty live along the Ob and its tributaries over more than a thousand kilometres, fishers on the great river and hunters and reindeer keepers on the side streams. Their dialects differ so far that north and east hardly understand each other, and each river has its own gods beside the shared ones. In the north the family of gods is the same as among the Mansi under Khanty names: Torum above, the mother Kaltas, the rider Ort-iki. In the east, on the Yugan and the Vakh, an older pattern shows, with the mother of fire and the Old Man of the river foremost and the shaman's drum more in use. This page tells what the Khanty share. Each division has a page of its own.",
+  "witnesses": [
+   "Siberian chronicles.",
+   "Novitsky, 1715.",
+   "Castrén, 1845.",
+   "Patkanov, 1888.",
+   "Karjalainen, 1898-1902.",
+   "Chernetsov, 1930s.",
+   "Steinitz, 1935-1937."
+  ],
+  "timeline": [
+   {
+    "when": "1483",
+    "year": 1483,
+    "text": "Moscow's army reaches the Ob princes."
+   },
+   {
+    "when": "1585",
+    "year": 1585,
+    "text": "The princes of the lower Irtysh and Ob submit after Yermak."
+   },
+   {
+    "when": "1712",
+    "year": 1712,
+    "text": "Filofey burns the Old Man of the Ob at Belogorye."
+   },
+   {
+    "when": "1715",
+    "year": 1715,
+    "text": "Novitsky writes 'A Short Description of the Ostyak People'."
+   },
+   {
+    "when": "1898",
+    "year": 1898,
+    "text": "Karjalainen begins four years among the Khanty."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      62.69,
+      65.87
+     ],
+     [
+      62.69,
+      65.87
+     ],
+     [
+      62.97,
+      66.17
+     ],
+     [
+      62.97,
+      66.17
+     ],
+     [
+      62.97,
+      66.17
+     ],
+     [
+      66.35,
+      66.94
+     ],
+     [
+      66.35,
+      66.94
+     ],
+     [
+      66.35,
+      66.94
+     ],
+     [
+      66.93,
+      66.98
+     ],
+     [
+      66.93,
+      66.98
+     ],
+     [
+      68.18,
+      66.92
+     ],
+     [
+      68.18,
+      66.92
+     ],
+     [
+      68.18,
+      66.92
+     ],
+     [
+      68.4,
+      66.85
+     ],
+     [
+      68.4,
+      66.85
+     ],
+     [
+      68.4,
+      66.85
+     ],
+     [
+      68.88,
+      66.56
+     ],
+     [
+      68.88,
+      66.56
+     ],
+     [
+      68.88,
+      66.56
+     ],
+     [
+      69.36,
+      66.14
+     ],
+     [
+      69.36,
+      66.14
+     ],
+     [
+      70.0,
+      65.67
+     ],
+     [
+      70.0,
+      65.67
+     ],
+     [
+      70.0,
+      65.67
+     ],
+     [
+      70.11,
+      65.56
+     ],
+     [
+      70.11,
+      65.56
+     ],
+     [
+      70.11,
+      65.56
+     ],
+     [
+      70.15,
+      65.46
+     ],
+     [
+      70.15,
+      65.46
+     ],
+     [
+      70.15,
+      65.46
+     ],
+     [
+      70.13,
+      65.42
+     ],
+     [
+      70.13,
+      65.41
+     ],
+     [
+      70.13,
+      65.41
+     ],
+     [
+      70.13,
+      65.4
+     ],
+     [
+      70.13,
+      65.4
+     ],
+     [
+      70.13,
+      65.39
+     ],
+     [
+      70.13,
+      65.39
+     ],
+     [
+      70.13,
+      65.38
+     ],
+     [
+      70.14,
+      65.38
+     ],
+     [
+      70.14,
+      65.38
+     ],
+     [
+      70.14,
+      65.37
+     ],
+     [
+      70.14,
+      65.37
+     ],
+     [
+      70.15,
+      65.36
+     ],
+     [
+      70.15,
+      65.36
+     ],
+     [
+      70.15,
+      65.36
+     ],
+     [
+      70.69,
+      65.03
+     ],
+     [
+      70.7,
+      65.02
+     ],
+     [
+      70.7,
+      65.02
+     ],
+     [
+      70.7,
+      65.02
+     ],
+     [
+      70.71,
+      65.02
+     ],
+     [
+      70.94,
+      64.98
+     ],
+     [
+      70.94,
+      64.98
+     ],
+     [
+      70.94,
+      64.98
+     ],
+     [
+      71.28,
+      64.8
+     ],
+     [
+      71.28,
+      64.8
+     ],
+     [
+      72.97,
+      63.69
+     ],
+     [
+      72.97,
+      63.69
+     ],
+     [
+      72.97,
+      63.69
+     ],
+     [
+      72.95,
+      63.51
+     ],
+     [
+      72.95,
+      63.51
+     ],
+     [
+      72.95,
+      63.51
+     ],
+     [
+      72.71,
+      63.26
+     ],
+     [
+      72.71,
+      63.26
+     ],
+     [
+      72.71,
+      63.25
+     ],
+     [
+      72.7,
+      63.25
+     ],
+     [
+      72.7,
+      63.24
+     ],
+     [
+      72.7,
+      63.24
+     ],
+     [
+      72.7,
+      63.24
+     ],
+     [
+      72.7,
+      63.23
+     ],
+     [
+      72.7,
+      63.23
+     ],
+     [
+      72.7,
+      63.22
+     ],
+     [
+      72.7,
+      63.22
+     ],
+     [
+      72.7,
+      63.21
+     ],
+     [
+      72.7,
+      63.21
+     ],
+     [
+      72.71,
+      63.2
+     ],
+     [
+      72.71,
+      63.2
+     ],
+     [
+      72.71,
+      63.19
+     ],
+     [
+      72.72,
+      63.19
+     ],
+     [
+      72.72,
+      63.19
+     ],
+     [
+      72.72,
+      63.18
+     ],
+     [
+      72.73,
+      63.18
+     ],
+     [
+      72.73,
+      63.18
+     ],
+     [
+      72.74,
+      63.18
+     ],
+     [
+      72.74,
+      63.18
+     ],
+     [
+      72.75,
+      63.18
+     ],
+     [
+      72.75,
+      63.18
+     ],
+     [
+      72.76,
+      63.18
+     ],
+     [
+      72.76,
+      63.18
+     ],
+     [
+      72.77,
+      63.18
+     ],
+     [
+      72.77,
+      63.18
+     ],
+     [
+      72.91,
+      63.25
+     ],
+     [
+      72.91,
+      63.25
+     ],
+     [
+      72.91,
+      63.25
+     ],
+     [
+      73.13,
+      63.22
+     ],
+     [
+      73.13,
+      63.22
+     ],
+     [
+      73.14,
+      63.22
+     ],
+     [
+      73.14,
+      63.22
+     ],
+     [
+      73.15,
+      63.22
+     ],
+     [
+      73.15,
+      63.22
+     ],
+     [
+      73.46,
+      63.34
+     ],
+     [
+      73.46,
+      63.34
+     ],
+     [
+      73.46,
+      63.34
+     ],
+     [
+      73.81,
+      63.13
+     ],
+     [
+      73.81,
+      63.13
+     ],
+     [
+      73.81,
+      63.13
+     ],
+     [
+      74.06,
+      63.04
+     ],
+     [
+      74.06,
+      63.04
+     ],
+     [
+      74.06,
+      63.04
+     ],
+     [
+      75.56,
+      62.75
+     ],
+     [
+      75.56,
+      62.75
+     ],
+     [
+      77.43,
+      62.52
+     ],
+     [
+      77.43,
+      62.52
+     ],
+     [
+      77.68,
+      62.46
+     ],
+     [
+      77.68,
+      62.46
+     ],
+     [
+      77.68,
+      62.46
+     ],
+     [
+      77.81,
+      62.37
+     ],
+     [
+      77.81,
+      62.37
+     ],
+     [
+      77.81,
+      62.37
+     ],
+     [
+      77.82,
+      62.33
+     ],
+     [
+      77.82,
+      62.33
+     ],
+     [
+      77.83,
+      62.32
+     ],
+     [
+      77.83,
+      62.32
+     ],
+     [
+      77.83,
+      62.31
+     ],
+     [
+      77.83,
+      62.31
+     ],
+     [
+      77.84,
+      62.31
+     ],
+     [
+      77.84,
+      62.3
+     ],
+     [
+      77.85,
+      62.3
+     ],
+     [
+      77.85,
+      62.3
+     ],
+     [
+      77.86,
+      62.3
+     ],
+     [
+      77.86,
+      62.3
+     ],
+     [
+      77.87,
+      62.3
+     ],
+     [
+      77.87,
+      62.3
+     ],
+     [
+      77.88,
+      62.3
+     ],
+     [
+      77.88,
+      62.3
+     ],
+     [
+      77.89,
+      62.3
+     ],
+     [
+      77.89,
+      62.3
+     ],
+     [
+      77.9,
+      62.3
+     ],
+     [
+      78.16,
+      62.46
+     ],
+     [
+      78.16,
+      62.46
+     ],
+     [
+      78.16,
+      62.46
+     ],
+     [
+      79.5,
+      62.34
+     ],
+     [
+      79.5,
+      62.34
+     ],
+     [
+      79.5,
+      62.34
+     ],
+     [
+      80.1,
+      62.16
+     ],
+     [
+      80.1,
+      62.16
+     ],
+     [
+      80.1,
+      62.16
+     ],
+     [
+      80.38,
+      62.0
+     ],
+     [
+      80.38,
+      62.0
+     ],
+     [
+      80.38,
+      62.0
+     ],
+     [
+      81.0,
+      61.44
+     ],
+     [
+      81.0,
+      61.44
+     ],
+     [
+      81.0,
+      61.44
+     ],
+     [
+      80.97,
+      58.77
+     ],
+     [
+      80.97,
+      58.77
+     ],
+     [
+      80.97,
+      58.77
+     ],
+     [
+      80.58,
+      58.72
+     ],
+     [
+      80.58,
+      58.72
+     ],
+     [
+      80.58,
+      58.72
+     ],
+     [
+      80.37,
+      58.86
+     ],
+     [
+      80.37,
+      58.87
+     ],
+     [
+      80.36,
+      58.87
+     ],
+     [
+      80.36,
+      58.87
+     ],
+     [
+      80.35,
+      58.87
+     ],
+     [
+      80.35,
+      58.87
+     ],
+     [
+      80.34,
+      58.87
+     ],
+     [
+      80.34,
+      58.87
+     ],
+     [
+      80.33,
+      58.87
+     ],
+     [
+      80.33,
+      58.87
+     ],
+     [
+      80.32,
+      58.87
+     ],
+     [
+      80.32,
+      58.87
+     ],
+     [
+      80.31,
+      58.86
+     ],
+     [
+      80.31,
+      58.86
+     ],
+     [
+      80.31,
+      58.86
+     ],
+     [
+      80.3,
+      58.85
+     ],
+     [
+      80.3,
+      58.85
+     ],
+     [
+      80.3,
+      58.85
+     ],
+     [
+      80.3,
+      58.84
+     ],
+     [
+      80.29,
+      58.84
+     ],
+     [
+      80.29,
+      58.83
+     ],
+     [
+      80.29,
+      58.83
+     ],
+     [
+      80.29,
+      58.82
+     ],
+     [
+      80.29,
+      58.82
+     ],
+     [
+      80.29,
+      58.81
+     ],
+     [
+      80.29,
+      58.81
+     ],
+     [
+      80.3,
+      58.8
+     ],
+     [
+      80.3,
+      58.8
+     ],
+     [
+      80.33,
+      58.74
+     ],
+     [
+      80.33,
+      58.74
+     ],
+     [
+      80.33,
+      58.74
+     ],
+     [
+      80.33,
+      58.47
+     ],
+     [
+      80.33,
+      58.47
+     ],
+     [
+      80.33,
+      58.47
+     ],
+     [
+      80.1,
+      58.24
+     ],
+     [
+      80.1,
+      58.24
+     ],
+     [
+      80.1,
+      58.24
+     ],
+     [
+      78.97,
+      57.84
+     ],
+     [
+      78.97,
+      57.84
+     ],
+     [
+      78.97,
+      57.84
+     ],
+     [
+      78.71,
+      57.8
+     ],
+     [
+      78.71,
+      57.8
+     ],
+     [
+      78.71,
+      57.8
+     ],
+     [
+      76.31,
+      57.8
+     ],
+     [
+      76.31,
+      57.8
+     ],
+     [
+      76.31,
+      57.8
+     ],
+     [
+      74.82,
+      58.11
+     ],
+     [
+      74.82,
+      58.11
+     ],
+     [
+      74.82,
+      58.11
+     ],
+     [
+      74.56,
+      58.34
+     ],
+     [
+      74.56,
+      58.34
+     ],
+     [
+      74.56,
+      58.34
+     ],
+     [
+      74.5,
+      58.66
+     ],
+     [
+      74.5,
+      58.66
+     ],
+     [
+      74.5,
+      58.66
+     ],
+     [
+      74.59,
+      59.0
+     ],
+     [
+      74.59,
+      59.0
+     ],
+     [
+      74.59,
+      59.01
+     ],
+     [
+      74.59,
+      59.01
+     ],
+     [
+      74.59,
+      59.02
+     ],
+     [
+      74.59,
+      59.02
+     ],
+     [
+      74.59,
+      59.03
+     ],
+     [
+      74.59,
+      59.03
+     ],
+     [
+      74.59,
+      59.03
+     ],
+     [
+      74.58,
+      59.04
+     ],
+     [
+      74.58,
+      59.04
+     ],
+     [
+      74.58,
+      59.05
+     ],
+     [
+      74.57,
+      59.05
+     ],
+     [
+      74.57,
+      59.05
+     ],
+     [
+      74.56,
+      59.05
+     ],
+     [
+      74.56,
+      59.06
+     ],
+     [
+      74.55,
+      59.06
+     ],
+     [
+      74.55,
+      59.06
+     ],
+     [
+      74.54,
+      59.06
+     ],
+     [
+      74.54,
+      59.06
+     ],
+     [
+      74.53,
+      59.06
+     ],
+     [
+      74.07,
+      58.99
+     ],
+     [
+      74.06,
+      58.99
+     ],
+     [
+      74.06,
+      58.99
+     ],
+     [
+      74.05,
+      58.99
+     ],
+     [
+      73.56,
+      58.74
+     ],
+     [
+      73.56,
+      58.74
+     ],
+     [
+      73.56,
+      58.74
+     ],
+     [
+      73.08,
+      58.6
+     ],
+     [
+      73.08,
+      58.6
+     ],
+     [
+      73.08,
+      58.6
+     ],
+     [
+      72.14,
+      58.5
+     ],
+     [
+      72.14,
+      58.5
+     ],
+     [
+      72.14,
+      58.5
+     ],
+     [
+      72.05,
+      58.56
+     ],
+     [
+      72.05,
+      58.57
+     ],
+     [
+      72.05,
+      58.57
+     ],
+     [
+      72.04,
+      58.57
+     ],
+     [
+      72.04,
+      58.57
+     ],
+     [
+      72.03,
+      58.57
+     ],
+     [
+      72.03,
+      58.57
+     ],
+     [
+      72.02,
+      58.57
+     ],
+     [
+      72.02,
+      58.57
+     ],
+     [
+      72.01,
+      58.57
+     ],
+     [
+      72.01,
+      58.57
+     ],
+     [
+      72.0,
+      58.57
+     ],
+     [
+      71.78,
+      58.47
+     ],
+     [
+      71.78,
+      58.47
+     ],
+     [
+      71.78,
+      58.47
+     ],
+     [
+      70.31,
+      58.25
+     ],
+     [
+      70.31,
+      58.25
+     ],
+     [
+      67.66,
+      57.53
+     ],
+     [
+      67.66,
+      57.53
+     ],
+     [
+      67.66,
+      57.53
+     ],
+     [
+      67.4,
+      57.5
+     ],
+     [
+      67.4,
+      57.5
+     ],
+     [
+      67.4,
+      57.5
+     ],
+     [
+      67.22,
+      57.54
+     ],
+     [
+      67.22,
+      57.54
+     ],
+     [
+      67.22,
+      57.54
+     ],
+     [
+      67.11,
+      57.65
+     ],
+     [
+      67.11,
+      57.65
+     ],
+     [
+      67.11,
+      57.65
+     ],
+     [
+      67.08,
+      57.84
+     ],
+     [
+      67.08,
+      57.84
+     ],
+     [
+      67.08,
+      57.84
+     ],
+     [
+      67.11,
+      58.03
+     ],
+     [
+      67.11,
+      58.03
+     ],
+     [
+      67.11,
+      58.03
+     ],
+     [
+      67.36,
+      58.41
+     ],
+     [
+      67.36,
+      58.41
+     ],
+     [
+      67.36,
+      58.41
+     ],
+     [
+      67.76,
+      58.8
+     ],
+     [
+      67.76,
+      58.8
+     ],
+     [
+      67.76,
+      58.8
+     ],
+     [
+      68.07,
+      59.24
+     ],
+     [
+      68.07,
+      59.24
+     ],
+     [
+      68.07,
+      59.25
+     ],
+     [
+      68.41,
+      60.06
+     ],
+     [
+      68.41,
+      60.07
+     ],
+     [
+      68.41,
+      60.07
+     ],
+     [
+      68.41,
+      60.08
+     ],
+     [
+      68.41,
+      60.08
+     ],
+     [
+      68.41,
+      60.09
+     ],
+     [
+      68.41,
+      60.09
+     ],
+     [
+      68.41,
+      60.1
+     ],
+     [
+      68.41,
+      60.1
+     ],
+     [
+      68.41,
+      60.11
+     ],
+     [
+      68.41,
+      60.11
+     ],
+     [
+      68.4,
+      60.11
+     ],
+     [
+      68.4,
+      60.12
+     ],
+     [
+      68.39,
+      60.12
+     ],
+     [
+      68.39,
+      60.12
+     ],
+     [
+      68.39,
+      60.13
+     ],
+     [
+      68.38,
+      60.13
+     ],
+     [
+      68.19,
+      60.2
+     ],
+     [
+      68.19,
+      60.2
+     ],
+     [
+      68.19,
+      60.2
+     ],
+     [
+      68.0,
+      60.37
+     ],
+     [
+      68.0,
+      60.37
+     ],
+     [
+      68.0,
+      60.37
+     ],
+     [
+      67.33,
+      61.2
+     ],
+     [
+      67.33,
+      61.21
+     ],
+     [
+      67.33,
+      61.21
+     ],
+     [
+      67.32,
+      61.21
+     ],
+     [
+      66.93,
+      61.5
+     ],
+     [
+      66.93,
+      61.5
+     ],
+     [
+      66.92,
+      61.51
+     ],
+     [
+      66.92,
+      61.51
+     ],
+     [
+      66.91,
+      61.51
+     ],
+     [
+      66.91,
+      61.51
+     ],
+     [
+      66.91,
+      61.51
+     ],
+     [
+      66.76,
+      61.52
+     ],
+     [
+      66.75,
+      61.52
+     ],
+     [
+      66.75,
+      61.52
+     ],
+     [
+      66.75,
+      61.52
+     ],
+     [
+      66.74,
+      61.52
+     ],
+     [
+      66.22,
+      61.36
+     ],
+     [
+      66.22,
+      61.36
+     ],
+     [
+      66.22,
+      61.36
+     ],
+     [
+      65.67,
+      61.41
+     ],
+     [
+      65.67,
+      61.41
+     ],
+     [
+      65.67,
+      61.41
+     ],
+     [
+      65.44,
+      61.5
+     ],
+     [
+      65.44,
+      61.5
+     ],
+     [
+      65.44,
+      61.5
+     ],
+     [
+      65.31,
+      61.65
+     ],
+     [
+      65.3,
+      61.66
+     ],
+     [
+      65.3,
+      61.66
+     ],
+     [
+      65.3,
+      61.66
+     ],
+     [
+      65.29,
+      61.66
+     ],
+     [
+      63.53,
+      62.51
+     ],
+     [
+      63.53,
+      62.51
+     ],
+     [
+      63.53,
+      62.51
+     ],
+     [
+      63.44,
+      62.7
+     ],
+     [
+      63.44,
+      62.7
+     ],
+     [
+      63.44,
+      62.7
+     ],
+     [
+      63.42,
+      62.93
+     ],
+     [
+      63.42,
+      62.93
+     ],
+     [
+      63.42,
+      62.93
+     ],
+     [
+      63.51,
+      63.91
+     ],
+     [
+      63.51,
+      63.91
+     ],
+     [
+      63.51,
+      63.91
+     ],
+     [
+      63.59,
+      63.99
+     ],
+     [
+      63.6,
+      63.99
+     ],
+     [
+      63.6,
+      63.99
+     ],
+     [
+      63.6,
+      64.0
+     ],
+     [
+      63.6,
+      64.0
+     ],
+     [
+      63.61,
+      64.01
+     ],
+     [
+      63.61,
+      64.01
+     ],
+     [
+      63.61,
+      64.02
+     ],
+     [
+      63.61,
+      64.02
+     ],
+     [
+      63.61,
+      64.02
+     ],
+     [
+      63.61,
+      64.03
+     ],
+     [
+      63.61,
+      64.03
+     ],
+     [
+      63.61,
+      64.04
+     ],
+     [
+      63.6,
+      64.04
+     ],
+     [
+      63.6,
+      64.05
+     ],
+     [
+      63.6,
+      64.05
+     ],
+     [
+      63.6,
+      64.06
+     ],
+     [
+      63.59,
+      64.06
+     ],
+     [
+      63.59,
+      64.06
+     ],
+     [
+      63.59,
+      64.06
+     ],
+     [
+      63.58,
+      64.07
+     ],
+     [
+      63.58,
+      64.07
+     ],
+     [
+      63.5,
+      64.1
+     ],
+     [
+      63.5,
+      64.1
+     ],
+     [
+      63.5,
+      64.1
+     ],
+     [
+      63.3,
+      64.45
+     ],
+     [
+      63.3,
+      64.45
+     ],
+     [
+      62.69,
+      65.87
+     ],
+     [
+      62.69,
+      65.87
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Khanty of the Koda principality, the Khanty of the Kazym and the Khanty of the middle Ob."
+  },
+  "covers": [
+   "koda",
+   "obdorsk-khanty",
+   "kazym-khanty",
+   "middle-ob-khanty",
+   "southern-khanty",
+   "surgut-khanty",
+   "salym-khanty",
+   "vakh-khanty",
+   "vasyugan-khanty"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-torum",
+   "name": "Torum",
+   "forms": [
+    "Num-Torum",
+    "Num-Turem",
+    "Sanki (Vasyugan and Vakh)",
+    "Yem-Sanki"
+   ],
+   "line": "The sky and its god, the bright father above the seventh layer.",
+   "text": "Torum is the sky, the weather and the high god at once. The northern Khanty call him Num-Torum, 'Torum above', and tell of him what the Mansi tell: the house of gold, the staff, the chain, the seven sons. The eastern Khanty say Sanki, 'the bright one', 'light'. He does not come near and is not pictured. He is spoken to at sunrise, facing east, and on a high open place a white reindeer or horse is given him, or white cloth tied to a birch. His oath is the gravest. 'Torum sees', people say, when a wrong is hidden.",
+   "links": [
+    "jl-numi-torum",
+    "jj-three-worlds",
+    "kh-kaltas"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-kaltas",
+   "name": "Kaltas and Anki-Pugos",
+   "forms": [
+    "Kaltas-anki",
+    "Kaltas-imi",
+    "Anki-Pugos",
+    "Pugos-anki"
+   ],
+   "line": "The mother who gives children: Kaltas in the north, Pugos in the east, who sends souls down the sunbeams.",
+   "text": "The northern Khanty honour Kaltas-anki, 'Mother Kaltas', as the Mansi do. The eastern Khanty call the giver of life Anki-Pugos or Pugos-anki. She lives in the east or south-east, where the sun rises, or in other tellings in the sky or on the upper Vakh, in a golden house with seven cradles or with a tree whose every leaf is a soul. When a child is to be born she lets a soul slide down a sunbeam or sends it by a small bird, and she decides its length of days by rocking the cradle, so many times, so many years. Women pray to her at births with kerchiefs, and the afterbirth is hung in a birch-bark box in a tree for her. She is called the mother of fire as well.",
+   "links": [
+    "jl-kaltash",
+    "jj-golden-woman",
+    "kn-kaltysyany"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-ort-iki",
+   "name": "Ort-iki, the Golden Prince",
+   "forms": [
+    "Ort-iki",
+    "Sorni-Khon-iki",
+    "Kon-iki",
+    "Mir-savitte-kho",
+    "As-tyi-iki"
+   ],
+   "line": "The youngest son, rider of the white horse, whom the Khanty call 'the master' and 'the golden king'.",
+   "text": "The rider who goes round the world each night is known to the Khanty as Ort-iki, 'the Master Old Man', Sorni-Khon, 'the Golden King', and Mir-savitte-kho, 'the man who watches the world'. He holds the same place as among the Mansi: youngest son of the sky, set over people, the god to whom prayers are most often spoken. His seat among the Khanty is at the mouth of the Irtysh, the old holy place of Belogorye, where he is called As-tyi-iki, 'the Old Man of the upper Ob', and on the Kazym the people say that their goddess is his kin. A white horse, or cloth sewn with a horseman, is his gift.",
+   "links": [
+    "jl-mir-susne-khum",
+    "kn-belogorye",
+    "jl-cloths"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-khin-iki",
+   "name": "Khin-iki",
+   "forms": [
+    "Khin-iki",
+    "Kul",
+    "Kyn-lung",
+    "Illi-iki"
+   ],
+   "line": "The Old Man of sickness, lord of the land of the dead at the mouth of the Ob.",
+   "text": "Khin-iki, 'the Sickness Old Man', rules below and in the north. He is a son or brother of Torum who was set to keep the dead and to take from the living those whom Torum names. His servants carry sickness upriver in boats that no one sees. His image wore black, and black cloth and a dark reindeer were given him in the evening on the downstream side of the village. The eastern Khanty call the same power Kyn-lung or simply Kul. His seat on the lower Ob was known to every Khanty, and boats passing it kept silence.",
+   "links": [
+    "jl-kul-otyr",
+    "kh-lower-world",
+    "kk-obdorsk-gods"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-as-iki",
+   "name": "The Old Man of the Ob",
+   "forms": [
+    "As-iki",
+    "Yink-iki"
+   ],
+   "line": "The giver of fish, who sits at the river's mouth and drives the shoals upstream.",
+   "text": "The Old Man of the Ob lives where the river enters the sea, or in a deep place of the middle river. He is the master of the fish, and each spring he opens the weir and sends them up. Every fishing village gave him the first catch and, when the ice went out, a reindeer whose blood ran into the water. His image, Novitsky writes, had a nose of tin and eyes of glass, and nets full of fish were hung before it. Its breast was golden, and people might borrow from its gold in a bad year and give it back in a good one. When the fishing failed the people scolded him, dragged the image about and beat it, and when it mended they dressed it anew.",
+   "links": [
+    "kn-belogorye",
+    "jl-vit-khon",
+    "kh-yink"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-nay-imi",
+   "name": "Nay-imi, the fire",
+   "forms": [
+    "Nay-imi",
+    "Nay-anki",
+    "Tut-imi"
+   ],
+   "line": "The Fire Woman in her red kerchief, who is fed first and never cut with iron.",
+   "text": "Fire is a woman to the Khanty also, Nay-imi or the Fire Mother. The eastern Khanty hold her very high, as daughter or sister of Torum, and have places sacred to her where a fire has burnt since the first days. In each house she is fed with fat and given red cloth and kerchiefs, which are laid in the flame. She guards the house against evil and speaks by crackling. The same rules protect her as among the Mansi: no sharp iron, no spitting, no stepping over.",
+   "links": [
+    "jl-nay-ekva",
+    "kq-yugan"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-sun-moon",
+   "name": "Sun and moon",
+   "forms": [
+    "Khatl-imi",
+    "Tylas-iki"
+   ],
+   "line": "The Sun Woman and the Moon Old Man, to whom health and the count of days belong.",
+   "text": "The Khanty bow to the Sun Woman at her rising and ask health of her. The cuckoo and the crow are her birds. The Moon Old Man keeps the months. When the moon is eclipsed, something is eating him, and men shoot arrows and beat kettles. The spots are two children who laughed at him, or a man he took up.",
+   "links": [
+    "jl-sun-moon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-yink",
+   "name": "Water spirits",
+   "forms": [
+    "Yink-lung",
+    "Yink-vort"
+   ],
+   "line": "The owners of each river reach and lake, who take a share of fish and sometimes a swimmer.",
+   "text": "Besides the great Old Man of the Ob, each stretch of water has its own lung, a spirit owner. Fishermen drop a coin, a piece of bread or a splash of drink before they set the weir. Certain whirlpools and deep holes are his house, and there no net is cast and no one speaks loudly. He looks like a man with long hair, or a pike of great size with moss on its head.",
+   "links": [
+    "kh-as-iki",
+    "jl-vit-khon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-forest",
+   "name": "The forest people and the forest giant",
+   "forms": [
+    "Vont-lung",
+    "Meng-iki",
+    "Miskhu",
+    "Sevs"
+   ],
+   "line": "The owners of the game, the wild giants and the hairy forest thing that whistles.",
+   "text": "The forest has its owners, Vont-lung, to whom a hunter gives the first of his catch at a marked tree. The meng or menk are giants of the first age, known as among the Mansi. The mis are the rich and kindly hidden folk. Sevs, or the Yugan people's forest thing, has a pointed head and red eyes, walks with long steps and whistles, and steals from traps. Against all of them the hunter keeps to the rules: he shares, he does not boast, and he leaves the camp clean. The word for a spirit changes with the dialect: lungkh in the north, tonkh on the Irtysh, lung, lunk or yungk in the east.",
+   "links": [
+    "jl-menkv",
+    "jl-mis"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "karjalainen",
+    "patkanov",
+    "novitsky"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-holy-animals",
+   "name": "The holy animals",
+   "line": "The bear above all, and the elk, frog, pike, swan and beaver, each the forebear of some kin.",
+   "text": "Beside the bear, whom all honour, each group of Khanty holds an animal as forebear and does not kill or eat it. The people of the Vasyugan and Yugan are divided into the kin of the Bear, the Elk and the Beaver. Elsewhere the frog is 'the woman who lives among the tussocks', a giver of family happiness, sewn in beads on women's sleeves. The pike may not be cut by women. The swan and the loon carry souls. The elk, 'the long-legged one', has his own small feast when one is killed, and his bones are sunk in water.",
+   "links": [
+    "jj-bear-feast",
+    "jj-moieties"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Sokolova 2009",
+    "Kulemzin 1984"
+   ],
+   "id": "kh-crow-day",
+   "name": "Crow Day",
+   "forms": [
+    "Vurna khatl"
+   ],
+   "place": {
+    "name": "The Khanty land; told of the whole people",
+    "lat": 61.94,
+    "lon": 69.85,
+    "exact": false
+   },
+   "when": "7 April",
+   "line": "The spring feast of women, when the crow comes back.",
+   "text": "The northern Khanty keep Crow Day as the Mansi do. The crow of the song flies in, sits on the rotting cradle shavings to warm her frozen feet and caws that with her coming little girls and boys shall be born. The women set out tables on the snow, tie cloths to the birches, and dance with their kerchiefs drawn over their faces. The feast is recorded only in the north.",
+   "links": [
+    "jm-crow-day",
+    "kh-kaltas"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Sokolova 2009",
+    "Kulemzin 1984"
+   ],
+   "id": "kh-river-feasts",
+   "name": "The gifts to the river and the fire",
+   "place": {
+    "name": "The Khanty land; told of the whole people",
+    "lat": 61.85,
+    "lon": 69.51,
+    "exact": false
+   },
+   "when": "at ice-out, before the autumn fishing and at first snow",
+   "line": "The fishing and hunting year opens and closes with a shared offering.",
+   "text": "When the ice has gone and before the weirs are set, the men of a village gather on the bank with the keeper of the local guardian. A reindeer, or among the southern Khanty a horse or a cock, is killed, and the blood is let run into the water with words for the Old Man of the river. The meat is boiled and eaten on the spot. The same is done in autumn before the men leave for the hunting grounds, this time at the storehouse of the guardian, with vows of furs. The reindeer keepers hold their gathering in the dark of midwinter, when many families meet at one holy place.",
+   "links": [
+    "kh-as-iki",
+    "jj-sacrifice"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "novitsky",
+    "karjalainen"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984"
+   ],
+   "id": "kh-bear-oath",
+   "name": "The oath on the bear",
+   "place": {
+    "name": "The Khanty land; told of the whole people",
+    "lat": 61.63,
+    "lon": 69.81,
+    "exact": false
+   },
+   "line": "To bite a bear's tooth or paw and say 'May he eat me' was the strongest proof.",
+   "text": "A Khanty accused of theft or lying swore on the bear. The skin, a paw or the snout was laid out, and he bit it or cut at it with a knife, saying: 'If I am guilty, may the beast tear me so.' Russian courts in Siberia took this oath in place of the one on the cross, and officials wrote that no Ostyak would swear it falsely. The bear, the sky god's child, was let down to earth with leave to punish only those who break an oath.",
+   "links": [
+    "ko-bear-oath",
+    "jl-bear-descent"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "novitsky",
+    "karjalainen"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984"
+   ],
+   "id": "kh-lots",
+   "name": "Lots and the lifted image",
+   "place": {
+    "name": "The Khanty land; told of the whole people",
+    "lat": 61.9,
+    "lon": 69.6,
+    "exact": false
+   },
+   "line": "The god's will is asked by the weight of his image or by an axe on a cord.",
+   "text": "To learn which spirit has sent an illness or wants a gift, the keeper lifts the image or its chest while the names are spoken. At the right name it grows too heavy to raise. Others hang an axe or a knife on a cord and watch its swing, or lay a ladle on the drum. The answer names the god and the gift: a cloth, an arrow, a reindeer of such a colour.",
+   "links": [
+    "jj-shaman",
+    "jj-idols"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "patkanov",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-lower-world",
+   "name": "The land of the dead downriver",
+   "kind": "otherworld",
+   "line": "The dead go north down the Ob, to a land under the sea where everything runs backward.",
+   "text": "The dead of the Khanty and Mansi travel down the river, and so the boat is their coffin. Their country lies in the north, past the mouth of the Ob, under the earth or under the sea. A hole leads in, and at the door the lord of that land looks in his list. Life there is the mirror of this one. It is day there when it is night here, summer when it is winter, and what is broken here is whole there, so that the things laid in a grave are holed or broken. The dead live there as long as they lived on earth, but backward, growing younger and smaller, to the size of a beetle, and then nothing, or a new birth. Those who died by violence or drowning do not come there, and wander.",
+   "links": [
+    "jj-souls",
+    "jj-ittarma",
+    "kh-khin-iki",
+    "jj-three-worlds"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "patkanov",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-alvi",
+   "name": "Alvi and Imi-khily",
+   "kind": "tale",
+   "line": "The boy hero of the tales: the eastern Alvali, who brought fire and the bow, and the northern 'Granny's grandson'.",
+   "text": "The eastern Khanty tell of Alvi or Alvali, a son of Torum who lived on earth with his mother. He was a hunter of the first days who got fire for people, overcame the forest giants and the sea monsters by cunning, and at last went up to his father. The northern Khanty tell the same adventures of Imi-khily, 'the grandmother's grandson', a poor boy brought up by an old woman, who is the youngest son of the sky in his earthly childhood. The tales are told on winter nights, never in summer and never by day. Lukina takes Alvali, Alvi and Imi-khily for names of one hero, who is the youngest son of the sky.",
+   "links": [
+    "jl-mir-susne-khum",
+    "kh-ort-iki"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "patkanov",
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Karjalainen 1921",
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-tree",
+   "name": "The tree with seven branches",
+   "kind": "cosmos",
+   "line": "A larch or birch joins the worlds, and the shaman's road runs up its notches.",
+   "text": "At the centre of the world, or by the house of the mother of life, stands a tree with roots below and its crown in the sky. On its branches sit the birds that are souls. On earth the holy larch or cedar at each place of sacrifice is its likeness, and the notched pole set up for a séance is its ladder. Seven notches are cut, for the seven layers.",
+   "links": [
+    "jj-three-worlds",
+    "hz-trees"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "laterfield: Jordan and Filtchenko"
+   ],
+   "scholarship": [
+    "Jordan and Filtchenko 2005",
+    "Kulemzin 1984"
+   ],
+   "id": "kh-myg-anki",
+   "name": "Myg-anki, the Earth Mother",
+   "forms": [
+    "Myg-anki"
+   ],
+   "line": "When a house is built, coins and pots are laid beneath it to buy the ground from her.",
+   "text": "Myg-anki is the mother of the earth among the eastern Khanty. The ground belongs to her. When a house is built, coins and small pots are laid under it to buy the place from her, and nothing sharp is driven into the earth without cause.",
+   "links": [
+    "kh-kaltas"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "karjalainen"
+   ],
+   "scholarship": [
+    "Lukina 1990",
+    "Kulemzin 1984"
+   ],
+   "place": {
+    "name": "The Khanty land; told of the whole people",
+    "lat": 61.85,
+    "lon": 69.9,
+    "exact": false
+   },
+   "id": "kh-elk-feast",
+   "name": "The elk feast",
+   "when": "when an elk is killed",
+   "line": "A smaller feast than the bear's: the heads are cooked for the gods of the storehouse, and the bones are never burnt.",
+   "text": "When an elk is killed the Khanty hold a feast for it, smaller than the bear's. The head is cooked for the gods of the storehouse and eaten by the men. The bones are never burnt and the head is never given to dogs. They are sunk in water or laid up in the forest, so that the elk may come again.",
+   "links": [
+    "kh-holy-animals",
+    "jj-bear-feast"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "karjalainen",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Kulemzin 1984",
+    "Lukina 1990"
+   ],
+   "id": "kh-soul-journey",
+   "name": "The soul's last journey",
+   "kind": "otherworld",
+   "line": "Before death the soul goes round the gods of the Ob to beg for more days.",
+   "text": "When a person is near death, the soul sets out along the Ob to ask the gods for more time. It asks Kaltas at Kaltysyany whether its days are done. If she lets it pass, it goes south to the rider at Belogorye. Then, crying aloud, it turns north to the Old Man of Vezhakary, whose word weighs most, and on to Vanzevat, where two brothers decide whether it may go farther. In one telling of the northern Khanty, Kaltas refuses, the rider grants two days and the Old Man of Vezhakary three more. If the brothers of Vanzevat let it by, it leaves for the land of the dead at the river's end.",
+   "links": [
+    "kn-kaltysyany",
+    "kn-belogorye",
+    "kn-vezhakary",
+    "kn-vanzevat",
+    "kh-lower-world"
+   ]
+  }
+ ]
+}

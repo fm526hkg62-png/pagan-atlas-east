@@ -1,0 +1,411 @@
+{
+ "archaeology": {
+  "author": "Archaeology",
+  "title": "Excavation and finds",
+  "date": "various",
+  "lang": "",
+  "kind": "archaeology",
+  "note": "Excavated sanctuaries, offering places, graves and images, named with each entry."
+ },
+ "herodotus": {
+  "author": "Herodotus",
+  "title": "Histories",
+  "date": "c. 430 BCE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Book IV follows the trade road north-east from the Scythians to the Thyssagetae, Iyrcae, Argippaei and Issedones."
+ },
+ "jordanes": {
+  "author": "Jordanes",
+  "title": "Getica",
+  "date": "551",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The list of northern peoples said to have obeyed Ermanaric names the Merens, Mordens and Imniscaris."
+ },
+ "ibnfadlan": {
+  "author": "Ahmad ibn Fadlan",
+  "title": "Account of the embassy to the king of the Bulgars",
+  "date": "922",
+  "lang": "Arabic",
+  "kind": "chronicle",
+  "note": "An eyewitness on the Volga Bulgars, the Bashkirs and their neighbours."
+ },
+ "ibnrusta": {
+  "author": "Ibn Rusta and Gardizi",
+  "title": "Book of Precious Gems; Ornament of Histories",
+  "date": "c. 910-1050",
+  "lang": "Arabic and Persian",
+  "kind": "chronicle",
+  "note": "They preserve an older report on the Bulgars, Burtas and Magyars."
+ },
+ "arabgeog": {
+  "author": "Arab and Persian geographers",
+  "title": "al-Masudi, al-Biruni, al-Marwazi, Abu Hamid al-Gharnati, Yaqut and others",
+  "date": "10th-13th century",
+  "lang": "Arabic",
+  "kind": "chronicle",
+  "note": "Reports on the Bulgars, the Wisu and Yura of the north and the silent trade."
+ },
+ "joseph": {
+  "author": "Joseph, king of the Khazars",
+  "title": "Letter to Hasdai ibn Shaprut",
+  "date": "c. 960",
+  "lang": "Hebrew",
+  "kind": "chronicle",
+  "note": "Lists the peoples on the Volga who paid tribute to the Khazars."
+ },
+ "pvl": {
+  "author": "Monks of the Kiev Caves",
+  "title": "Primary Chronicle",
+  "date": "c. 1113",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "Names the peoples of the Oka and Volga, the rising of the sorcerers and the tale of the Yugra."
+ },
+ "ruschron": {
+  "author": "Russian chroniclers",
+  "title": "Laurentian, Novgorod, Nikon and Vychegda-Vym chronicles",
+  "date": "12th-17th century",
+  "lang": "Old East Slavic and Russian",
+  "kind": "chronicle",
+  "note": "Campaigns against the Mordvins, Cheremis, Yugra and Voguls, with their princes and towns."
+ },
+ "yaroslavltale": {
+  "author": "Unknown writer of Yaroslavl",
+  "title": "Tale of the Building of the Town of Yaroslavl",
+  "date": "written down in the 18th century",
+  "lang": "Russian",
+  "kind": "later_account",
+  "note": "A local tale of the Bear's Corner and the idol of Volos, set in the time of Yaroslav the Wise."
+ },
+ "rostovlives": {
+  "author": "Clergy of Rostov and Murom",
+  "title": "Lives of Leontius, Abraham of Rostov and of the princes of Murom",
+  "date": "12th-16th century",
+  "lang": "Church Slavonic",
+  "kind": "later_account",
+  "note": "Saints' lives that remember the idols and customs of the Merya and Muroma."
+ },
+ "julian": {
+  "author": "Friar Julian and Riccardus",
+  "title": "Report on Greater Hungary",
+  "date": "1236-1238",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A Dominican who found Magyar speakers by the Volga and passed through the Mordvins."
+ },
+ "rubruck": {
+  "author": "William of Rubruck and John of Plano Carpini",
+  "title": "Journeys to the Mongols",
+  "date": "1245-1255",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "They name the Moxel, the Merdas, the Bascart and the peoples of the north."
+ },
+ "epiphanius": {
+  "author": "Epiphanius the Wise",
+  "title": "Life of Stephen of Perm",
+  "date": "c. 1396",
+  "lang": "Church Slavonic",
+  "kind": "chronicle",
+  "note": "Written by a friend of the bishop. It tells of the idols of the Permians and the debate with the sorcerer Pam."
+ },
+ "simon": {
+  "author": "Metropolitans of Moscow and bishops of Perm",
+  "title": "Letters to Great Perm and Vyatka",
+  "date": "1452-1501",
+  "lang": "Russian",
+  "kind": "chronicle",
+  "note": "Letters that rebuke the worship of Voipel and the Golden Woman and the old marriage customs."
+ },
+ "unknownpeople": {
+  "author": "A writer of Novgorod",
+  "title": "On the unknown people in the eastern land",
+  "date": "late 15th century",
+  "lang": "Russian",
+  "kind": "later_account",
+  "note": "A traders' tale of the peoples beyond the Yugra."
+ },
+ "goldenbaba": {
+  "author": "Western writers on Muscovy",
+  "title": "Matthias of Miechów, Herberstein, Guagnini, Fletcher and the map makers",
+  "date": "1517-1600",
+  "lang": "Latin",
+  "kind": "later_account",
+  "note": "Reports from hearsay of the Golden Woman beyond the Urals."
+ },
+ "herberstein": {
+  "author": "Sigismund von Herberstein",
+  "title": "Notes on Muscovite Affairs",
+  "date": "1549",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "An envoy's account of the Cheremis, Mordvins and the road to the Ob."
+ },
+ "kazanhist": {
+  "author": "A writer of Moscow",
+  "title": "History of Kazan",
+  "date": "1560s",
+  "lang": "Russian",
+  "kind": "chronicle",
+  "note": "Tells of the Cheremis and of an oracle site of the Kazan land before the conquest."
+ },
+ "siberianchron": {
+  "author": "Siberian chroniclers",
+  "title": "Yesipov, Stroganov, Kungur and Remezov chronicles",
+  "date": "1630s-1700",
+  "lang": "Russian",
+  "kind": "chronicle",
+  "note": "The conquest of the Voguls and Ostyaks, with their princes, idols and shamans."
+ },
+ "olearius": {
+  "author": "Adam Olearius",
+  "title": "Travels of the Holstein embassy",
+  "date": "1647",
+  "lang": "German",
+  "kind": "chronicle",
+  "note": "He questioned a Cheremis at Kazan about his gods and sacrifices."
+ },
+ "church": {
+  "author": "Missionaries and church courts",
+  "title": "Reports, petitions and inquiries of the Orthodox mission",
+  "date": "16th-19th century",
+  "lang": "Russian",
+  "kind": "chronicle",
+  "note": "Records of baptisms, of groves cut down and of prayers held in spite of them."
+ },
+ "novitsky": {
+  "author": "Grigory Novitsky",
+  "title": "A Brief Description of the Ostyak People",
+  "date": "1715",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Written by a companion of the missionary Filofey Leshchinsky, who saw the idols before they were burnt."
+ },
+ "strahlenberg": {
+  "author": "Philipp Johann von Strahlenberg and Daniel Messerschmidt",
+  "title": "The Northern and Eastern Part of Europe and Asia; travel journal",
+  "date": "1720-1730",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "A Swedish prisoner of war and a naturalist who travelled Siberia together."
+ },
+ "mueller": {
+  "author": "Gerhard Friedrich Müller",
+  "title": "Description of the Heathen Peoples of the Kazan Province",
+  "date": "1733",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "The Cheremis, Chuvash and Votyaks described on the way to Siberia."
+ },
+ "academy": {
+  "author": "Travellers of the Academy of Sciences",
+  "title": "Journals of Lepekhin, Pallas, Rychkov, Falk and Georgi",
+  "date": "1768-1780",
+  "lang": "German and Russian",
+  "kind": "ethnography",
+  "note": "They saw sacrifices, groves and shamans among every people of the region."
+ },
+ "milkovich": {
+  "author": "K. S. Milkovich",
+  "title": "Life and beliefs of the Mordvins and Chuvash of Simbirsk province",
+  "date": "1783",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "A land surveyor's notes on prayers and gods."
+ },
+ "castren": {
+  "author": "Matthias Alexander Castrén and Antal Reguly",
+  "title": "Journeys in the north and among the Voguls",
+  "date": "1843-1849",
+  "lang": "German and Hungarian",
+  "kind": "ethnography",
+  "note": "The first linguists among the Ob-Ugrians. Reguly brought back the oldest Mansi songs."
+ },
+ "melnikov": {
+  "author": "Pavel Melnikov",
+  "title": "Sketches of the Mordvins",
+  "date": "1867",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The fullest account of the Teryukhan prayers. It is vivid, and parts of its system of gods are his own ordering."
+ },
+ "mordvinfolk": {
+  "author": "Collectors among the Mordvins",
+  "title": "Records of Mainov, Shakhmatov, Paasonen, Evsevyev and others",
+  "date": "1860-1940",
+  "lang": "Erzya",
+  "Moksha and Russian": null,
+  "kind": "ethnography",
+  "note": "Prayers, songs and descriptions of village feasts taken down from Erzya and Moksha speakers."
+ },
+ "marifolk": {
+  "author": "Collectors among the Mari",
+  "title": "Records of Nurminsky, Znamensky, Yakovlev, Kuznetsov, Vasilyev, Paasonen and others",
+  "date": "1860-1940",
+  "lang": "Mari and Russian",
+  "kind": "ethnography",
+  "note": "Prayers, lists of gods and accounts of the great sacrifices in the groves."
+ },
+ "yakovlev": {
+  "author": "Gavriil Yakovlev",
+  "title": "Religious Rites of the Cheremis",
+  "date": "1887",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Written by a Mari priest who had prayed in the groves as a boy."
+ },
+ "smirnov": {
+  "author": "Ivan Smirnov",
+  "title": "The Cheremis; The Votyaks; The Permyaks; The Mordvins",
+  "date": "1889-1895",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Four surveys by a Kazan professor, drawing on field journeys and the older records."
+ },
+ "udmurtfolk": {
+  "author": "Collectors among the Udmurts",
+  "title": "Records of Gavrilov, Vereshchagin, Pervukhin, Bogaevsky, Wichmann, Munkácsi, Luppov and others",
+  "date": "1870-1930",
+  "lang": "Udmurt and Russian",
+  "kind": "ethnography",
+  "note": "Prayers, legends and descriptions of the clan shrines and groves."
+ },
+ "komifolk": {
+  "author": "Collectors among the Komi",
+  "title": "Records of Popov, Nalimov, Sorokin, Zhakov, Fokos-Fuchs, Sidorov and others",
+  "date": "1840-1940",
+  "lang": "Komi and Russian",
+  "kind": "ethnography",
+  "note": "Myths of the two creators, hunters' lore and tales of the sorcerers."
+ },
+ "permyakfolk": {
+  "author": "Collectors among the Komi-Permyaks",
+  "title": "Records of Rogov, Smirnov, Yanovich, Teploukhov and others",
+  "date": "1850-1940",
+  "lang": "Komi-Permyak and Russian",
+  "kind": "ethnography",
+  "note": "Legends of Kudym-Osh, Pera and the Chud, and the customs of the Inva villages."
+ },
+ "gondatti": {
+  "author": "Nikolai Gondatti",
+  "title": "Traces of Paganism among the Natives of North-Western Siberia",
+  "date": "1888",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "A summer among the Mansi of the Sosva, with their gods and the bear feast."
+ },
+ "patkanov": {
+  "author": "Serafim Patkanov",
+  "title": "The Irtysh Ostyaks and their Folk Poetry",
+  "date": "1897-1900",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "Heroic songs and beliefs of the southern Khanty."
+ },
+ "munkacsi": {
+  "author": "Bernát Munkácsi",
+  "title": "Collection of Vogul Folk Poetry",
+  "date": "1892-1921",
+  "lang": "Mansi and Hungarian",
+  "kind": "ethnography",
+  "note": "Sacred songs, bear songs and myths, with Reguly's older texts."
+ },
+ "karjalainen": {
+  "author": "Kustaa Fredrik Karjalainen",
+  "title": "The Religion of the Yugra Peoples",
+  "date": "1921-1927",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "Five years among the Khanty, 1898-1902, set beside every older report."
+ },
+ "kannisto": {
+  "author": "Artturi Kannisto",
+  "title": "Materials on the Mythology of the Voguls",
+  "date": "1901-1906, printed 1958",
+  "lang": "Mansi and German",
+  "kind": "ethnography",
+  "note": "Gathered among all the Mansi groups while the southern and western ones still spoke their language."
+ },
+ "chernetsov": {
+  "author": "Valery Chernetsov and later field workers",
+  "title": "Field diaries and studies among the Mansi and Khanty",
+  "date": "1925-1970",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Chernetsov lived with the Mansi, recorded the periodic bear feast and the ideas of the souls."
+ },
+ "chuvashfolk": {
+  "author": "Collectors among the Chuvash",
+  "title": "Records of Sboev, Zolotnitsky, Magnitsky, Prokopyev, Nikolsky, Ashmarin and others",
+  "date": "1850-1930",
+  "lang": "Chuvash and Russian",
+  "kind": "ethnography",
+  "note": "Prayers, lists of gods and spirits and the order of the village sacrifices."
+ },
+ "meszaros": {
+  "author": "Gyula Mészáros",
+  "title": "Relics of the Old Chuvash Religion",
+  "date": "1909",
+  "lang": "Hungarian and Chuvash",
+  "kind": "ethnography",
+  "note": "Texts taken down among the unbaptised Chuvash."
+ },
+ "tatarfolk": {
+  "author": "Collectors among the Tatars and Kryashens",
+  "title": "Records of Nasyri, Sofiysky, Maksimov, Koblov and others",
+  "date": "1870-1920",
+  "lang": "Tatar and Russian",
+  "kind": "ethnography",
+  "note": "Beliefs in the spirits of house, water and forest, and the Kryashen sacrifices."
+ },
+ "bashkirfolk": {
+  "author": "Collectors among the Bashkirs",
+  "title": "Records of Lossievsky, Nebolsin, Burangulov, Rudenko and others",
+  "date": "1850-1940",
+  "lang": "Bashkir and Russian",
+  "kind": "ethnography",
+  "note": "The epics Ural-Batyr and Akbuzat, legends of mountains and lakes, and the old customs of the clans."
+ },
+ "harva": {
+  "author": "Uno Holmberg-Harva",
+  "title": "The Religion of the Cheremis; The Permians; The Religious Ideas of the Mordvins",
+  "date": "1914-1952",
+  "lang": "German and Finnish",
+  "kind": "ethnography",
+  "note": "Field work among the Mari and Udmurts in 1911 and 1913, and the fullest surveys of all three religions."
+ },
+ "barbaro": {
+  "author": "Josafa Barbaro",
+  "title": "Travels to Tana and Persia",
+  "date": "written c. 1488, of 1436-1452",
+  "lang": "Italian",
+  "kind": "chronicle",
+  "note": "A Venetian merchant at Tana on the Don who describes a sacrifice of the Moxii."
+ },
+ "witsen": {
+  "author": "Nicolaas Witsen",
+  "title": "North and East Tartary",
+  "date": "1692, enlarged 1705",
+  "lang": "Dutch",
+  "kind": "chronicle",
+  "note": "Reports gathered in Moscow on the Cheremis, Mordvins and the peoples of Siberia, in part after Olearius."
+ },
+ "laterfield": {
+  "author": "Later field studies",
+  "title": "Accounts by ethnographers after 1950 of customs kept from before",
+  "date": "1950s-2020s",
+  "lang": "Russian and English",
+  "kind": "ethnography",
+  "note": "Used where a tradition that was alive before 1950 was first described in full afterwards. Named with each entry."
+ },
+ "obwriters": {
+  "author": "Russian writers on the lower Ob",
+  "title": "Shavrov, Belyavsky and others",
+  "date": "1820s-1830s",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Officials and travellers who described the Obdorsk country before Castrén."
+ }
+}

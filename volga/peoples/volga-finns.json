@@ -1,0 +1,342 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "volga-finns",
+  "order": 1,
+  "name": "Finnic peoples of the Volga",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Volga Finnic",
+  "centre": {
+   "lat": 55.6,
+   "lon": 45.0
+  },
+  "years": [
+   -200,
+   1950
+  ],
+  "absences": {
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Merya, the Muroma and the Meshchera.",
+   "festival": "The feasts that are recorded stand on the pages of the peoples beneath this one, such as the Mordvins, the Erzya and the Teryukhans."
+  },
+  "forms": [
+   "Volga Finns",
+   "Поволжские финны"
+  ],
+  "span": "From the first hillforts of the Iron Age to the village prayers recorded up to 1950",
+  "lands": "The forest and forest steppe on both sides of the middle Volga, from the Oka and Lake Nero in the west to the Vyatka in the east.",
+  "summary": "The Finnic peoples of the Volga are the Mari and the Mordvins, who live there still, and the Merya, Muroma and Meshchera, who were drawn into the Russian people in the Middle Ages. Jordanes names three of them in the sixth century, and the Russian chronicle names the Merya, Muroma, Cheremis and Mordvins in the twelfth. The Meshchera appear in later chronicles. They never had a state or a priesthood set over them, and their religion was carried by the village. They prayed in fenced groves and on open fields, gave horses, bulls and geese to a god of the sky and to a host of mothers of water, forest, field and house, and fed their dead at table. Among the Mari, and in corners among the Mordvins, this was not memory but practice when the collectors came. This page tells what they held in common. Each people and each of its divisions has a page of its own.",
+  "witnesses": [
+   "Jordanes, Getica 116.",
+   "Primary Chronicle, on the peoples of the Oka and Volga.",
+   "Olearius, 1647.",
+   "Müller, 1733.",
+   "The collectors of the nineteenth and twentieth centuries."
+  ],
+  "timeline": [
+   {
+    "when": "c. 500 BCE",
+    "year": -500,
+    "text": "Hillforts of the Dyakovo and Gorodets peoples stand along the Oka and Volga."
+   },
+   {
+    "when": "551",
+    "year": 551,
+    "text": "Jordanes names the Merens, Mordens and Imniscaris."
+   },
+   {
+    "when": "c. 960",
+    "year": 960,
+    "text": "King Joseph lists the peoples of the Volga who pay him tribute."
+   },
+   {
+    "when": "1071",
+    "year": 1071,
+    "text": "Sorcerers lead a rising in the Rostov land."
+   },
+   {
+    "when": "1552",
+    "year": 1552,
+    "text": "Kazan falls to Moscow."
+   },
+   {
+    "when": "1740s",
+    "year": 1745,
+    "text": "The great campaign of baptism on the middle Volga."
+   },
+   {
+    "when": "1827-1828",
+    "year": 1827,
+    "text": "Thousands of Mari gather for prayers of all their land at Varangushi and at Kupran-Sola."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "covers": [
+   "merya",
+   "muroma",
+   "meshchera",
+   "mordvins",
+   "mari"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "harva",
+    "smirnov"
+   ],
+   "scholarship": [
+    "Holmberg 1927",
+    "Harva 1952",
+    "Honko, Timonen and Branch 1993"
+   ],
+   "id": "fz-sky",
+   "name": "The sky as god",
+   "forms": [
+    "Yumo (Mari)",
+    "Shkai, Nishke (Mordvin)"
+   ],
+   "line": "The high god of each people bears the old word for the sky itself.",
+   "text": "Among the Mari the highest god is Yumo, and the same word means the sky and the weather: 'Yumo thunders', they say, and 'Yumo rains'. It is the word that the Finns have as Jumala. The Mordvin names say the same in other words. The Moksha call him Shkai or Shkabavas, and the Erzya Nishke or Vere Pas, 'the god above'. He is prayed to first at every sacrifice, facing east, and the pale animals are his: a white horse, a white goose, a light bull. He gives rain, grain and children, and the other powers are spoken of as his family or his helpers. The collectors found that people kept him apart from the Christian God in their prayers long after they knew both.",
+   "links": [
+    "hz-yumo",
+    "hq-shkai",
+    "hq-nishke",
+    "jf-inmar",
+    "ko-yen"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "harva",
+    "smirnov"
+   ],
+   "scholarship": [
+    "Holmberg 1927",
+    "Harva 1952",
+    "Honko, Timonen and Branch 1993"
+   ],
+   "id": "fz-mothers",
+   "name": "The mothers of the world",
+   "forms": [
+    "ava (Mari, Mordvin)"
+   ],
+   "line": "Water, forest, field, fire and house each have a mother who owns them.",
+   "text": "In Mari and in both Mordvin languages the word ava means 'mother' and 'woman', and it is joined to the name of every part of the world that matters. The Mordvins pray to Vedyava, mother of water, Viryava, mother of the forest, Paksyava or Norovava, mother of the field, Kudava or Yurtava, mother of the house and yard, Varmava, mother of the wind, and Tolava, mother of fire. The Mari know Vüd Ava of the water, Mlande Ava of the earth, Tul Ava of the fire, Keche Ava of the sun and Mardezh Ava of the wind. Each owns her realm as a housewife owns her house. One asks her leave before drawing water at night, felling a tree or taking the first sheaf, and one pays her with a share. Beside the mothers stand fathers and masters of the same realms, but it is the mothers who are named first.",
+   "links": [
+    "hq-vedyava",
+    "hq-viryava",
+    "hq-norovava",
+    "hq-yurtava",
+    "hz-vud-ava",
+    "hz-mlande-ava",
+    "hz-tul-ava"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "harva",
+    "smirnov"
+   ],
+   "scholarship": [
+    "Holmberg 1927",
+    "Harva 1952",
+    "Honko, Timonen and Branch 1993"
+   ],
+   "id": "fz-keremet",
+   "name": "Keremet",
+   "forms": [
+    "keremet (Mari)",
+    "keremet (Mordvin)",
+    "kiremet (Chuvash)",
+    "lud (Udmurt)"
+   ],
+   "line": "A word, a fenced grove and a dangerous power that had to be paid.",
+   "text": "Keremet is one of the commonest words of the middle Volga and one of the hardest. It came from Arabic by way of the Bulgars and the Chuvash, where karamat meant the wonder worked by a holy man. On the Volga it names three things at once. It is a place: a small fenced grove or a single old tree, kept apart from the village, where nothing may be cut or taken. It is the power that lives there, stern and quick to send sickness on a household that neglects it. It is also the sacrifice owed to that power, most often a dark animal, a foal or a black bull, where the bright ones go to the sky. Among the Mari the keremets have names and stories, and many are said to be the spirits of chiefs and champions of old. The clergy took the word to mean the devil, and the meaning has shaded that way in places, but in the prayers a keremet is a lord to be honoured in his own enclosure.",
+   "links": [
+    "hz-keremet",
+    "hq-keremet",
+    "jv-kiremet",
+    "jf-lud"
+   ],
+   "contested": "Whether the keremet was from the first a spirit of the dead and of foreign lords, or a general name for a holy enclosure that the missions turned into something dark, is discussed. Both senses are recorded from the eighteenth century on."
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "olearius",
+    "mueller",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1927",
+    "Harva 1952"
+   ],
+   "id": "fz-grove-prayer",
+   "name": "The prayer in the grove",
+   "place": {
+    "name": "The lands of the Volga Finns; told of the whole people",
+    "lat": 55.43,
+    "lon": 44.52,
+    "exact": false
+   },
+   "line": "A fenced wood, a fire, a kettle and an animal that must shiver before it is given.",
+   "text": "The form of the great prayer is the same from the Oka to the Vyatka. The place is a grove or a field outside the village, often fenced, with one tree that stands for the god addressed. The people wash and put on white. Elders chosen for the day lead the animal to the tree and pour water over its back. If it shivers, the god has taken it, and if it stands still the water is poured again. It is killed so that the blood runs on the ground or into the fire, the meat is boiled in great kettles, and pieces of every part are cut for the god and hung up or burnt with bread and drink. Then the elder prays aloud, a long prayer asking for grain, cattle, bees, children and peace, and the people kneel and answer. All eat together on the grass, and bones and hide are burnt or hung in the tree. Olearius heard of such a sacrifice from a Mari at Kazan in the 1630s, with a hide on a pole and meat and mead thrown into the fire, and Müller saw the whole rite a century later.",
+   "links": [
+    "hz-kusoto",
+    "hz-kumaltysh",
+    "hq-ozks",
+    "jv-uchuk"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "olearius",
+    "mueller",
+    "harva"
+   ],
+   "scholarship": [
+    "Holmberg 1927",
+    "Harva 1952"
+   ],
+   "id": "fz-dead-at-table",
+   "name": "The dead at table",
+   "place": {
+    "name": "The lands of the Volga Finns; told of the whole people",
+    "lat": 55.79,
+    "lon": 44.74,
+    "exact": false
+   },
+   "line": "At the feasts of remembrance the dead are called by name, fed, and walked back to the graveyard.",
+   "text": "The Volga Finns kept their dead close. On the third, seventh and fortieth day after a death, and at set days of the year, the family lays the table and calls the dead by name to eat and drink. A candle is lit for each of them, and a share of every dish is put aside and later carried out to the dogs: if the dogs fight over it, the dead are pleased. At the fortieth day the Mari and the Mordvins both choose a living person to stand for the one who has died. He or she wears the dead person's clothes, is led in from the graveyard, is seated in the place of honour, tells how things go in the other world, blesses the household and is walked back with songs. After that day the dead person joins the elders of the kin, who are prayed to for the health of cattle and children.",
+   "links": [
+    "hz-dead-feast",
+    "hq-dead-feast",
+    "jv-yupa"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    350,
+    551
+   ],
+   "recorded": "551",
+   "sources": [
+    "jordanes: 116"
+   ],
+   "scholarship": [
+    "Napolskikh 1991",
+    "Golubeva 1979",
+    "Ryabinin 1997"
+   ],
+   "id": "fz-list",
+   "name": "The peoples in Ermanaric's list",
+   "forms": [
+    "Merens",
+    "Mordens",
+    "Imniscaris"
+   ],
+   "kind": "tale",
+   "line": "The oldest names of the Volga Finns stand in a Gothic king's roll of subjects.",
+   "text": "Jordanes, writing in 551, gives a list of northern peoples whom the Gothic king Ermanaric was said to have subdued two centuries before. Among them are the Merens, the Mordens and the Imniscaris. The first two are the Merya and the Mordvins. The third is most often read as a copyist's form of the name by which the Russians later knew the Mari, the Cheremis. Whatever the Goths truly ruled, the list shows that a road of trade and report ran from the Black Sea up to the forests of the Volga, and that these peoples were already known by name.",
+   "links": [
+    "yb-sarskoye",
+    "hx-jordanes",
+    "ja-names"
+   ],
+   "contested": "The reading of Imniscaris as the Cheremis is widely held but not certain, and how far Ermanaric's power reached is not known."
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "mordvinfolk",
+    "marifolk"
+   ],
+   "scholarship": [
+    "Napolskikh 1991",
+    "Golubeva 1979",
+    "Ryabinin 1997"
+   ],
+   "id": "fz-diver",
+   "name": "The earth brought up from the water",
+   "kind": "cosmos",
+   "line": "In the beginning there was water, and a bird or a devil dived for the sand of which the earth was made.",
+   "text": "Mordvins and Mari tell the making of the world in the same way. In the beginning there was only water. God moved over it on a stone or in a boat, and sent another being down to bring up sand from the bottom. In the Mari telling it is Keremet, the younger brother of Yumo, in the shape of a drake. In the Mordvin telling it is Shaitan, born of God's own spittle. The diver hides part of the sand in his mouth. When God scatters the rest and the earth begins to grow, the hidden sand grows too, and the diver spits it out: this is why the earth has hills and ravines and stony ground. The story is told across northern Asia and is very old among the peoples of the Uralic languages. On the Volga it carries the names of the two powers of the groves.",
+   "links": [
+    "hz-creation",
+    "hq-creation",
+    "ko-creation",
+    "jf-creation"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1300
+   ],
+   "recorded": "6th-13th century",
+   "sources": [
+    "archaeology: burial grounds of the Oka, Volga and Kama"
+   ],
+   "scholarship": [
+    "Napolskikh 1991",
+    "Golubeva 1979",
+    "Ryabinin 1997"
+   ],
+   "id": "fz-pendants",
+   "name": "Rattling pendants",
+   "forms": [
+    "noisy pendants"
+   ],
+   "kind": "object",
+   "line": "Bronze horses, ducks and bells that hung from the dress and sounded at every step.",
+   "text": "The women of all the Volga Finnic peoples wore bronze pendants hung with small bells and with flat pieces in the shape of a duck's foot. Some are openwork triangles, some are little horses or ducks, and among the Merya a horse with a mane of spirals is the commonest. They were sewn to the shoulders, the belt and the shoes and hung from the plaits, and they rang as the wearer walked. They are found in graves from the sixth century to the thirteenth. Those who study them hold that the sound was meant to keep harm away, and that the duck and the horse stand for the powers of water and sky. The duck's foot answers to the bird that dived for the earth.",
+   "links": [
+    "fz-diver",
+    "yb-sarskoye",
+    "hk-podbolotye"
+   ]
+  }
+ ]
+}

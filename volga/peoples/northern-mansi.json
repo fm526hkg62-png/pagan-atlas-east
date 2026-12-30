@@ -1,0 +1,634 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "northern-mansi",
+  "order": 55,
+  "name": "Northern Mansi",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Mansi",
+  "centre": {
+   "lat": 63.3,
+   "lon": 61.3
+  },
+  "years": [
+   1300,
+   1950
+  ],
+  "absences": {
+   "rite": "Their rites are those of the Mansi.",
+   "lore": "Their tales and their picture of the world are those of the Mansi."
+  },
+  "forms": [
+   "Sosva and Lyapin Mansi",
+   "Upper Lozva Mansi"
+  ],
+  "span": "From the fourteenth century to the sacrifices recorded up to 1950",
+  "lands": "The northern Sosva with the Lyapin, the upper Lozva and the eastern slope of the Urals above them.",
+  "summary": "The northern Mansi of the Sosva, the Lyapin and the upper Lozva are the keepers of the Mansi tradition. Fishing villages along the rivers and reindeer camps under the Urals held to the full round of sacrifice and song into the twentieth century, and nearly all that is written of Mansi gods was heard among them. The ridge of the Urals above their rivers is a line of holy summits.",
+  "witnesses": [
+   "Reguly, 1844.",
+   "Gondatti, 1888.",
+   "Munkácsi, 1888-1889.",
+   "Kannisto, 1904-1906.",
+   "Chernetsov, 1925-1938."
+  ],
+  "timeline": [
+   {
+    "when": "1499",
+    "year": 1499,
+    "text": "Moscow's army takes the fort on the Lyapin."
+   },
+   {
+    "when": "1593",
+    "year": 1593,
+    "text": "Berezov is founded at the mouth of the Sosva."
+   },
+   {
+    "when": "1885",
+    "year": 1885,
+    "text": "Gondatti travels on the Sosva. His book is printed in 1888."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      59.26,
+      62.34
+     ],
+     [
+      59.32,
+      62.78
+     ],
+     [
+      59.38,
+      63.25
+     ],
+     [
+      59.42,
+      63.75
+     ],
+     [
+      59.56,
+      64.19
+     ],
+     [
+      59.77,
+      64.58
+     ],
+     [
+      60.06,
+      64.91
+     ],
+     [
+      60.44,
+      65.19
+     ],
+     [
+      60.75,
+      65.4
+     ],
+     [
+      60.99,
+      65.56
+     ],
+     [
+      61.18,
+      65.65
+     ],
+     [
+      61.46,
+      65.73
+     ],
+     [
+      61.51,
+      65.74
+     ],
+     [
+      61.73,
+      65.69
+     ],
+     [
+      61.95,
+      65.63
+     ],
+     [
+      62.16,
+      65.56
+     ],
+     [
+      62.36,
+      65.47
+     ],
+     [
+      62.55,
+      65.37
+     ],
+     [
+      62.71,
+      65.27
+     ],
+     [
+      62.86,
+      65.15
+     ],
+     [
+      63.02,
+      64.99
+     ],
+     [
+      63.05,
+      64.97
+     ],
+     [
+      63.15,
+      64.78
+     ],
+     [
+      63.34,
+      64.35
+     ],
+     [
+      63.48,
+      64.0
+     ],
+     [
+      63.51,
+      63.91
+     ],
+     [
+      63.52,
+      63.87
+     ],
+     [
+      63.52,
+      63.73
+     ],
+     [
+      63.51,
+      63.65
+     ],
+     [
+      63.45,
+      63.08
+     ],
+     [
+      63.42,
+      62.88
+     ],
+     [
+      63.43,
+      62.77
+     ],
+     [
+      63.44,
+      62.7
+     ],
+     [
+      63.37,
+      62.56
+     ],
+     [
+      63.21,
+      62.35
+     ],
+     [
+      62.98,
+      62.08
+     ],
+     [
+      62.65,
+      61.73
+     ],
+     [
+      62.37,
+      61.47
+     ],
+     [
+      62.13,
+      61.28
+     ],
+     [
+      61.92,
+      61.18
+     ],
+     [
+      61.76,
+      61.16
+     ],
+     [
+      61.61,
+      61.15
+     ],
+     [
+      61.48,
+      61.16
+     ],
+     [
+      61.35,
+      61.19
+     ],
+     [
+      61.24,
+      61.23
+     ],
+     [
+      61.08,
+      61.28
+     ],
+     [
+      61.03,
+      61.28
+     ],
+     [
+      61.0,
+      61.27
+     ],
+     [
+      60.76,
+      60.93
+     ],
+     [
+      59.88,
+      59.63
+     ],
+     [
+      59.79,
+      59.51
+     ],
+     [
+      59.73,
+      59.46
+     ],
+     [
+      59.7,
+      59.45
+     ],
+     [
+      59.66,
+      59.45
+     ],
+     [
+      59.59,
+      59.46
+     ],
+     [
+      59.37,
+      59.51
+     ],
+     [
+      59.2,
+      59.55
+     ],
+     [
+      59.05,
+      59.6
+     ],
+     [
+      59.01,
+      59.62
+     ],
+     [
+      58.97,
+      59.64
+     ],
+     [
+      58.94,
+      59.67
+     ],
+     [
+      58.92,
+      59.7
+     ],
+     [
+      58.91,
+      59.74
+     ],
+     [
+      58.91,
+      59.94
+     ],
+     [
+      58.92,
+      60.1
+     ],
+     [
+      58.99,
+      60.85
+     ],
+     [
+      59.05,
+      61.26
+     ],
+     [
+      59.19,
+      61.94
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "chernetsov",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Gemuev 1990"
+   ],
+   "place": {
+    "name": "Man-Pupu-Nyor",
+    "lat": 62.221,
+    "lon": 59.305,
+    "exact": true
+   },
+   "id": "jm-man-pupu",
+   "name": "Man-Pupu-Nyor",
+   "forms": [
+    "Man-Pupu-Nyor",
+    "Bolvano-Iz (Komi)"
+   ],
+   "line": "'The small mountain of the images': seven pillars of stone on a bare ridge, who were giants.",
+   "text": "On a flat summit at the head of the Pechora stand seven pillars of rock, thirty to forty metres high, six in a group and one apart. The Mansi call the place 'the small mountain of the images'. Seven menkv giants, they say, were crossing the Urals to destroy the Mansi people. On the ridge their leader, a shaman, saw before him the holy mountain Yalpyng-Nyor, and in terror threw down his drum, which is the round peak to the south, and all seven turned to stone. The one that stands apart is the shaman, with his arm raised. Only those who knew the rites went up to them. The Komi of the Pechora call it Bolvano-Iz, 'the mountain of idols'.",
+   "links": [
+    "jl-menkv",
+    "jm-yalpyng"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "chernetsov",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Gemuev 1990"
+   ],
+   "place": {
+    "name": "Yalpyng-Nyor",
+    "lat": 61.9,
+    "lon": 59.4,
+    "exact": false
+   },
+   "id": "jm-yalpyng",
+   "name": "Yalpyng-Nyor, the Prayer Stone",
+   "forms": [
+    "Yalpyng-Nyor",
+    "Molebny Kamen"
+   ],
+   "line": "'The holy mountain' on the main ridge, where the Mansi of several rivers sacrificed reindeer in summer.",
+   "text": "Yalpyng-Nyor means 'holy Ural'. It is a long stony ridge on the watershed, where the Mansi of the upper Lozva, the Vishera and the Pechora side met each year at the beginning of August, when the herds were on the heights. Reindeer were killed for the sky god and for the Old Man of the mountains, the meat was eaten there, and antlers were left in heaps. The Russians called it Molebny Kamen, 'the stone of prayer'. On other days no one went up, and women never. The nearby summits have names of the same kind, and the whole stretch of the ridge was ground on which no one hunted. The holy mountain by Lake Turvat bears the same name and is another mountain.",
+   "links": [
+    "jl-ner-oyka",
+    "jm-man-pupu"
+   ],
+   "short": "Yalpyng-Nyor"
+  },
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "chernetsov",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Gemuev 1990"
+   ],
+   "place": {
+    "name": "Mount Ner-Oyka",
+    "lat": 64.57,
+    "lon": 59.63,
+    "exact": false
+   },
+   "id": "jm-ner-oyka",
+   "name": "The mountain of Ner-oyka",
+   "line": "The peak in the Subarctic Urals where the Old Man of the Urals has his seat.",
+   "text": "Above the head of the Lyapin a sharp peak carries the name of Ner-oyka. The herders of the Lyapin and Sosva drive their reindeer past it to the summer pastures. At its foot is the place where they stop to sacrifice a white reindeer and hang its hide and antlers on a pole, asking the Old Man for calves and for quiet weather. Beside it are lower summits named for his family.",
+   "links": [
+    "jl-ner-oyka"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "chernetsov",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Gemuev 1990"
+   ],
+   "place": {
+    "name": "Lake Turvat",
+    "lat": 62.043,
+    "lon": 60.092,
+    "exact": false
+   },
+   "id": "jm-turvat",
+   "name": "Lake Turvat",
+   "forms": [
+    "Yalpyng-Tur"
+   ],
+   "line": "'The holy lake' of the upper Sosva country, where the peoples of the north met to give reindeer by the dozen.",
+   "text": "Lake Turvat lies in the upper country of the Northern Sosva, near the eastern slope of the Urals. The Mansi call it Yalpyng-Tur, 'holy lake'. By the holy mountain above it Ner-oyka and Chokhryn-oyka had their storehouses of planks, and whoever climbed the mountain died. The lake belonged to the Sampiltalov family. Men might fish there for the day's food, and women might eat the fish but not catch it. No one could settle by it or even spend a night. Nosilov tells that Mansi, Khanty and Samoyeds came together there from the whole country every third, seventh or twelfth year and offered reindeer by the dozen.",
+   "links": [
+    "jl-ner-oyka",
+    "jl-chokhryn",
+    "jm-yalpyng"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "Iron Age to 20th century",
+   "sources": [
+    "archaeology: caves of the eastern slope of the Urals",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Gemuev 1990"
+   ],
+   "place": {
+    "name": "Caves of the Ivdel and upper Lozva",
+    "lat": 60.9,
+    "lon": 60.3,
+    "exact": false
+   },
+   "id": "jm-caves",
+   "name": "The offering caves of the Lozva and the Ivdel",
+   "line": "Caves in the river cliffs with layers of antler, arrowheads and silver, some used into living memory.",
+   "text": "In the limestone cliffs of the Ivdel and the upper Lozva are caves that served as holy places for more than two thousand years. On their floors lie reindeer antlers and skulls, arrowheads, bronze birds and beasts in the animal style, silver plates and coins. In one, a shaft drops to a lower chamber into which the gifts were thrown. Some were still visited in Chernetsov's time. They belong with the caves of the Pechora on the other side of the ridge.",
+   "links": [
+    "pq-kanin",
+    "wt-pisany",
+    "pq-animal-style"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "munkacsi",
+    "chernetsov",
+    "kannisto"
+   ],
+   "scholarship": [
+    "Popova 2023",
+    "Gemuev and Sagalaev 1986"
+   ],
+   "place": {
+    "name": "Lombovozh on the Lyapin",
+    "lat": 63.69,
+    "lon": 61.48,
+    "exact": false
+   },
+   "id": "jm-lyapin",
+   "name": "Lombovozh on the Lyapin",
+   "line": "A Mansi village with the place of the sky god, a fort hill of the old princes and the Man in Chain Mail.",
+   "text": "The villages of the Lyapin each keep their guardian, and travellers from Gondatti to Chernetsov describe their storehouses on posts among the cedars behind the houses. Lombovozh is the old town of the river. East of the village, on the Lobynka, stands the fort hill Us-syakhyl, 'town hill', which is held to be the town of the Yugra princes taken in 1499. Its founder in the telling is the war god Khont-Torum, and its lady is Tan-varup-ekva. Near it is Torum-kan, 'the place of the sky god', where both halves of the people met, with dances of war. It was kept by the Khozumov family of Pupyg-paul, 'the village of the spirit'. Another guardian is Lakhryng-oyka, the Man in Chain Mail, and they tell of Khulyum-aki, whose warship turned into an island shaped like a boat.",
+   "links": [
+    "jl-mir-susne-khum",
+    "jl-cloths",
+    "yu-lyapin",
+    "jl-khont-torum",
+    "jl-tan-varup"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "gondatti",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Sokolova 2009",
+    "Gemuev 1990"
+   ],
+   "id": "jm-crow-day",
+   "name": "Crow Day",
+   "forms": [
+    "Urin-ekva khotal"
+   ],
+   "place": {
+    "name": "The Sosva and Lyapin country; told of the whole people",
+    "lat": 63.07,
+    "lon": 61.12,
+    "exact": false
+   },
+   "when": "7 April",
+   "line": "The crow brings the spring, and the women and children feast her with porridge.",
+   "text": "The crow is the first bird to come back to the north, and her cry wakes life. On her day, kept at the Annunciation, the women cook thick porridge and tie rings of bread to the birch. The old moss and shavings from the cradles, saved all winter, are heaped at a stump, and the crow is said to warm her feet there. The children dance the crow's dance. From the birds' behaviour the women tell what kind of spring it will be and whether many children will be born. It is the feast of Kaltash, giver of children, and only women and girls take part.",
+   "links": [
+    "jl-kaltash",
+    "kh-crow-day"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "gondatti",
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Gemuev and Sagalaev 1986",
+    "Popova 2023"
+   ],
+   "id": "jm-guardians",
+   "name": "The guardians of the villages",
+   "forms": [
+    "Yipyg-oyka",
+    "Khalev-oyka",
+    "Yalpus-oyka-pyg",
+    "Lakhryng-oyka",
+    "Ur-mis-khum"
+   ],
+   "line": "The Eagle-Owl Old Man, the Gull Old Man, the son of the Clawed Old Man and the Man in Chain Mail.",
+   "text": "Each village of the northern Mansi has its own lord. At Khalpaul it was Yipyg-oyka, the Eagle-Owl Old Man, and at Aneyevo Khalev-oyka, the Gull Old Man. At Nirus-paul, on the Tapsuy, the Pakin family kept Yalpus-oyka-pyg, son of the Clawed Old Man, in the 1930s, and in certain years he was taken to Vezhakary to visit his father. Lombovozh has Lakhryng-oyka, the Man in Chain Mail. Ur-mis-khum, a son of Polum-Torum, belongs to the Sorakht, a side channel of the Lyapin near Lombovozh, where seven brothers in mail are said to live.",
+   "links": [
+    "jj-lords",
+    "kn-yalpus",
+    "jm-lyapin",
+    "jl-polum-torum"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "20th century",
+   "sources": [
+    "chernetsov"
+   ],
+   "scholarship": [
+    "Popova 2023"
+   ],
+   "place": {
+    "name": "Lombovozh on the Lyapin",
+    "lat": 63.69,
+    "lon": 61.48,
+    "exact": false
+   },
+   "id": "jm-torev-yikv",
+   "name": "Torev yikv",
+   "when": "in summer",
+   "line": "Summer dances held in honour of a female bear who guards the village.",
+   "text": "Torev yikv, 'the bear dance', was held at Lombovozh in summer in honour of a guardian who is a female bear. The great house of the Sheshkin family gave a bear dance every third year. Only men might speak the name Torev.",
+   "links": [
+    "jj-bear-feast",
+    "jm-lyapin"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "kasimov-tatars",
+  "order": 87,
+  "name": "Kasimov Tatars",
+  "native": "Касыйм татарлары",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 54.94,
+   "lon": 41.39
+  },
+  "years": [
+   1452,
+   1950
+  ],
+  "absences": {
+   "site": "No holy place of the old religion is told of the Kasimov Tatars. The graves of saints that Tatars honour are told with the Tatars of the Volga.",
+   "god": "Their gods and spirits are those of the Tatars of the Volga.",
+   "festival": "Their feasts are those of the Tatars of the Volga.",
+   "rite": "Their rites are those of the Tatars of the Volga.",
+   "lore": "Their tales and their picture of the world are those of the Tatars of the Volga."
+  },
+  "forms": [
+   "Kasimov Tatars",
+   "Qasim Tatars"
+  ],
+  "span": "From the founding of the khanate of Kasimov in 1452 to 1950",
+  "lands": "The town of Kasimov on the Oka and the villages about it.",
+  "summary": "In 1452 the grand prince of Moscow gave the town of Gorodets on the Oka, in the old Meshchera country, to Qasim, a prince of the house of Kazan, and it took his name. The khanate lasted as a vassal of Moscow until 1681. Its Tatars were Muslims of the town and the court. What is recorded of their beliefs about house, water and forest is that of the Tatars of the Volga and of their Mishar neighbours.",
+  "witnesses": [
+   "Russian chronicles.",
+   "Velyaminov-Zernov, 1863-1887."
+  ],
+  "timeline": [
+   {
+    "when": "1452",
+    "year": 1452,
+    "text": "Qasim receives the town on the Oka."
+   },
+   {
+    "when": "1681",
+    "year": 1681,
+    "text": "The khanate ends."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      41.69,
+      54.75
+     ],
+     [
+      41.59,
+      54.73
+     ],
+     [
+      41.49,
+      54.72
+     ],
+     [
+      41.36,
+      54.72
+     ],
+     [
+      41.28,
+      54.74
+     ],
+     [
+      41.09,
+      54.81
+     ],
+     [
+      41.02,
+      54.85
+     ],
+     [
+      40.96,
+      54.9
+     ],
+     [
+      40.94,
+      54.94
+     ],
+     [
+      40.94,
+      54.97
+     ],
+     [
+      40.94,
+      55.0
+     ],
+     [
+      40.97,
+      55.07
+     ],
+     [
+      41.0,
+      55.09
+     ],
+     [
+      41.08,
+      55.14
+     ],
+     [
+      41.17,
+      55.17
+     ],
+     [
+      41.22,
+      55.18
+     ],
+     [
+      41.37,
+      55.17
+     ],
+     [
+      41.5,
+      55.15
+     ],
+     [
+      41.63,
+      55.11
+     ],
+     [
+      41.7,
+      55.08
+     ],
+     [
+      41.76,
+      55.03
+     ],
+     [
+      41.8,
+      54.98
+     ],
+     [
+      41.83,
+      54.91
+     ],
+     [
+      41.83,
+      54.88
+     ],
+     [
+      41.82,
+      54.85
+     ],
+     [
+      41.8,
+      54.82
+     ],
+     [
+      41.77,
+      54.79
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

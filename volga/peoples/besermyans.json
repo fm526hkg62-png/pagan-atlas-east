@@ -1,0 +1,328 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "besermyans",
+  "order": 31,
+  "name": "Besermyans",
+  "native": "Бесерманъёс",
+  "family": "Uralic",
+  "branch": "Udmurt",
+  "centre": {
+   "lat": 58.25,
+   "lon": 52.25
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "forms": [
+   "Бесерманъёс (their own name)",
+   "Besermyane (Russian)"
+  ],
+  "span": "From the sixteenth century, when they are first named, to 1950",
+  "lands": "A few dozen villages along the Cheptsa and its tributaries, among the northern Udmurts.",
+  "summary": "The Besermyans are a small people of the Cheptsa who speak a dialect of Udmurt and are not Udmurts. Their name is the old Russian word for a Muslim, and they are held to descend from people of Volga Bulgaria who moved north and took the language of their neighbours. Baptised with the Udmurts, they kept customs of both worlds: sacrifices in the forest under an Arabic name, visits to an old Muslim grave stone, and women's chants without words.",
+  "witnesses": [
+   "Land registers of the sixteenth century.",
+   "Collectors of the nineteenth and twentieth centuries."
+  ],
+  "timeline": [
+   {
+    "when": "1511",
+    "year": 1511,
+    "text": "The Besermyans of the Cheptsa are named in a grant of Vasily III."
+   },
+   {
+    "when": "1740s",
+    "year": 1745,
+    "text": "Baptism."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      51.74,
+      58.56
+     ],
+     [
+      51.76,
+      58.58
+     ],
+     [
+      51.83,
+      58.58
+     ],
+     [
+      51.91,
+      58.57
+     ],
+     [
+      52.02,
+      58.53
+     ],
+     [
+      52.1,
+      58.48
+     ],
+     [
+      52.23,
+      58.5
+     ],
+     [
+      52.31,
+      58.5
+     ],
+     [
+      52.38,
+      58.49
+     ],
+     [
+      52.46,
+      58.47
+     ],
+     [
+      52.55,
+      58.42
+     ],
+     [
+      52.48,
+      58.26
+     ],
+     [
+      52.34,
+      58.01
+     ],
+     [
+      52.23,
+      58.0
+     ],
+     [
+      52.13,
+      58.01
+     ],
+     [
+      52.1,
+      57.95
+     ],
+     [
+      52.05,
+      57.89
+     ],
+     [
+      51.96,
+      57.84
+     ],
+     [
+      51.86,
+      57.81
+     ],
+     [
+      51.73,
+      57.79
+     ],
+     [
+      51.63,
+      57.79
+     ],
+     [
+      51.56,
+      57.81
+     ],
+     [
+      51.48,
+      57.83
+     ],
+     [
+      51.41,
+      57.87
+     ],
+     [
+      51.52,
+      58.17
+     ],
+     [
+      51.53,
+      58.23
+     ],
+     [
+      51.53,
+      58.27
+     ],
+     [
+      51.52,
+      58.3
+     ],
+     [
+      51.53,
+      58.34
+     ],
+     [
+      51.56,
+      58.38
+     ],
+     [
+      51.6,
+      58.43
+     ]
+    ],
+    [
+     [
+      52.89,
+      57.75
+     ],
+     [
+      52.74,
+      57.79
+     ],
+     [
+      52.73,
+      57.8
+     ],
+     [
+      52.73,
+      57.82
+     ],
+     [
+      52.88,
+      57.98
+     ],
+     [
+      53.1,
+      58.2
+     ],
+     [
+      53.13,
+      58.22
+     ],
+     [
+      53.17,
+      58.21
+     ],
+     [
+      53.15,
+      58.13
+     ],
+     [
+      53.08,
+      57.95
+     ],
+     [
+      53.04,
+      57.87
+     ],
+     [
+      53.0,
+      57.81
+     ],
+     [
+      52.97,
+      57.78
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Udmurts.",
+   "lore": "Their tales and their picture of the world are those of the Udmurts."
+  }
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Popova 2004",
+    "Shutova 2001"
+   ],
+   "id": "yf-korban",
+   "name": "Korban",
+   "forms": [
+    "korban"
+   ],
+   "place": {
+    "name": "The Besermyan villages on the Cheptsa; told of the whole people",
+    "lat": 58.33,
+    "lon": 51.77,
+    "exact": false
+   },
+   "when": "in summer, after the sowing",
+   "line": "The village sacrifice in the forest, called by the Arabic word for an offering.",
+   "text": "The chief public prayer of the Besermyans is the korban, from Arabic qurban, 'sacrifice'. In early summer the men of a village, or of several, go to a clearing in the forest with a bull or a ram. Old men chosen for it kill the animal, the meat and porridge are cooked in kettles, and the eldest prays toward the south for rain, corn and the health of cattle, naming Inmar. Every household takes home a share of the porridge. The bones are buried or hung in a tree.",
+   "links": [
+    "jf-gerber",
+    "jf-lud"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "14th century; honoured 19th-20th century",
+   "sources": [
+    "udmurtfolk",
+    "archaeology: the grave stone of Gordino"
+   ],
+   "scholarship": [
+    "Popova 2004",
+    "Shutova 2001"
+   ],
+   "place": {
+    "name": "Gordino",
+    "lat": 58.0,
+    "lon": 52.95,
+    "exact": false
+   },
+   "id": "yf-gordino",
+   "name": "The written stone of Gordino",
+   "line": "A Bulgar grave stone of 1323, far north of the Bulgar towns, and a grave in the village held holy.",
+   "text": "At the village of Gordino stood a stone slab cut with an Arabic inscription of the year 723 of the Hijra, 1323. It was set up, it is read, by a father for his young daughter, and it bears the creed and the words that death is a gate through which all pass. It is the northernmost Bulgar grave stone known, and is now in the museum at Izhevsk. The holy spot of the Besermyans and Tatars of the Cheptsa is a grave in the village, thought to be that of a prince or warrior. No one may step there, and on certain days oil was poured on it, so that it is called 'the place where oil is poured'. For the Besermyans it marked their own beginning.",
+   "links": [
+    "jp-grave-stones"
+   ],
+   "short": "Gordino"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "udmurtfolk"
+   ],
+   "scholarship": [
+    "Popova 2004"
+   ],
+   "id": "yf-krez",
+   "name": "The chants without words",
+   "forms": [
+    "krez"
+   ],
+   "place": {
+    "name": "The Besermyan villages on the Cheptsa; told of the whole people",
+    "lat": 58.04,
+    "lon": 51.71,
+    "exact": false
+   },
+   "line": "Each kin has its own tune, sung on syllables alone at weddings, at farewells and for the dead.",
+   "text": "The old singing of the Besermyans has almost no words. A krez is a tune carried on a few syllables and scraps of speech, sung by women in chorus, each voice weaving round the others. There is a krez for the wedding, for seeing off a guest, for the first furrow and for the remembrance of the dead, and each kindred has its own, by which its members are known. To sing another kin's krez at its feast is to honour it. At the grave on the day of remembrance the women sing the dead person's krez so that he will know his own.",
+   "links": [
+    "jf-ancestors"
+   ]
+  }
+ ]
+}

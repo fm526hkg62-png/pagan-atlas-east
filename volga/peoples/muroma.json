@@ -1,0 +1,247 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "muroma",
+  "order": 3,
+  "name": "Muroma",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Volga Finnic",
+  "centre": {
+   "lat": 55.58,
+   "lon": 42.05
+  },
+  "years": [
+   600,
+   1150
+  ],
+  "absences": {
+   "god": "No god of the Muroma is named. The Life of the princes of Murom says only that they honoured rivers, springs and trees.",
+   "festival": "No feast of the Muroma is described. The funeral games are told under Mysteries and Rites.",
+   "lore": "Their tales and their picture of the world are those of the Finnic peoples of the Volga."
+  },
+  "forms": [
+   "Мурома (Russian chronicles)"
+  ],
+  "span": "From the seventh century to the twelfth, when the Muroma became part of the Russian people of Murom",
+  "lands": "The left bank of the lower Oka about the town of Murom, between the mouths of the Ushna and the Tyosha.",
+  "summary": "'On the Oka, where it flows into the Volga, the Muroma have their own tongue,' says the Primary Chronicle. They were a small people of horse breeders and fur traders, known from some fifteen burial grounds. Their women wore a headdress found nowhere else, arcs of horsehair and leather bound in bronze spirals at the temples. The town of Murom took their name in the tenth century, and by the twelfth they had become Russian. A saint's life of the sixteenth century keeps the fullest list of their customs.",
+  "witnesses": [
+   "Primary Chronicle, under 862 and in the list of peoples.",
+   "Life of Constantine of Murom and his sons."
+  ],
+  "timeline": [
+   {
+    "when": "862",
+    "year": 862,
+    "text": "The chronicle says the first settlers of Murom were the Muroma."
+   },
+   {
+    "when": "988",
+    "year": 988,
+    "text": "Murom is given to Prince Gleb."
+   },
+   {
+    "when": "1096",
+    "year": 1096,
+    "text": "Murom is fought over by the princes. The people are no longer named apart."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      41.51,
+      55.78
+     ],
+     [
+      41.64,
+      55.89
+     ],
+     [
+      41.8,
+      55.98
+     ],
+     [
+      42.0,
+      56.02
+     ],
+     [
+      42.19,
+      56.04
+     ],
+     [
+      42.36,
+      56.01
+     ],
+     [
+      42.52,
+      55.95
+     ],
+     [
+      42.67,
+      55.85
+     ],
+     [
+      42.78,
+      55.74
+     ],
+     [
+      42.84,
+      55.61
+     ],
+     [
+      42.86,
+      55.48
+     ],
+     [
+      42.84,
+      55.33
+     ],
+     [
+      42.77,
+      55.2
+     ],
+     [
+      42.66,
+      55.1
+     ],
+     [
+      42.5,
+      55.02
+     ],
+     [
+      42.3,
+      54.98
+     ],
+     [
+      42.11,
+      54.96
+     ],
+     [
+      41.92,
+      54.97
+     ],
+     [
+      41.74,
+      55.01
+     ],
+     [
+      41.56,
+      55.09
+     ],
+     [
+      41.44,
+      55.19
+     ],
+     [
+      41.38,
+      55.31
+     ],
+     [
+      41.38,
+      55.46
+     ],
+     [
+      41.42,
+      55.64
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    650,
+    1100
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "archaeology: Podbolotye burial ground"
+   ],
+   "scholarship": [
+    "Grishakov and Zeleneyev 1990",
+    "Ryabinin 1997"
+   ],
+   "place": {
+    "name": "Podbolotye burial ground",
+    "lat": 55.6,
+    "lon": 42.03,
+    "exact": false
+   },
+   "id": "hk-podbolotye",
+   "name": "The Podbolotye burial ground",
+   "line": "Some three hundred graves beside Murom, with horses buried among the people.",
+   "text": "The burial ground at Podbolotye, at the edge of the town of Murom, was dug in 1910 and gave the first clear picture of the people. The dead lie on their backs with their heads to the north, the men with axes, spears and belts with bronze plates, the women with the horsehair arcs at their temples, heavy neck rings and many rattling pendants. Cremations lie beside them. Among the human graves are the graves of horses, bridled and sometimes saddled, laid on their bellies with their legs folded, as if kneeling.",
+   "links": [
+    "hk-horses",
+    "fz-pendants"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    650,
+    1100
+   ],
+   "recorded": "7th-11th century; told in the 16th",
+   "sources": [
+    "archaeology: burial grounds of the Muroma",
+    "rostovlives: Life of Constantine of Murom"
+   ],
+   "scholarship": [
+    "Grishakov and Zeleneyev 1990",
+    "Ryabinin 1997"
+   ],
+   "id": "hk-horses",
+   "name": "Horses in graves of their own",
+   "place": {
+    "name": "The Muroma land on the Oka; told of the whole people",
+    "lat": 55.7,
+    "lon": 42.36,
+    "exact": false
+   },
+   "line": "A bridled horse laid kneeling in its own grave among the dead of the village.",
+   "text": "No other people of the Volga buried so many horses. In the Muroma burial grounds they have graves of their own among those of men and women, a tenth or more of all the graves in some places. The horse wears its bridle, with a bit in its mouth, and often a saddle with stirrups, and was laid on its belly with head raised. It was killed at the funeral of its master, or given to the dead of the kin as a body. The Life of the princes of Murom says of the people that they 'slaughtered horses' for the dead. A horse carried a man in this world and was to carry him in the next.",
+   "links": [
+    "hk-podbolotye",
+    "hk-customs"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    650,
+    1100
+   ],
+   "recorded": "16th century, of the 11th",
+   "sources": [
+    "rostovlives: Life of Constantine of Murom"
+   ],
+   "scholarship": [
+    "Grishakov and Zeleneyev 1990",
+    "Ryabinin 1997"
+   ],
+   "id": "hk-customs",
+   "name": "What the Life of the princes of Murom remembers",
+   "place": {
+    "name": "The Muroma land on the Oka; told of the whole people",
+    "lat": 55.44,
+    "lon": 41.89,
+    "exact": false
+   },
+   "line": "Honour to rivers, springs and trees, and ropes laid in the grave for the climb to heaven.",
+   "text": "The Life of Constantine of Murom, written in the sixteenth century, describes the unbaptised people of the town. They honoured rivers and lakes and washed their eyes at springs for healing, throwing in silver. They hung cloths and towels on trees and bowed to them. For their dead they killed horses, and they buried 'plaited straps for climbing trees' with the body, held wakes with games and contests, cut their faces and tore at themselves in mourning. The straps were for climbing to the upper world, as the clay bear paws of their neighbours were. The writer set down what was still told in Murom, and each custom he names is known from the graves or from the living peoples farther down the river.",
+   "links": [
+    "yb-paws",
+    "hk-horses"
+   ]
+  }
+ ]
+}

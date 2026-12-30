@@ -1,0 +1,160 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "murzalar",
+  "order": 118,
+  "name": "Murzalar",
+  "native": "Мырҙалар",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.3,
+   "lon": 58.0
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "forms": [
+   "Murzalar"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The middle Yuryuzan, and a second land in the south-west near the Ashkadar.",
+  "summary": "The Murzalar are a small clan of the north-eastern Bashkirs. Their name means 'the mirzas', the princes, and the clan's history derives them from the Mongol Taijiut, by a lord of the Golden Horde named Alatai.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1600",
+    "year": 1600,
+    "text": "After the fall of the khan of Siberia the Bashkirs of the east and beyond the Urals come under Moscow."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      57.86,
+      55.5
+     ],
+     [
+      57.94,
+      55.51
+     ],
+     [
+      58.04,
+      55.5
+     ],
+     [
+      58.06,
+      55.5
+     ],
+     [
+      58.1,
+      55.48
+     ],
+     [
+      58.26,
+      55.41
+     ],
+     [
+      58.31,
+      55.39
+     ],
+     [
+      58.33,
+      55.37
+     ],
+     [
+      58.35,
+      55.33
+     ],
+     [
+      58.4,
+      55.21
+     ],
+     [
+      58.4,
+      55.1
+     ],
+     [
+      58.39,
+      55.06
+     ],
+     [
+      58.37,
+      55.04
+     ],
+     [
+      58.34,
+      55.03
+     ],
+     [
+      58.29,
+      55.02
+     ],
+     [
+      58.24,
+      55.04
+     ],
+     [
+      58.12,
+      55.08
+     ],
+     [
+      58.0,
+      55.09
+     ],
+     [
+      57.91,
+      55.09
+     ],
+     [
+      57.88,
+      55.09
+     ],
+     [
+      57.87,
+      55.1
+     ],
+     [
+      57.86,
+      55.13
+     ],
+     [
+      57.87,
+      55.18
+     ],
+     [
+      57.84,
+      55.34
+     ],
+     [
+      57.81,
+      55.4
+     ],
+     [
+      57.76,
+      55.46
+     ],
+     [
+      57.83,
+      55.49
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  }
+ },
+ "entries": []
+}

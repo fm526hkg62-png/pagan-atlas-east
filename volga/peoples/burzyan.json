@@ -1,0 +1,247 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "burzyan",
+  "order": 94,
+  "name": "Burzyan",
+  "native": "Бөрйән",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 53.05,
+   "lon": 57.6
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "absences": {
+   "god": "The powers honoured by the Burzyan are those told on the page of the Bashkirs.",
+   "festival": "The feasts of the Burzyan are those told on the page of the Bashkirs.",
+   "rite": "The brand, bird, tree and cry of the clan are told with the Bashkirs."
+  },
+  "forms": [
+   "Бөрйән",
+   "Burjan (Arab writers, if the clan is meant)"
+  ],
+  "span": "From the tenth century to 1950",
+  "lands": "The mountain forest of the southern Urals on the upper Belaya, and steppe pastures to the south-east.",
+  "summary": "The Burzyan are held to be among the oldest Bashkir clans. Some find their name in the Burjan of Arab writers of the tenth century, though that name as a rule means the Bulgars of the Danube. Their mountain country on the upper Belaya, the land of wild bees in old pines, holds the cave and lake of Shulgan, where the epic of Ural is at home, and the epic was written down from two singers, by one account both of the Burzyan.",
+  "witnesses": [
+   "Al-Masudi.",
+   "The clan's shezhere.",
+   "Rychkov, 1760.",
+   "Burangulov, 1910."
+  ],
+  "timeline": [
+   {
+    "when": "c. 940",
+    "year": 940,
+    "text": "Al-Masudi names the Burjan, in whom some see the Burzyan."
+   },
+   {
+    "when": "c. 1555-1557",
+    "year": 1556,
+    "text": "The Burzyan join the embassy of the four clans to Kazan."
+   },
+   {
+    "when": "1760",
+    "year": 1760,
+    "text": "Rychkov describes the cave."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      56.68,
+      53.49
+     ],
+     [
+      56.75,
+      53.68
+     ],
+     [
+      56.82,
+      53.73
+     ],
+     [
+      56.94,
+      53.76
+     ],
+     [
+      57.1,
+      53.76
+     ],
+     [
+      57.64,
+      53.72
+     ],
+     [
+      57.71,
+      53.67
+     ],
+     [
+      57.97,
+      53.47
+     ],
+     [
+      58.04,
+      53.43
+     ],
+     [
+      58.13,
+      53.36
+     ],
+     [
+      58.35,
+      53.18
+     ],
+     [
+      58.46,
+      53.07
+     ],
+     [
+      58.26,
+      52.86
+     ],
+     [
+      58.18,
+      52.79
+     ],
+     [
+      58.08,
+      52.73
+     ],
+     [
+      57.97,
+      52.68
+     ],
+     [
+      57.77,
+      52.6
+     ],
+     [
+      57.67,
+      52.57
+     ],
+     [
+      57.53,
+      52.58
+     ],
+     [
+      57.38,
+      52.57
+     ],
+     [
+      57.32,
+      52.55
+     ],
+     [
+      57.27,
+      52.53
+     ],
+     [
+      57.14,
+      52.47
+     ],
+     [
+      57.1,
+      52.47
+     ],
+     [
+      57.05,
+      52.52
+     ],
+     [
+      56.9,
+      52.8
+     ],
+     [
+      56.78,
+      53.02
+     ],
+     [
+      56.7,
+      53.19
+     ],
+     [
+      56.65,
+      53.32
+     ],
+     [
+      56.64,
+      53.41
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -3000,
+    1950
+   ],
+   "recorded": "Old Stone Age; 18th-20th century",
+   "sources": [
+    "archaeology: Kapova cave",
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Bader 1965",
+    "Shchelinsky and Shirokov 1999",
+    "Khisamitdinova 2010"
+   ],
+   "place": {
+    "name": "Shulgan-Tash",
+    "lat": 53.044,
+    "lon": 57.065,
+    "exact": true
+   },
+   "id": "zd-shulgan",
+   "name": "Shulgan-Tash",
+   "forms": [
+    "Shulgan-Tash",
+    "Kapova cave"
+   ],
+   "line": "A great cave on the Belaya with a blue spring at its mouth, painted in the Ice Age, where the Bashkirs set the lower world.",
+   "text": "On the right bank of the upper Belaya a cliff opens in an arch thirty metres high. At its foot lies a round blue pool, from which the stream Shulgan flows out of the mountain. Inside, on three levels, the cave runs for three kilometres. In 1959 paintings in red ochre were found deep within: mammoths, horses, a rhinoceros and signs, some sixteen thousand years old, the easternmost such paintings known in Europe. The Bashkirs had always held the place in awe. In the epic it is the home of Shulgen, Ural's brother, who rules the underworld, and the pool is the gate from which the winged horse and the herds come up. Tales tell of a people living inside, of hidden iron doors, and of the guardian of the cave who appears as an old man or a great dog. Hunters and beekeepers left gifts at the mouth. Pyotr Rychkov in 1760 found there a human skull and the track of offerings.",
+   "links": [
+    "qc-ural-batyr",
+    "qc-akbuzat",
+    "qc-yort"
+   ],
+   "contested": "The Ice Age paintings are far older than any people named in the Atlas, and no line can be drawn from the painters to the Bashkirs. The cave is told here for what the Bashkirs held of it."
+  },
+  {
+   "cat": "lore",
+   "years": [
+    900,
+    1950
+   ],
+   "recorded": "1910; 20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974"
+   ],
+   "id": "zd-singers",
+   "name": "The singers of the epic",
+   "kind": "tale",
+   "line": "Two old singers of the mountain clans gave 'Ural-batyr' to a village teacher in 1910.",
+   "text": "In the summer of 1910 the teacher Mukhametsha Burangulov travelled to the villages of this country and heard two sesen, masters of the spoken epic: Gabit Argynbaev and Khamit Almukhametov. By one account both were of the Burzyan. From them he wrote down 'Ural-batyr' and 'Akbuzat'. The sesen spoke such poems to the dombra or without it, at the summer gatherings, and held them as the law of the forefathers. Among the mountain clans every rock of the upper Belaya had its place in the story.",
+   "links": [
+    "qc-ural-batyr",
+    "qc-yiyin"
+   ]
+  }
+ ]
+}

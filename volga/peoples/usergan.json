@@ -1,0 +1,274 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "usergan",
+  "order": 95,
+  "name": "Usergan",
+  "native": "Үҫәргән",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 52.1,
+   "lon": 57.6
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "absences": {
+   "god": "The powers honoured by the Usergan are those told on the page of the Bashkirs.",
+   "site": "No holy place of the Usergan is described apart. Their old graves lie along the Sakmara.",
+   "festival": "The feasts of the Usergan are those told on the page of the Bashkirs.",
+   "rite": "The brand, bird, tree and cry of the clan are told with the Bashkirs."
+  },
+  "forms": [
+   "Үҫәргән"
+  ],
+  "span": "From the tenth century to 1950",
+  "lands": "The Sakmara and the upper Yaik, at the southern end of the Urals.",
+  "summary": "The Usergan held the southern end of the Urals and the steppe by the Sakmara. Their shezhere, one of the longest, traces them to a forefather Muyten whom Genghis Khan confirmed in his lands. The crane is their bird.",
+  "witnesses": [
+   "The Usergan shezhere.",
+   "Russian land charters.",
+   "Burangulov, 1910."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1210",
+    "year": 1210,
+    "text": "Muyten-biy, in the shezhere, goes to Genghis Khan."
+   },
+   {
+    "when": "c. 1555-1557",
+    "year": 1556,
+    "text": "The Usergan join the embassy of the four clans to Kazan."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      58.24,
+      51.36
+     ],
+     [
+      57.96,
+      51.34
+     ],
+     [
+      57.73,
+      51.34
+     ],
+     [
+      56.28,
+      51.56
+     ],
+     [
+      56.11,
+      51.59
+     ],
+     [
+      55.95,
+      51.64
+     ],
+     [
+      55.82,
+      51.69
+     ],
+     [
+      55.69,
+      51.74
+     ],
+     [
+      55.62,
+      51.81
+     ],
+     [
+      55.6,
+      51.88
+     ],
+     [
+      55.62,
+      51.95
+     ],
+     [
+      55.76,
+      52.09
+     ],
+     [
+      55.81,
+      52.14
+     ],
+     [
+      55.85,
+      52.16
+     ],
+     [
+      56.3,
+      52.19
+     ],
+     [
+      56.51,
+      52.21
+     ],
+     [
+      56.56,
+      52.22
+     ],
+     [
+      56.62,
+      52.26
+     ],
+     [
+      56.89,
+      52.39
+     ],
+     [
+      57.05,
+      52.46
+     ],
+     [
+      57.1,
+      52.47
+     ],
+     [
+      57.14,
+      52.47
+     ],
+     [
+      57.32,
+      52.55
+     ],
+     [
+      57.45,
+      52.58
+     ],
+     [
+      57.64,
+      52.57
+     ],
+     [
+      57.67,
+      52.57
+     ],
+     [
+      57.73,
+      52.5
+     ],
+     [
+      57.79,
+      52.39
+     ],
+     [
+      57.88,
+      52.21
+     ],
+     [
+      57.94,
+      52.15
+     ],
+     [
+      58.0,
+      52.12
+     ],
+     [
+      58.08,
+      52.12
+     ],
+     [
+      58.17,
+      52.16
+     ],
+     [
+      58.29,
+      52.17
+     ],
+     [
+      58.44,
+      52.15
+     ],
+     [
+      58.63,
+      52.11
+     ],
+     [
+      59.04,
+      51.97
+     ],
+     [
+      59.33,
+      51.86
+     ],
+     [
+      59.43,
+      51.81
+     ],
+     [
+      59.5,
+      51.77
+     ],
+     [
+      59.54,
+      51.72
+     ],
+     [
+      59.55,
+      51.69
+     ],
+     [
+      59.53,
+      51.65
+     ],
+     [
+      59.42,
+      51.61
+     ],
+     [
+      59.22,
+      51.55
+     ],
+     [
+      58.94,
+      51.49
+     ],
+     [
+      58.56,
+      51.41
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    900,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kuzeev 1974"
+   ],
+   "id": "qd-crane",
+   "name": "The song of the cranes",
+   "forms": [
+    "Syngrau torna"
+   ],
+   "kind": "tale",
+   "line": "Cranes dancing on a hill gave the clan a melody and a victory.",
+   "text": "The Usergan tell that a young man once came on cranes dancing in a ring on a hill and crying in a tune. He learnt it on the kurai. When enemies next came, the cranes rose calling behind them, and the Bashkirs won. The melody 'The Ringing Crane' may only be played with care, for it calls war. Ibn Fadlan heard the same story in 922 from Bashkirs who 'worship cranes', which makes it the oldest tale of the Urals that can be followed for a thousand years.",
+   "links": [
+    "yk-animals",
+    "qc-clan-signs"
+   ]
+  }
+ ]
+}

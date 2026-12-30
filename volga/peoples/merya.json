@@ -1,0 +1,449 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "merya",
+  "order": 2,
+  "name": "Merya",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Volga Finnic",
+  "centre": {
+   "lat": 57.2,
+   "lon": 39.45
+  },
+  "years": [
+   500,
+   1150
+  ],
+  "absences": {
+   "festival": "No feast of the Merya is described. The chronicle shows the people gathering in years of famine, told under Mysteries and Rites."
+  },
+  "forms": [
+   "Merens (Jordanes)",
+   "Меря (Russian chronicles)",
+   "Mirri (Adam of Bremen)"
+  ],
+  "span": "From the sixth century to the twelfth, when the Merya became part of the Russian people of Rostov and Suzdal",
+  "lands": "The lakes Nero and Pleshcheyevo and the upper Volga about Yaroslavl and Kostroma.",
+  "summary": "'On Lake Rostov sit the Merya, and on Lake Kleshchino the Merya also,' the Primary Chronicle says. They were a people of lake shores and river mouths, traders in furs, whose chief place was the Sarskoye hillfort. Northmen and Slavs settled among them in the ninth and tenth centuries, the town of Rostov grew up beside their fort, and by the twelfth century their name is no longer used. Their religion is known from their graves, from the saints' lives of Rostov and from what the chronicle tells of the sorcerers who rose in their country in 1024 and 1071. A stone they honoured is honoured still.",
+  "witnesses": [
+   "Jordanes, Getica 116.",
+   "Primary Chronicle, under 859, 907, 1024 and 1071.",
+   "Lives of Leontius and Abraham of Rostov.",
+   "Life of Irinarkh of Rostov."
+  ],
+  "timeline": [
+   {
+    "when": "551",
+    "year": 551,
+    "text": "Jordanes names the Merens."
+   },
+   {
+    "when": "859",
+    "year": 859,
+    "text": "The chronicle counts the Merya among those who pay tribute to the Varangians."
+   },
+   {
+    "when": "907",
+    "year": 907,
+    "text": "Merya go with Oleg against Constantinople."
+   },
+   {
+    "when": "1024",
+    "year": 1024,
+    "text": "Sorcerers rise at Suzdal in a famine."
+   },
+   {
+    "when": "1071",
+    "year": 1071,
+    "text": "Two sorcerers lead the hungry from Yaroslavl to Beloozero."
+   },
+   {
+    "when": "c. 1073",
+    "year": 1073,
+    "text": "Bishop Leontius is killed at Rostov."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      38.29,
+      57.17
+     ],
+     [
+      38.41,
+      57.38
+     ],
+     [
+      38.56,
+      57.56
+     ],
+     [
+      38.74,
+      57.74
+     ],
+     [
+      38.96,
+      57.91
+     ],
+     [
+      39.24,
+      58.07
+     ],
+     [
+      39.56,
+      58.23
+     ],
+     [
+      39.94,
+      58.38
+     ],
+     [
+      40.34,
+      58.49
+     ],
+     [
+      40.78,
+      58.58
+     ],
+     [
+      41.25,
+      58.64
+     ],
+     [
+      41.75,
+      58.66
+     ],
+     [
+      42.19,
+      58.65
+     ],
+     [
+      42.56,
+      58.6
+     ],
+     [
+      42.88,
+      58.51
+     ],
+     [
+      43.12,
+      58.39
+     ],
+     [
+      43.27,
+      58.24
+     ],
+     [
+      43.31,
+      58.06
+     ],
+     [
+      43.24,
+      57.86
+     ],
+     [
+      43.06,
+      57.64
+     ],
+     [
+      42.85,
+      57.42
+     ],
+     [
+      42.6,
+      57.23
+     ],
+     [
+      42.31,
+      57.04
+     ],
+     [
+      41.99,
+      56.86
+     ],
+     [
+      41.67,
+      56.71
+     ],
+     [
+      41.36,
+      56.57
+     ],
+     [
+      41.05,
+      56.45
+     ],
+     [
+      40.75,
+      56.35
+     ],
+     [
+      40.44,
+      56.27
+     ],
+     [
+      40.13,
+      56.21
+     ],
+     [
+      39.81,
+      56.16
+     ],
+     [
+      39.49,
+      56.14
+     ],
+     [
+      39.18,
+      56.14
+     ],
+     [
+      38.89,
+      56.16
+     ],
+     [
+      38.62,
+      56.21
+     ],
+     [
+      38.38,
+      56.29
+     ],
+     [
+      38.21,
+      56.4
+     ],
+     [
+      38.12,
+      56.55
+     ],
+     [
+      38.11,
+      56.74
+     ],
+     [
+      38.19,
+      56.96
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    600,
+    1100
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "archaeology: Sarskoye hillfort"
+   ],
+   "scholarship": [
+    "Leontyev 1996",
+    "Ryabinin 1997"
+   ],
+   "place": {
+    "name": "Sarskoye hillfort",
+    "lat": 57.074,
+    "lon": 39.289,
+    "exact": true
+   },
+   "id": "yb-sarskoye",
+   "name": "The Sarskoye hillfort",
+   "line": "The chief place of the Merya, on a ridge in a bend of the river Sara south of Lake Nero.",
+   "text": "The Sarskoye hillfort stood on a narrow ridge above the Sara, with four banks across its neck. From the seventh century it was the centre of the Merya of Lake Nero, a place of smiths, jewellers and fur traders, and Arab silver and Scandinavian weapons reached it in the ninth. Among the finds are the amulets that mark the people: bronze horses with rattling pendants, bears' teeth and beavers' ankle bones worn at the belt, and small clay paws. When the prince's town of Rostov grew up on the lake shore in the tenth century, the old fort lost its place and was left by the eleventh. The legend of Rostov remembers a 'Chud end' of the town where the old belief held longest.",
+   "links": [
+    "fz-pendants",
+    "yb-veles",
+    "yb-paws"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "rostovlives: Life of Irinarkh of Rostov",
+    "church"
+   ],
+   "scholarship": [
+    "Dubov 1990",
+    "Leontyev 1996"
+   ],
+   "place": {
+    "name": "The Blue Stone on Lake Pleshcheyevo",
+    "lat": 56.78,
+    "lon": 38.83,
+    "exact": false
+   },
+   "id": "yb-blue-stone",
+   "name": "The Blue Stone",
+   "forms": [
+    "Синь-камень",
+    "Sin-Kamen"
+   ],
+   "line": "A grey-blue boulder on the shore of Lake Pleshcheyevo, honoured with gatherings on the day of Peter and Paul.",
+   "text": "Below the old hillfort of Kleshchin on Lake Pleshcheyevo lies a boulder of some twelve tons that turns dark blue when wet. The Life of Irinarkh tells that in the first years of the seventeenth century the people of Pereslavl gathered at the stone each year on the day of Peter and Paul and honoured it, 'for an unclean spirit lived in it'. At the saint's word a deacon dug a pit and buried it. It came to light again. In 1788 it was dragged over the ice to be built into the foundation of a church, the ice broke and it sank, and some seventy years later it lay on the shore once more, moved, it is thought, by the ice of the lake. The hillfort above was a Merya place before the Russian town, and the honour paid to the stone is held to go back to them.",
+   "contested": "No writing joins the stone to the Merya by name. The link rests on the place, beside their fort, and on the worship of stones recorded for the peoples of the Volga.",
+   "links": []
+  },
+  {
+   "cat": "site",
+   "years": [
+    800,
+    1030
+   ],
+   "recorded": "recorded in the 18th century from older tradition",
+   "sources": [
+    "yaroslavltale"
+   ],
+   "scholarship": [
+    "Voronin 1941",
+    "Dubov 1990"
+   ],
+   "place": {
+    "name": "The meeting of the Kotorosl and the Volga at Yaroslavl",
+    "lat": 57.622,
+    "lon": 39.905,
+    "exact": false
+   },
+   "id": "yb-bear-corner",
+   "name": "The Bear's Corner at Yaroslavl",
+   "forms": [
+    "Медвежий угол"
+   ],
+   "line": "Where the Kotorosl meets the Volga a settlement honoured a god of cattle and kept a sacred bear.",
+   "text": "The Tale of the Building of Yaroslavl says that before the town there was a settlement called the Bear's Corner. Its people bowed to the idol of Volos, 'the cattle god', kept an undying fire before it and had a soothsayer who read the smoke and was himself burnt if the fire went out. At the first driving of the herds to pasture they killed a bull calf and a heifer for the god. When Prince Yaroslav came, they loosed 'a fierce beast' and dogs upon him, and he killed the beast with his axe. The town's arms show the bear to this day. The god's name is Slavic, but the place lay in the Merya country, and the bear and the cattle god are read together as the Volga form of the lord of beasts.",
+   "links": [
+    "yb-paws",
+    "yb-veles"
+   ],
+   "contested": "The Tale is a late text, written down in the eighteenth century, and its details cannot be checked. Graves of the tenth century near Yaroslavl with clay bear paws show that the bear was honoured there.",
+   "short": "Yaroslavl"
+  },
+  {
+   "cat": "god",
+   "years": [
+    900,
+    1100
+   ],
+   "recorded": "15th century, of the 11th",
+   "sources": [
+    "rostovlives: Life of Abraham of Rostov"
+   ],
+   "scholarship": [
+    "Dubov 1990",
+    "Petrukhin 2000"
+   ],
+   "id": "yb-veles",
+   "name": "The stone idol of the Chud end",
+   "forms": [
+    "Veles"
+   ],
+   "line": "A stone god at Rostov to whom the whole quarter bowed, until a monk broke it.",
+   "text": "The Life of Abraham of Rostov tells that when the saint came to the town 'not all had yet received baptism, and the Chud end bowed to a stone idol of Veles'. An evil spirit lived in the stone and frightened those who passed. Abraham could not come near it until John the Evangelist met him on the road and gave him a staff, with which he struck the idol to dust. He built a church of the Epiphany on the spot. Chud is the Russian word for the Finnic peoples, and the Chud end was the quarter of the Merya. The name Veles is the one a Russian writer would give to a god of cattle and wealth. What the Merya themselves called him is not recorded.",
+   "links": [
+    "yb-bear-corner",
+    "yb-blue-stone",
+    "sl-veles"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1100
+   ],
+   "recorded": "9th-11th century",
+   "sources": [
+    "archaeology: barrows of Timerevo, Mikhailovskoye and Petrovskoye near Yaroslavl"
+   ],
+   "scholarship": [
+    "Voronin 1941",
+    "Dubov 1982",
+    "Ryabinin 1997"
+   ],
+   "id": "yb-paws",
+   "name": "Clay paws in the grave",
+   "place": {
+    "name": "The Merya land by Lake Nero; told of the whole people",
+    "lat": 57.38,
+    "lon": 39.49,
+    "exact": false
+   },
+   "line": "A paw of baked clay and a clay ring laid on the pyre, to climb with on the far side.",
+   "text": "In the barrows near Yaroslavl and on the Klyazma, of the ninth to the eleventh century, the burnt dead were given small paws modelled in clay, sometimes with a clay ring beside them. Some are plainly a bear's paw and some a beaver's. Real bear claws and paws are found too. The same clay paws lie in graves on the Åland islands, and nowhere else, which shows how far the fur traders of the Volga road travelled. Beliefs recorded later among the peoples of the Volga explain them: the dead must climb a steep mountain to reach the other world, and a bear's claws help. People kept their own nail parings through life for the same climb.",
+   "links": [
+    "yb-bear-corner",
+    "hk-customs"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1024,
+    1071
+   ],
+   "recorded": "c. 1113, of 1024 and 1071",
+   "sources": [
+    "pvl: under 1024 and 1071"
+   ],
+   "scholarship": [
+    "Voronin 1941",
+    "Dubov 1982",
+    "Ryabinin 1997"
+   ],
+   "id": "yb-sorcerers",
+   "name": "The sorcerers of the famine",
+   "place": {
+    "name": "The Merya land by Lake Nero; told of the whole people",
+    "lat": 56.99,
+    "lon": 39.49,
+    "exact": false
+   },
+   "line": "In hungry years sorcerers led the people against those who 'held the harvest back'.",
+   "text": "In 1024 there was famine in the Suzdal land, and sorcerers rose and 'killed the old people, saying that they were keeping back the plenty'. In 1071 two sorcerers set out from Yaroslavl along the Volga and the Sheksna in another famine. At each settlement they named the best women, saying, 'This one holds the grain, this one the honey, this one the fish, this one the furs.' People brought them their sisters, mothers and wives, and the sorcerers 'cut behind their shoulders' and seemed to draw out grain or fish, and killed many. Three hundred followed them to Beloozero, where Yan, the prince's tax gatherer, had them seized. He handed them to the kinsmen of the women they had killed, who put them to death and hung them on an oak, and in the night a bear climbed up and ate them. Mordvin custom recorded eight centuries later throws light on the scene. Before a village prayer the collectors of offerings went from house to house, and the women, bare to the waist, stood with their backs to them, holding bags of flour and honey over their shoulders. The collector pricked the shoulder lightly with a knife, cut the strings and took the bag.",
+   "links": [
+    "yb-creation",
+    "yc-collectors"
+   ],
+   "contested": "Whether the sorcerers were Merya or Slavs is not said. The country was Merya, and both the rite and the creation story they told have their nearest likeness among the Volga Finns."
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1024,
+    1071
+   ],
+   "recorded": "c. 1113, of 1071",
+   "sources": [
+    "pvl: under 1071"
+   ],
+   "scholarship": [
+    "Petrukhin 2000",
+    "Ryabinin 1997"
+   ],
+   "id": "yb-creation",
+   "name": "How man was made, as the sorcerers told it",
+   "kind": "cosmos",
+   "line": "'God washed in the bath house and sweated, and wiped himself with a wisp of straw.'",
+   "text": "When Yan questioned the two sorcerers, he asked how man was made. They answered: 'God washed in the bath house and sweated, and wiped himself with a wisp, and threw it down from heaven to the earth. And Satan disputed with God which of them should make man of it. And the devil made man, and God put a soul into him. So when a man dies, his body goes into the earth and his soul to God.' Asked what god they believed in, they named one 'who sits in the abyss'. The chronicler follows this with a second story, of a Novgorod man who visited a sorcerer of the Chud and was told that his gods lived in the abyss, black and winged. It is the oldest telling of a story that was taken down among the Mordvins in the nineteenth century, where Shaitan shapes the body of clay and God's cloth and God gives the breath.",
+   "links": [
+    "fz-diver",
+    "hq-creation",
+    "yb-sorcerers"
+   ]
+  }
+ ]
+}

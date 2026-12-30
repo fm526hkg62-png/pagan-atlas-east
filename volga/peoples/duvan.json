@@ -1,0 +1,152 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "duvan",
+  "order": 119,
+  "name": "Duvan",
+  "native": "Дыуан",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.7,
+   "lon": 57.9
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "forms": [
+   "Duvan"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The upland between the Yuryuzan and the Ay.",
+  "summary": "The Duvan are a clan of the north-eastern Bashkirs on the upland between the Yuryuzan and the Ay, kin by their genealogy to the Duvaney of the Belaya.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1600",
+    "year": 1600,
+    "text": "After the fall of the khan of Siberia the Bashkirs of the east and beyond the Urals come under Moscow."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      57.77,
+      55.48
+     ],
+     [
+      57.68,
+      55.51
+     ],
+     [
+      57.55,
+      55.57
+     ],
+     [
+      57.32,
+      55.69
+     ],
+     [
+      57.22,
+      55.76
+     ],
+     [
+      57.2,
+      55.78
+     ],
+     [
+      57.21,
+      55.83
+     ],
+     [
+      57.27,
+      55.99
+     ],
+     [
+      57.31,
+      56.04
+     ],
+     [
+      57.37,
+      56.08
+     ],
+     [
+      57.45,
+      56.11
+     ],
+     [
+      57.69,
+      56.16
+     ],
+     [
+      57.88,
+      56.16
+     ],
+     [
+      57.98,
+      56.16
+     ],
+     [
+      58.01,
+      56.15
+     ],
+     [
+      58.05,
+      56.12
+     ],
+     [
+      58.19,
+      55.9
+     ],
+     [
+      58.17,
+      55.84
+     ],
+     [
+      58.09,
+      55.63
+     ],
+     [
+      58.07,
+      55.51
+     ],
+     [
+      58.06,
+      55.5
+     ],
+     [
+      58.04,
+      55.5
+     ],
+     [
+      57.94,
+      55.51
+     ],
+     [
+      57.86,
+      55.5
+     ],
+     [
+      57.8,
+      55.48
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  }
+ },
+ "entries": []
+}

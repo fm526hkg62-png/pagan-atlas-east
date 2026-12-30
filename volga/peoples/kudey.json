@@ -1,0 +1,184 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "kudey",
+  "order": 117,
+  "name": "Kudey",
+  "native": "Ҡудей",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.0,
+   "lon": 57.4
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "absences": {
+   "rite": "The brands of the branches are given above. What is known of the clans' birds and trees is told with the Bashkirs.",
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  },
+  "forms": [
+   "Kudey"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The mountain forests of the Sim and the lower Yuryuzan.",
+  "summary": "The Kudey are a clan of the north-eastern Bashkirs in the mountain forests, with the branches Shaytan-Kudey, Urman-Kudey, Turkmen-Kudey and Bulekey-Kudey. The brand of the Urman-Kudey is the goose foot, that of the Turkmen-Kudey and Bulekey-Kudey the pitchfork. Salavat Yulayev, the singer and leader of the rising of 1773, was of the Shaytan-Kudey.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1600",
+    "year": 1600,
+    "text": "After the fall of the khan of Siberia the Bashkirs of the east and beyond the Urals come under Moscow."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      57.58,
+      54.55
+     ],
+     [
+      57.44,
+      54.59
+     ],
+     [
+      57.35,
+      54.6
+     ],
+     [
+      57.3,
+      54.62
+     ],
+     [
+      57.25,
+      54.64
+     ],
+     [
+      57.06,
+      54.79
+     ],
+     [
+      56.87,
+      54.91
+     ],
+     [
+      56.81,
+      54.95
+     ],
+     [
+      56.77,
+      55.0
+     ],
+     [
+      56.73,
+      55.05
+     ],
+     [
+      56.7,
+      55.11
+     ],
+     [
+      56.7,
+      55.16
+     ],
+     [
+      56.72,
+      55.22
+     ],
+     [
+      56.76,
+      55.27
+     ],
+     [
+      56.89,
+      55.38
+     ],
+     [
+      57.03,
+      55.51
+     ],
+     [
+      57.08,
+      55.52
+     ],
+     [
+      57.15,
+      55.49
+     ],
+     [
+      57.23,
+      55.42
+     ],
+     [
+      57.47,
+      55.17
+     ],
+     [
+      57.57,
+      55.12
+     ],
+     [
+      57.63,
+      55.08
+     ],
+     [
+      57.7,
+      55.0
+     ],
+     [
+      57.74,
+      54.97
+     ],
+     [
+      57.76,
+      54.94
+     ],
+     [
+      57.77,
+      54.83
+     ],
+     [
+      57.78,
+      54.75
+     ],
+     [
+      57.77,
+      54.68
+     ],
+     [
+      57.76,
+      54.63
+     ],
+     [
+      57.74,
+      54.59
+     ],
+     [
+      57.7,
+      54.56
+     ],
+     [
+      57.66,
+      54.55
+     ],
+     [
+      57.62,
+      54.54
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

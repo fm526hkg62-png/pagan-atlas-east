@@ -1,0 +1,116 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "tanyp",
+  "order": 113,
+  "name": "Tanyp",
+  "native": "Танып",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 56.25,
+   "lon": 55.65
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "forms": [
+   "Tanyp"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The upper Bystry Tanyp.",
+  "summary": "The Tanyp are a clan of the northern Bashkirs on the upper Bystry Tanyp, and share their name with the river.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "1557",
+    "year": 1557,
+    "text": "The Bashkirs of the north and west come under Moscow, and the clans keep their lands by charter."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      55.46,
+      56.21
+     ],
+     [
+      55.55,
+      56.48
+     ],
+     [
+      55.57,
+      56.52
+     ],
+     [
+      55.71,
+      56.49
+     ],
+     [
+      55.78,
+      56.47
+     ],
+     [
+      55.93,
+      56.34
+     ],
+     [
+      55.95,
+      56.31
+     ],
+     [
+      55.95,
+      56.29
+     ],
+     [
+      55.93,
+      56.26
+     ],
+     [
+      55.89,
+      56.22
+     ],
+     [
+      55.84,
+      56.18
+     ],
+     [
+      55.7,
+      56.12
+     ],
+     [
+      55.62,
+      56.15
+     ],
+     [
+      55.5,
+      56.16
+     ],
+     [
+      55.48,
+      56.17
+     ],
+     [
+      55.47,
+      56.18
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,408 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "western-mansi",
+  "order": 54,
+  "name": "Western Mansi",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Mansi",
+  "centre": {
+   "lat": 59.9,
+   "lon": 58.6
+  },
+  "years": [
+   1300,
+   1950
+  ],
+  "absences": {
+   "god": "The gods of the western Mansi are those told on the page of the Mansi, as far as Kannisto could still record them.",
+   "festival": "No feast of the western Mansi is described."
+  },
+  "forms": [
+   "Chusovaya, Vishera and Lozva Voguls"
+  ],
+  "span": "From the fourteenth century to the twentieth",
+  "lands": "The western slope of the Urals on the Vishera, the Chusovaya and the Sylva until the eighteenth century. The Mansi of the Pelym, the lower and middle Lozva and the Vagil, who spoke the western dialects into the twentieth century, have pages of their own.",
+  "summary": "Until the seventeenth century Mansi lived on the European side of the Urals, on the Vishera, the Chusovaya and the Sylva. Russian settlement and the works of the Stroganovs drove them east or absorbed them. East of the ridge their speech lived on along the Pelym, the Lozva and the Vagil, where Kannisto wrote it down between 1901 and 1906 and where the last speakers died in the later twentieth century. They left their mark in the names of rocks and rivers and in the painted cliffs to which they brought offerings.",
+  "witnesses": [
+   "Russian chronicles and Stroganov papers.",
+   "Travellers of the Academy, 1770s.",
+   "Kannisto, 1901-1906."
+  ],
+  "timeline": [
+   {
+    "when": "1396",
+    "year": 1396,
+    "text": "The chronicle names the Voguls on the upper Kama."
+   },
+   {
+    "when": "1581",
+    "year": 1581,
+    "text": "The Pelym prince raids the Chusovaya towns with the western Mansi."
+   },
+   {
+    "when": "1770s",
+    "year": 1772,
+    "text": "Lepekhin and Georgi meet Mansi on the Chusovaya and Vishera."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      58.17,
+      60.13
+     ],
+     [
+      58.19,
+      60.2
+     ],
+     [
+      58.19,
+      60.25
+     ],
+     [
+      58.18,
+      60.28
+     ],
+     [
+      58.15,
+      60.31
+     ],
+     [
+      58.1,
+      60.34
+     ],
+     [
+      57.95,
+      60.41
+     ],
+     [
+      57.8,
+      60.49
+     ],
+     [
+      57.74,
+      60.54
+     ],
+     [
+      57.6,
+      60.67
+     ],
+     [
+      56.95,
+      60.69
+     ],
+     [
+      56.55,
+      60.71
+     ],
+     [
+      56.52,
+      60.78
+     ],
+     [
+      56.51,
+      60.82
+     ],
+     [
+      56.5,
+      60.91
+     ],
+     [
+      56.51,
+      60.98
+     ],
+     [
+      56.52,
+      61.02
+     ],
+     [
+      56.55,
+      61.09
+     ],
+     [
+      56.62,
+      61.19
+     ],
+     [
+      56.7,
+      61.26
+     ],
+     [
+      56.8,
+      61.33
+     ],
+     [
+      56.91,
+      61.39
+     ],
+     [
+      57.04,
+      61.43
+     ],
+     [
+      57.17,
+      61.47
+     ],
+     [
+      57.32,
+      61.49
+     ],
+     [
+      57.46,
+      61.5
+     ],
+     [
+      57.61,
+      61.5
+     ],
+     [
+      57.75,
+      61.48
+     ],
+     [
+      57.89,
+      61.45
+     ],
+     [
+      58.0,
+      61.42
+     ],
+     [
+      58.09,
+      61.39
+     ],
+     [
+      58.2,
+      61.33
+     ],
+     [
+      58.28,
+      61.27
+     ],
+     [
+      58.36,
+      61.2
+     ],
+     [
+      58.38,
+      61.2
+     ],
+     [
+      58.54,
+      61.2
+     ],
+     [
+      58.73,
+      61.18
+     ],
+     [
+      58.89,
+      61.15
+     ],
+     [
+      59.0,
+      61.12
+     ],
+     [
+      59.02,
+      61.09
+     ],
+     [
+      59.01,
+      61.07
+     ],
+     [
+      58.98,
+      60.74
+     ],
+     [
+      58.91,
+      59.99
+     ],
+     [
+      58.92,
+      59.85
+     ],
+     [
+      58.93,
+      59.7
+     ],
+     [
+      58.96,
+      59.53
+     ],
+     [
+      59.11,
+      58.9
+     ],
+     [
+      59.12,
+      58.81
+     ],
+     [
+      59.11,
+      58.78
+     ],
+     [
+      58.99,
+      58.75
+     ],
+     [
+      58.88,
+      58.72
+     ],
+     [
+      58.71,
+      58.7
+     ],
+     [
+      58.49,
+      58.7
+     ],
+     [
+      58.32,
+      58.72
+     ],
+     [
+      58.14,
+      58.77
+     ],
+     [
+      57.96,
+      58.84
+     ],
+     [
+      57.87,
+      58.89
+     ],
+     [
+      57.79,
+      58.95
+     ],
+     [
+      57.73,
+      59.01
+     ],
+     [
+      57.68,
+      59.06
+     ],
+     [
+      57.63,
+      59.15
+     ],
+     [
+      57.6,
+      59.25
+     ],
+     [
+      57.81,
+      59.47
+     ],
+     [
+      57.93,
+      59.62
+     ],
+     [
+      57.97,
+      59.68
+     ],
+     [
+      58.01,
+      59.79
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -2000,
+    1700
+   ],
+   "recorded": "Stone Age to 17th century",
+   "sources": [
+    "archaeology: Pisany Kamen on the Vishera",
+    "strahlenberg"
+   ],
+   "scholarship": [
+    "Oborin and Chagin 1988"
+   ],
+   "place": {
+    "name": "Pisany Kamen on the Vishera",
+    "lat": 60.62,
+    "lon": 57.85,
+    "exact": false
+   },
+   "id": "wt-pisany",
+   "name": "The Painted Rock on the Vishera",
+   "forms": [
+    "Pisany Kamen"
+   ],
+   "line": "A cliff over the river painted in red with elk, men and suns, with an offering place at its foot.",
+   "text": "On the upper Vishera a limestone wall rises from the water, and on it, in red ochre, are figures painted over some thousands of years: elk, a bear, men with raised arms, and circles with rays. Strahlenberg first described it in 1730. The paintings run from the New Stone Age to the Bronze Age. At the foot Bader's dig of 1949 found arrowheads, hunting amulets, claws of beasts, bone plates, a few sherds and flint tools, and no hearth: things given at the rock, not left by people living there. The Mansi of the Vishera honoured the place until they left the river, and boatmen threw a coin into the water as they passed.",
+   "links": [
+    "pq-kanin",
+    "jm-caves"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1300,
+    1900
+   ],
+   "recorded": "18th century",
+   "sources": [
+    "academy"
+   ],
+   "scholarship": [
+    "Karjalainen 1921"
+   ],
+   "id": "wt-travellers",
+   "name": "What the travellers saw on the Chusovaya",
+   "place": {
+    "name": "The Chusovaya and Vishera country; told of the whole people",
+    "lat": 59.83,
+    "lon": 58.93,
+    "exact": false
+   },
+   "line": "Images in caves and under firs, to which hunters brought the heads of their game.",
+   "text": "The travellers of the Academy in the 1770s still met Mansi on the western rivers who had been baptised and kept their own ways. They wrote that each kin had its images of wood or stone in a cave or under a fir in the forest, that hunters brought them the head and hide of an elk or the first sable and smeared their mouths with blood and fat, and that after a kill the men bowed to the sun. Cliffs along the Chusovaya are still called 'Shaitan rocks' and caves 'Vogul caves' from what was found in them.",
+   "links": [
+    "jj-idols",
+    "wt-pisany"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1300,
+    1900
+   ],
+   "recorded": "1901-1906",
+   "sources": [
+    "kannisto"
+   ],
+   "scholarship": [
+    "Karjalainen 1921"
+   ],
+   "id": "wt-last",
+   "name": "Prayers and tales of the Lozva and the Vagil",
+   "kind": "tale",
+   "line": "Prayers and tales written down on the Pelym, the Lozva and the Vagil by a Finnish visitor.",
+   "text": "Artturi Kannisto travelled among all the Mansi from 1901 to 1906. On the Pelym, the lower Lozva and the Vagil the western dialects were living speech, and on the middle Lozva he found one last speaker. He took down from them prayers to the sky father and to the guardian of the place, tales of the woman's little son and accounts of the sacrifice of horses. What is known of the western Mansi in their own words comes from those years and from Munkácsi's journey before him.",
+   "links": [
+    "jl-mir-susne-khum"
+   ]
+  }
+ ]
+}

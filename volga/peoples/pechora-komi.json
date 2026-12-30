@@ -1,0 +1,378 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "pechora-komi",
+  "order": 43,
+  "name": "Komi of the Pechora",
+  "native": "Печораса",
+  "family": "Uralic",
+  "branch": "Komi",
+  "centre": {
+   "lat": 62.7,
+   "lon": 56.2
+  },
+  "years": [
+   1600,
+   1950
+  ],
+  "absences": {
+   "god": "The spirits of the Pechora Komi are those told on the page of the Komi. Voipel has his seat on their mountain.",
+   "festival": "The feasts of the Pechora Komi are those told on the page of the Komi.",
+   "rite": "Their rites are those of the Komi.",
+   "lore": "Their tales and their picture of the world are those of the Komi."
+  },
+  "forms": [
+   "Печораса"
+  ],
+  "span": "From the seventeenth century to 1950",
+  "lands": "The upper Pechora with the Ilych and the Shchugor, at the foot of the northern Urals.",
+  "summary": "Komi hunters from the Vychegda settled the upper Pechora in the seventeenth century. Before them it was the hunting ground of the Mansi, whose holy places lie in the caves and on the summits of the Urals above. The Komi took over the respect due to them.",
+  "witnesses": [
+   "Excavations in the caves of the Pechora.",
+   "Collectors of the twentieth century."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1000 BCE",
+    "year": -1000,
+    "text": "The first offerings are left in the Kanin cave."
+   },
+   {
+    "when": "c. 1674",
+    "year": 1674,
+    "text": "Troitsko-Pechorsk is founded."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      54.98,
+      63.08
+     ],
+     [
+      54.94,
+      63.19
+     ],
+     [
+      54.95,
+      63.19
+     ],
+     [
+      55.03,
+      63.26
+     ],
+     [
+      55.13,
+      63.33
+     ],
+     [
+      55.29,
+      63.42
+     ],
+     [
+      55.43,
+      63.47
+     ],
+     [
+      55.46,
+      63.55
+     ],
+     [
+      55.5,
+      63.61
+     ],
+     [
+      55.55,
+      63.69
+     ],
+     [
+      55.6,
+      63.75
+     ],
+     [
+      55.75,
+      63.88
+     ],
+     [
+      55.88,
+      63.96
+     ],
+     [
+      56.01,
+      64.02
+     ],
+     [
+      56.02,
+      64.04
+     ],
+     [
+      56.04,
+      64.11
+     ],
+     [
+      56.08,
+      64.18
+     ],
+     [
+      56.28,
+      64.32
+     ],
+     [
+      56.41,
+      64.42
+     ],
+     [
+      56.46,
+      64.47
+     ],
+     [
+      56.55,
+      64.6
+     ],
+     [
+      56.78,
+      64.69
+     ],
+     [
+      56.98,
+      64.74
+     ],
+     [
+      57.15,
+      64.78
+     ],
+     [
+      57.34,
+      64.79
+     ],
+     [
+      57.55,
+      64.8
+     ],
+     [
+      57.74,
+      64.79
+     ],
+     [
+      57.95,
+      64.76
+     ],
+     [
+      58.09,
+      64.73
+     ],
+     [
+      58.3,
+      64.66
+     ],
+     [
+      58.33,
+      64.66
+     ],
+     [
+      58.46,
+      64.7
+     ],
+     [
+      58.63,
+      64.75
+     ],
+     [
+      58.77,
+      64.78
+     ],
+     [
+      58.92,
+      64.8
+     ],
+     [
+      59.29,
+      64.61
+     ],
+     [
+      59.38,
+      64.47
+     ],
+     [
+      59.44,
+      64.24
+     ],
+     [
+      59.45,
+      63.95
+     ],
+     [
+      59.38,
+      63.3
+     ],
+     [
+      59.34,
+      63.02
+     ],
+     [
+      59.16,
+      63.02
+     ],
+     [
+      58.91,
+      63.03
+     ],
+     [
+      58.77,
+      63.05
+     ],
+     [
+      58.63,
+      63.08
+     ],
+     [
+      58.41,
+      63.15
+     ],
+     [
+      58.38,
+      63.15
+     ],
+     [
+      58.35,
+      63.07
+     ],
+     [
+      58.32,
+      63.01
+     ],
+     [
+      58.25,
+      62.91
+     ],
+     [
+      58.16,
+      62.81
+     ],
+     [
+      58.02,
+      62.7
+     ],
+     [
+      58.02,
+      62.68
+     ],
+     [
+      58.07,
+      62.56
+     ],
+     [
+      58.09,
+      62.48
+     ],
+     [
+      58.1,
+      62.39
+     ],
+     [
+      58.09,
+      62.28
+     ],
+     [
+      57.85,
+      62.13
+     ],
+     [
+      57.61,
+      61.98
+     ],
+     [
+      57.05,
+      61.65
+     ],
+     [
+      56.79,
+      61.51
+     ],
+     [
+      56.66,
+      61.5
+     ],
+     [
+      56.43,
+      61.51
+     ],
+     [
+      56.22,
+      61.53
+     ],
+     [
+      56.02,
+      61.57
+     ],
+     [
+      55.93,
+      61.75
+     ],
+     [
+      55.86,
+      61.85
+     ],
+     [
+      55.75,
+      61.98
+     ],
+     [
+      55.44,
+      62.33
+     ],
+     [
+      55.29,
+      62.51
+     ],
+     [
+      55.18,
+      62.67
+     ],
+     [
+      55.09,
+      62.83
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "komifolk"
+   ],
+   "scholarship": [
+    "Konakov 1999"
+   ],
+   "place": {
+    "name": "Telpos-Iz",
+    "lat": 63.917,
+    "lon": 59.183,
+    "exact": false
+   },
+   "id": "kg-telpos",
+   "name": "Telpos-Iz",
+   "forms": [
+    "Tölpoz-Iz",
+    "Ne-Pubi-Nyor (Mansi)"
+   ],
+   "line": "'The mountain of the nest of the winds', where Voipel sits and silence is kept.",
+   "text": "Telpos-Iz is the highest peak of the northern Urals, above the river Shchugor. Its Komi name means 'the mountain of the nest of the winds'. Cloud hangs on it and storms come from it without warning. The Komi boatmen and hunters held that Voipel, the lord of the north wind, lives on its summit, where an idol once stood. Passing below on the river they did not shout, sing or knock on the boat. A merchant who struck up a song there, they say, was turned to stone with his boat. The Mansi call the mountain 'the woman's stone' and have their own sacred pair of summits beside it.",
+   "links": [
+    "ko-voipel",
+    "pv-letter"
+   ]
+  }
+ ]
+}

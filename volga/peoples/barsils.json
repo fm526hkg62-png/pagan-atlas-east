@@ -1,0 +1,154 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "barsils",
+  "order": 75,
+  "name": "Barsils",
+  "native": "Barsula; Bersula",
+  "family": "Turkic",
+  "branch": "Oghur",
+  "centre": {
+   "lat": 54.2,
+   "lon": 48.6
+  },
+  "years": [
+   700,
+   1100
+  ],
+  "absences": {
+   "god": "No god of the Barsils is named.",
+   "site": "No holy place of the Barsils is known.",
+   "festival": "No feast of the Barsils is described.",
+   "rite": "No rite of the Barsils is described.",
+   "lore": "No tale of the Barsils has come down."
+  },
+  "forms": [
+   "Bersula (Ibn Rusta)",
+   "Barsilians (Byzantine writers)",
+   "Baranjar (Ibn Fadlan, if they are meant)"
+  ],
+  "span": "From the seventh century to the tenth",
+  "lands": "Earlier the north-eastern Caucasus. On the Volga, the country near the Bulgar capital.",
+  "summary": "The Barsils came to the Volga from Berzilia in the north-eastern Caucasus, a land the Byzantine writers knew as an early home of the Khazars. Ibn Rusta counts them one of the three kinds of Bulgars. Ibn Fadlan met a household of five thousand people called al-Baranjar, 'all of whom had accepted Islam', and for whom a wooden mosque had been built. That these were the Barsils is a proposal of scholars. Others join the name to the Khazar town of Balanjar.",
+  "witnesses": [
+   "Theophylact Simocatta and Theophanes on Berzilia.",
+   "Ibn Rusta.",
+   "Ibn Fadlan, 922."
+  ],
+  "timeline": [
+   {
+    "when": "7th-8th century",
+    "year": 680,
+    "text": "Barsils move north with the Bulgars."
+   },
+   {
+    "when": "922",
+    "year": 922,
+    "text": "Ibn Fadlan meets the Baranjar, who may be the Barsils, by the capital."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      47.66,
+      54.31
+     ],
+     [
+      48.18,
+      54.88
+     ],
+     [
+      48.81,
+      54.68
+     ],
+     [
+      48.87,
+      54.65
+     ],
+     [
+      48.95,
+      54.6
+     ],
+     [
+      49.02,
+      54.44
+     ],
+     [
+      49.27,
+      53.76
+     ],
+     [
+      49.31,
+      53.67
+     ],
+     [
+      49.32,
+      53.56
+     ],
+     [
+      49.32,
+      53.48
+     ],
+     [
+      49.31,
+      53.28
+     ],
+     [
+      49.29,
+      53.2
+     ],
+     [
+      49.1,
+      53.2
+     ],
+     [
+      48.98,
+      53.23
+     ],
+     [
+      48.79,
+      53.27
+     ],
+     [
+      48.25,
+      53.45
+     ],
+     [
+      48.0,
+      53.55
+     ],
+     [
+      47.8,
+      53.66
+     ],
+     [
+      47.65,
+      53.77
+     ],
+     [
+      47.54,
+      53.89
+     ],
+     [
+      47.48,
+      53.99
+     ],
+     [
+      47.47,
+      54.08
+     ],
+     [
+      47.5,
+      54.16
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": []
+}

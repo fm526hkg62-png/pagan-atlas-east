@@ -1,0 +1,216 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "salym-khanty",
+  "order": 68,
+  "name": "Khanty of the Salym",
+  "native": "",
+  "family": "Uralic",
+  "branch": "Khanty",
+  "centre": {
+   "lat": 60.3,
+   "lon": 71.3
+  },
+  "years": [
+   1500,
+   1950
+  ],
+  "absences": {
+   "god": "Their gods and spirits are those of the Khanty.",
+   "site": "No single holy place of the Khanty of the Salym is told here.",
+   "festival": "No single feast of the Khanty of the Salym is told here.",
+   "rite": "Their rites are those of the Khanty.",
+   "lore": "Their tales and their picture of the world are those of the Khanty."
+  },
+  "forms": [
+   "Salym Ostyaks"
+  ],
+  "span": "From the sixteenth century to 1950",
+  "lands": "The river Salym, which joins the Ob from the south between the Irtysh mouth and Surgut.",
+  "summary": "The Khanty of the Salym live between those of the Irtysh and those of Surgut, and their speech stands between the southern and the eastern dialects. L. R. Shults travelled on the Salym in 1911 and wrote of them. What is recorded of their religion is told with the Khanty as a whole.",
+  "witnesses": [
+   "Shults, 1911."
+  ],
+  "timeline": [
+   {
+    "when": "1911",
+    "year": 1911,
+    "text": "Shults travels on the Salym."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      70.3,
+      60.81
+     ],
+     [
+      70.31,
+      60.96
+     ],
+     [
+      70.41,
+      61.05
+     ],
+     [
+      70.53,
+      61.12
+     ],
+     [
+      70.71,
+      61.2
+     ],
+     [
+      70.87,
+      61.25
+     ],
+     [
+      71.03,
+      61.28
+     ],
+     [
+      71.2,
+      61.3
+     ],
+     [
+      71.34,
+      61.3
+     ],
+     [
+      71.46,
+      61.29
+     ],
+     [
+      71.57,
+      61.28
+     ],
+     [
+      71.7,
+      61.26
+     ],
+     [
+      71.77,
+      61.22
+     ],
+     [
+      71.92,
+      61.11
+     ],
+     [
+      72.05,
+      61.04
+     ],
+     [
+      72.13,
+      61.0
+     ],
+     [
+      72.19,
+      60.97
+     ],
+     [
+      72.24,
+      60.93
+     ],
+     [
+      72.28,
+      60.89
+     ],
+     [
+      72.29,
+      60.85
+     ],
+     [
+      72.28,
+      60.77
+     ],
+     [
+      72.22,
+      60.65
+     ],
+     [
+      72.13,
+      60.49
+     ],
+     [
+      71.92,
+      60.14
+     ],
+     [
+      71.82,
+      59.96
+     ],
+     [
+      71.81,
+      59.92
+     ],
+     [
+      71.82,
+      59.77
+     ],
+     [
+      71.87,
+      59.38
+     ],
+     [
+      71.87,
+      59.26
+     ],
+     [
+      71.67,
+      59.22
+     ],
+     [
+      71.5,
+      59.2
+     ],
+     [
+      71.19,
+      59.52
+     ],
+     [
+      71.05,
+      59.62
+     ],
+     [
+      70.9,
+      59.71
+     ],
+     [
+      70.74,
+      59.78
+     ],
+     [
+      70.56,
+      59.84
+     ],
+     [
+      70.43,
+      59.9
+     ],
+     [
+      70.35,
+      59.96
+     ],
+     [
+      70.31,
+      60.03
+     ],
+     [
+      70.32,
+      60.11
+     ],
+     [
+      70.32,
+      60.34
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,434 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "kazan-tatars",
+  "order": 83,
+  "name": "Kazan Tatars",
+  "native": "Казан татарлары",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 55.9,
+   "lon": 49.6
+  },
+  "years": [
+   1250,
+   1950
+  ],
+  "absences": {
+   "god": "The beings of Kazan Tatar belief are those told on the page of the Volga Tatars.",
+   "festival": "The feasts of the Kazan Tatars are those told on the page of the Volga Tatars.",
+   "rite": "The rites of the Kazan Tatars are those told on the page of the Volga Tatars."
+  },
+  "forms": [
+   "Казан татарлары",
+   "Kazanly"
+  ],
+  "span": "From 1438 to 1950",
+  "lands": "The country about Kazan on both banks of the Volga and north of the lower Kama, and from the seventeenth century the lands beyond the Kama as well.",
+  "summary": "The Kazan Tatars are the main body of the Volga Tatars, formed in the khanate of Kazan from the Bulgars of the old country and the newcomers of the Horde. They were the Muslim townsmen and farmers of the region, with schools and scholars, and so their older beliefs were written down by one of their own, Kayum Nasyri. The legends of their city and of the Bulgar ruins are their particular share.",
+  "witnesses": [
+   "The Kazan History, 1560s.",
+   "Kayum Nasyri, 1880.",
+   "Tatar legends collected by Marjani and later."
+  ],
+  "timeline": [
+   {
+    "when": "1438",
+    "year": 1438,
+    "text": "The khanate is founded in 1438, or by another count in 1445, when Mahmud settled in Kazan."
+   },
+   {
+    "when": "1552",
+    "year": 1552,
+    "text": "The fall of Kazan."
+   },
+   {
+    "when": "1880",
+    "year": 1880,
+    "text": "Nasyri's book of beliefs."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      49.03,
+      55.3
+     ],
+     [
+      48.94,
+      55.39
+     ],
+     [
+      48.87,
+      55.45
+     ],
+     [
+      48.66,
+      55.55
+     ],
+     [
+      48.64,
+      55.6
+     ],
+     [
+      48.64,
+      55.63
+     ],
+     [
+      48.65,
+      55.67
+     ],
+     [
+      48.68,
+      55.72
+     ],
+     [
+      48.81,
+      55.87
+     ],
+     [
+      48.98,
+      56.02
+     ],
+     [
+      49.07,
+      56.09
+     ],
+     [
+      49.23,
+      56.06
+     ],
+     [
+      49.28,
+      56.06
+     ],
+     [
+      49.33,
+      56.08
+     ],
+     [
+      49.38,
+      56.1
+     ],
+     [
+      49.42,
+      56.14
+     ],
+     [
+      49.45,
+      56.19
+     ],
+     [
+      49.48,
+      56.25
+     ],
+     [
+      49.51,
+      56.32
+     ],
+     [
+      49.57,
+      56.54
+     ],
+     [
+      49.59,
+      56.55
+     ],
+     [
+      49.65,
+      56.55
+     ],
+     [
+      49.75,
+      56.54
+     ],
+     [
+      49.8,
+      56.53
+     ],
+     [
+      49.85,
+      56.49
+     ],
+     [
+      49.91,
+      56.41
+     ],
+     [
+      49.97,
+      56.29
+     ],
+     [
+      50.09,
+      56.02
+     ],
+     [
+      50.15,
+      55.91
+     ],
+     [
+      50.36,
+      55.99
+     ],
+     [
+      50.51,
+      56.02
+     ],
+     [
+      50.64,
+      56.01
+     ],
+     [
+      50.69,
+      55.98
+     ],
+     [
+      50.74,
+      55.94
+     ],
+     [
+      50.78,
+      55.87
+     ],
+     [
+      50.81,
+      55.77
+     ],
+     [
+      50.82,
+      55.69
+     ],
+     [
+      50.82,
+      55.61
+     ],
+     [
+      50.8,
+      55.55
+     ],
+     [
+      50.7,
+      55.4
+     ],
+     [
+      50.86,
+      55.17
+     ],
+     [
+      50.9,
+      55.09
+     ],
+     [
+      50.91,
+      55.02
+     ],
+     [
+      50.9,
+      54.97
+     ],
+     [
+      50.87,
+      54.92
+     ],
+     [
+      50.81,
+      54.87
+     ],
+     [
+      50.75,
+      54.83
+     ],
+     [
+      50.67,
+      54.8
+     ],
+     [
+      50.58,
+      54.77
+     ],
+     [
+      50.47,
+      54.71
+     ],
+     [
+      50.33,
+      54.62
+     ],
+     [
+      50.16,
+      54.51
+     ],
+     [
+      49.84,
+      54.25
+     ],
+     [
+      49.74,
+      54.17
+     ],
+     [
+      49.69,
+      54.12
+     ],
+     [
+      49.68,
+      54.07
+     ],
+     [
+      49.48,
+      54.03
+     ],
+     [
+      49.27,
+      54.01
+     ],
+     [
+      49.05,
+      54.0
+     ],
+     [
+      48.87,
+      54.01
+     ],
+     [
+      48.85,
+      54.06
+     ],
+     [
+      48.85,
+      54.15
+     ],
+     [
+      48.85,
+      54.29
+     ],
+     [
+      48.88,
+      54.47
+     ],
+     [
+      48.91,
+      54.64
+     ],
+     [
+      48.95,
+      54.79
+     ],
+     [
+      48.99,
+      54.92
+     ],
+     [
+      49.08,
+      55.14
+     ],
+     [
+      49.09,
+      55.21
+     ],
+     [
+      49.09,
+      55.26
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    900,
+    1950
+   ],
+   "recorded": "12th-20th century",
+   "sources": [
+    "tatarfolk",
+    "archaeology: Bilyar"
+   ],
+   "scholarship": [
+    "Khuzin 2001",
+    "Fakhrutdinov 1984"
+   ],
+   "place": {
+    "name": "Khuzhalar Tavy near Bilyar",
+    "lat": 54.95,
+    "lon": 50.44,
+    "exact": false
+   },
+   "id": "kw-bilyar",
+   "name": "The Lords' Hill at Bilyar",
+   "forms": [
+    "Khuzhalar tavy",
+    "the Holy Spring"
+   ],
+   "line": "A wooded hill with a spring beside the greatest Bulgar city, visited by Tatars, Chuvash and Mari alike.",
+   "text": "Bilyar, 'the Great City' of the Russian chronicles, was the capital of the Bulgars in the twelfth century, destroyed in 1236. South of its ramparts rises a hill called Khuzhalar tavy, 'the hill of the lords', with a spring at its foot. Tatars tell that saints are buried there, the first teachers of Islam or the daughters of a Bulgar king. Pilgrims come in early summer to pray, wash and kill a sheep. The Chuvash come to the same hill, which they call the seat of a great kiremet, Valĕm Khuśa, with their own offerings, and so did the Mari. Nikolai Rychkov, who was there in 1769, noted the gatherings.",
+   "links": [
+    "jz-springs",
+    "jv-kiremet",
+    "jp-bolgar"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1438,
+    1950
+   ],
+   "recorded": "16th-19th century",
+   "sources": [
+    "kazanhist",
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Nasyri 1880",
+    "Khudyakov 1923"
+   ],
+   "id": "kw-zilant",
+   "name": "Zilant and the founding of Kazan",
+   "kind": "tale",
+   "line": "The hill of the city was a nest of snakes under a winged serpent king, burnt out with straw and fire.",
+   "text": "The Kazan History and Tatar legend agree. The place chosen for the new city was a hill full of snakes, ruled by a great serpent with two heads, one a snake's and one a bull's. A sorcerer, or by the khan's order a rider, laid straw and brushwood round the hill in autumn. In spring, when the snakes had crawled into it, it was fired. The winged serpent Zilant flew off to the Black Lake and troubled the town from there, and a monastery was later built on 'Zilant hill'. The city's name is explained by a golden cauldron, kazan, dropped in the river by a servant. The cauldron, they say, lies in Lake Kaban with the treasure of the khans, sunk before the fall.",
+   "links": [
+    "jz-bichura"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1438,
+    1950
+   ],
+   "recorded": "16th-19th century",
+   "sources": [
+    "kazanhist",
+    "tatarfolk"
+   ],
+   "scholarship": [
+    "Nasyri 1880",
+    "Khudyakov 1923"
+   ],
+   "id": "kw-syuyumbike",
+   "name": "Söyembikä's tower",
+   "kind": "tale",
+   "place": {
+    "name": "Kazan",
+    "lat": 55.8,
+    "lon": 49.105,
+    "exact": true
+   },
+   "line": "The last queen of Kazan and the leaning tower from which, in legend, she leapt.",
+   "text": "Söyembikä ruled Kazan for her small son until 1551, when she was handed over to Moscow. Legend tells that the tsar asked her hand and she agreed if he built in seven days a tower higher than any minaret. When it stood, seven tiers for seven days, she climbed it to look once more on her city and threw herself down. The tower in the Kazan citadel that bears her name was built later. The story holds the grief of the conquest, and the place is honoured as her memorial.",
+   "links": [
+    "kw-zilant"
+   ],
+   "contested": "The historical queen was taken to Moscow and died at Kasimov. The tower is of the late seventeenth or early eighteenth century."
+  }
+ ]
+}

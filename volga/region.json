@@ -1,0 +1,3653 @@
+{
+ "schema": "atlas-region-pack/1",
+ "id": "volga",
+ "name": "The Volga and the Urals",
+ "note": "The peoples between the Oka and the Ob, from the builders of Arkaim and the hunters whom Herodotus heard of to the Mari, Mordvins, Udmurts, Komi, Mansi, Khanty, Chuvash, Tatars and Bashkirs, each people and each of its divisions on a page of its own. Here the old religion was never wholly given up, and the prayers in the groves were written down by those who stood in them.",
+ "families": {
+  "Uralic": "Uralic languages",
+  "Turkic": "Turkic languages",
+  "Iranian": "Indo-Iranian languages",
+  "Unknown": "Language not known",
+  "Prehistoric": "Before any language is recorded"
+ },
+ "eras": [
+  {
+   "id": "prehistory",
+   "name": "Prehistory",
+   "years": [
+    -3000,
+    -650
+   ]
+  },
+  {
+   "id": "herodotus",
+   "name": "Herodotus and Sarmatians",
+   "years": [
+    -650,
+    400
+   ]
+  },
+  {
+   "id": "migrations",
+   "name": "Age of migrations",
+   "years": [
+    400,
+    900
+   ]
+  },
+  {
+   "id": "bulgar",
+   "name": "Volga Bulgaria",
+   "years": [
+    900,
+    1240
+   ]
+  },
+  {
+   "id": "horde",
+   "name": "The Horde and Kazan",
+   "years": [
+    1240,
+    1552
+   ]
+  },
+  {
+   "id": "empire",
+   "name": "Under the tsars",
+   "years": [
+    1552,
+    1760
+   ]
+  },
+  {
+   "id": "travellers",
+   "name": "Academy travellers",
+   "years": [
+    1760,
+    1850
+   ]
+  },
+  {
+   "id": "ethnographic",
+   "name": "Ethnographic record",
+   "years": [
+    1850,
+    1950
+   ]
+  }
+ ],
+ "categories": {
+  "god": "Gods",
+  "festival": "Festivals",
+  "site": "Sacred Sites",
+  "rite": "Mysteries and Rites",
+  "lore": "Cosmos and Lore"
+ },
+ "lore_kinds": {
+  "cosmos": "The shape of the world",
+  "otherworld": "The land of the dead",
+  "object": "Sacred objects and signs",
+  "tale": "Founders, heroes and tales"
+ },
+ "sources": "sources.json",
+ "peoples": [
+  {
+   "id": "volga-finns",
+   "name": "Finnic peoples of the Volga",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Volga Finnic",
+   "centre": {
+    "lat": 55.6,
+    "lon": 45.0
+   },
+   "years": [
+    -200,
+    1950
+   ],
+   "file": "peoples/volga-finns.json",
+   "counts": {
+    "god": 3,
+    "rite": 2,
+    "lore": 3
+   },
+   "covers": [
+    "merya",
+    "muroma",
+    "meshchera",
+    "mordvins",
+    "mari"
+   ]
+  },
+  {
+   "id": "merya",
+   "name": "Merya",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Volga Finnic",
+   "centre": {
+    "lat": 57.2,
+    "lon": 39.45
+   },
+   "years": [
+    500,
+    1150
+   ],
+   "file": "peoples/merya.json",
+   "counts": {
+    "site": 3,
+    "god": 1,
+    "rite": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "muroma",
+   "name": "Muroma",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Volga Finnic",
+   "centre": {
+    "lat": 55.58,
+    "lon": 42.05
+   },
+   "years": [
+    600,
+    1150
+   ],
+   "file": "peoples/muroma.json",
+   "counts": {
+    "site": 1,
+    "rite": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "meshchera",
+   "name": "Meshchera",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Volga Finnic",
+   "centre": {
+    "lat": 55.0,
+    "lon": 40.6
+   },
+   "years": [
+    100,
+    1500
+   ],
+   "file": "peoples/meshchera.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "mordvins",
+   "name": "Mordvins",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mordvinic",
+   "centre": {
+    "lat": 54.4,
+    "lon": 44.6
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/mordvins.json",
+   "counts": {
+    "god": 19,
+    "festival": 5,
+    "rite": 4,
+    "lore": 5
+   },
+   "covers": [
+    "mordens",
+    "erzya",
+    "moksha",
+    "shoksha",
+    "teryukhans",
+    "karatai"
+   ]
+  },
+  {
+   "id": "mordens",
+   "name": "Early Mordvins",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mordvinic",
+   "centre": {
+    "lat": 54.2,
+    "lon": 44.2
+   },
+   "years": [
+    1,
+    1250
+   ],
+   "file": "peoples/mordens.json",
+   "counts": {
+    "site": 2,
+    "lore": 4
+   },
+   "earlier": true
+  },
+  {
+   "id": "erzya",
+   "name": "Erzya",
+   "native": "Эрзят",
+   "family": "Uralic",
+   "branch": "Mordvinic",
+   "centre": {
+    "lat": 54.75,
+    "lon": 45.9
+   },
+   "years": [
+    1000,
+    1950
+   ],
+   "file": "peoples/erzya.json",
+   "counts": {
+    "site": 1,
+    "festival": 1,
+    "rite": 1,
+    "lore": 2
+   }
+  },
+  {
+   "id": "moksha",
+   "name": "Moksha",
+   "native": "Мокшет",
+   "family": "Uralic",
+   "branch": "Mordvinic",
+   "centre": {
+    "lat": 54.05,
+    "lon": 43.3
+   },
+   "years": [
+    1000,
+    1950
+   ],
+   "file": "peoples/moksha.json",
+   "counts": {
+    "site": 1,
+    "god": 1,
+    "rite": 2
+   }
+  },
+  {
+   "id": "shoksha",
+   "name": "Shoksha",
+   "native": "Шокша",
+   "family": "Uralic",
+   "branch": "Mordvinic",
+   "centre": {
+    "lat": 54.75,
+    "lon": 42.75
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/shoksha.json",
+   "counts": {}
+  },
+  {
+   "id": "teryukhans",
+   "name": "Teryukhans",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mordvinic",
+   "centre": {
+    "lat": 55.95,
+    "lon": 44.15
+   },
+   "years": [
+    1300,
+    1900
+   ],
+   "file": "peoples/teryukhans.json",
+   "counts": {
+    "site": 2,
+    "festival": 1,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "karatai",
+   "name": "Karatai",
+   "native": "Каратайлар",
+   "family": "Turkic",
+   "branch": "Tatar in speech; of Mordvin descent",
+   "centre": {
+    "lat": 55.0,
+    "lon": 48.75
+   },
+   "years": [
+    1550,
+    1950
+   ],
+   "file": "peoples/karatai.json",
+   "counts": {}
+  },
+  {
+   "id": "mari",
+   "name": "Mari",
+   "native": "Марий",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 56.6,
+    "lon": 47.6
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/mari.json",
+   "counts": {
+    "god": 28,
+    "festival": 10,
+    "site": 2,
+    "rite": 6,
+    "lore": 7
+   },
+   "covers": [
+    "cheremis",
+    "meadow-mari",
+    "hill-mari",
+    "northwestern-mari",
+    "vetluga-mari",
+    "eastern-mari",
+    "ural-mari",
+    "vyatka-mari"
+   ]
+  },
+  {
+   "id": "cheremis",
+   "name": "Cheremis of the early writers",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 56.5,
+    "lon": 47.0
+   },
+   "years": [
+    500,
+    1650
+   ],
+   "file": "peoples/cheremis.json",
+   "counts": {
+    "lore": 4,
+    "site": 1,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "meadow-mari",
+   "name": "Meadow Mari",
+   "native": "Олык марий",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 56.65,
+    "lon": 48.1
+   },
+   "years": [
+    1100,
+    1950
+   ],
+   "file": "peoples/meadow-mari.json",
+   "counts": {
+    "site": 4,
+    "lore": 1
+   }
+  },
+  {
+   "id": "hill-mari",
+   "name": "Hill Mari",
+   "native": "Кырык мары",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 56.3,
+    "lon": 46.5
+   },
+   "years": [
+    1100,
+    1950
+   ],
+   "file": "peoples/hill-mari.json",
+   "counts": {
+    "lore": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "northwestern-mari",
+   "name": "North-western Mari",
+   "native": "Йӱтнӧл-касвел маре",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 57.35,
+    "lon": 46.6
+   },
+   "years": [
+    1100,
+    1950
+   ],
+   "file": "peoples/northwestern-mari.json",
+   "counts": {
+    "site": 1,
+    "rite": 2
+   }
+  },
+  {
+   "id": "vetluga-mari",
+   "name": "Mari of the Vetluga",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 57.85,
+    "lon": 45.75
+   },
+   "years": [
+    1100,
+    1900
+   ],
+   "file": "peoples/vetluga-mari.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "eastern-mari",
+   "name": "Eastern Mari",
+   "native": "Эрвел марий",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 56.1,
+    "lon": 55.6
+   },
+   "years": [
+    1600,
+    1950
+   ],
+   "file": "peoples/eastern-mari.json",
+   "counts": {
+    "site": 2,
+    "festival": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "ural-mari",
+   "name": "Mari of the Urals",
+   "native": "Урал марий",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 56.55,
+    "lon": 57.9
+   },
+   "years": [
+    1600,
+    1950
+   ],
+   "file": "peoples/ural-mari.json",
+   "counts": {
+    "site": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "vyatka-mari",
+   "name": "Mari of the lower Vyatka",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mari",
+   "centre": {
+    "lat": 56.85,
+    "lon": 49.9
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/vyatka-mari.json",
+   "counts": {
+    "site": 2,
+    "lore": 1
+   }
+  },
+  {
+   "id": "permians",
+   "name": "Permian peoples",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Permic",
+   "centre": {
+    "lat": 59.5,
+    "lon": 52.5
+   },
+   "years": [
+    -1000,
+    1950
+   ],
+   "file": "peoples/permians.json",
+   "counts": {
+    "god": 2,
+    "rite": 1,
+    "lore": 3,
+    "site": 1
+   },
+   "covers": [
+    "ananyino",
+    "glyadenovo",
+    "kama-chud",
+    "udmurts",
+    "komi"
+   ]
+  },
+  {
+   "id": "ananyino",
+   "name": "People of the Ananyino age",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Early Permic",
+   "centre": {
+    "lat": 55.85,
+    "lon": 51.9
+   },
+   "years": [
+    -800,
+    -200
+   ],
+   "file": "peoples/ananyino.json",
+   "counts": {
+    "site": 2,
+    "rite": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "glyadenovo",
+   "name": "People of the Glyadenovo and Pyany Bor age",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Early Permic",
+   "centre": {
+    "lat": 57.6,
+    "lon": 55.4
+   },
+   "years": [
+    -200,
+    500
+   ],
+   "file": "peoples/glyadenovo.json",
+   "counts": {
+    "site": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "kama-chud",
+   "name": "The Chud of the Kama",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Early Permic",
+   "centre": {
+    "lat": 59.6,
+    "lon": 55.8
+   },
+   "years": [
+    500,
+    1300
+   ],
+   "file": "peoples/kama-chud.json",
+   "counts": {
+    "god": 1,
+    "site": 2,
+    "lore": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "udmurts",
+   "name": "Udmurts",
+   "native": "Удмуртъёс",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 57.1,
+    "lon": 52.9
+   },
+   "years": [
+    800,
+    1950
+   ],
+   "file": "peoples/udmurts.json",
+   "counts": {
+    "god": 16,
+    "festival": 7,
+    "rite": 6,
+    "lore": 5,
+    "site": 1
+   },
+   "covers": [
+    "ar-land",
+    "vatka",
+    "kalmez",
+    "northern-udmurts",
+    "southern-udmurts",
+    "besermyans",
+    "trans-kama-udmurts",
+    "kukmor-udmurts"
+   ]
+  },
+  {
+   "id": "ar-land",
+   "name": "Udmurts of the Ar land",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 56.1,
+    "lon": 49.9
+   },
+   "years": [
+    1100,
+    1600
+   ],
+   "file": "peoples/ar-land.json",
+   "counts": {
+    "lore": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "vatka",
+   "name": "Vatka",
+   "native": "Ватка",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 58.2,
+    "lon": 51.3
+   },
+   "years": [
+    1100,
+    1950
+   ],
+   "file": "peoples/vatka.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "kalmez",
+   "name": "Kalmez",
+   "native": "Калмез",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 56.95,
+    "lon": 51.3
+   },
+   "years": [
+    1100,
+    1950
+   ],
+   "file": "peoples/kalmez.json",
+   "counts": {
+    "lore": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "northern-udmurts",
+   "name": "Northern Udmurts",
+   "native": "Уйпал удмуртъёс",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 58.05,
+    "lon": 52.9
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/northern-udmurts.json",
+   "counts": {
+    "lore": 1,
+    "festival": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "southern-udmurts",
+   "name": "Southern Udmurts",
+   "native": "Лымшор удмуртъёс",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 56.35,
+    "lon": 53.0
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/southern-udmurts.json",
+   "counts": {
+    "site": 3,
+    "festival": 2,
+    "lore": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "besermyans",
+   "name": "Besermyans",
+   "native": "Бесерманъёс",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 58.25,
+    "lon": 52.25
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/besermyans.json",
+   "counts": {
+    "festival": 1,
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "trans-kama-udmurts",
+   "name": "Udmurts beyond the Kama",
+   "native": "Кама сьӧр удмуртъёс",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 56.2,
+    "lon": 55.2
+   },
+   "years": [
+    1600,
+    1950
+   ],
+   "file": "peoples/trans-kama-udmurts.json",
+   "counts": {
+    "festival": 2,
+    "site": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "kukmor-udmurts",
+   "name": "Udmurts beyond the Vyatka",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Udmurt",
+   "centre": {
+    "lat": 56.2,
+    "lon": 50.6
+   },
+   "years": [
+    1600,
+    1950
+   ],
+   "file": "peoples/kukmor-udmurts.json",
+   "counts": {
+    "site": 3,
+    "festival": 1
+   }
+  },
+  {
+   "id": "komi",
+   "name": "Komi",
+   "native": "Коми",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 61.8,
+    "lon": 51.5
+   },
+   "years": [
+    900,
+    1950
+   ],
+   "file": "peoples/komi.json",
+   "counts": {
+    "god": 12,
+    "rite": 3,
+    "festival": 2,
+    "lore": 5,
+    "site": 1
+   },
+   "covers": [
+    "old-perm",
+    "great-perm",
+    "vym-komi",
+    "lower-vychegda-komi",
+    "sysola-komi",
+    "luza-komi",
+    "upper-vychegda-komi",
+    "udora-komi",
+    "pechora-komi",
+    "izhma-komi",
+    "komi-permyaks",
+    "zyuzdino-komi",
+    "yazva-komi"
+   ]
+  },
+  {
+   "id": "old-perm",
+   "name": "Perm of the Vychegda",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 62.2,
+    "lon": 50.4
+   },
+   "years": [
+    1000,
+    1500
+   ],
+   "file": "peoples/old-perm.json",
+   "counts": {
+    "god": 1,
+    "site": 2,
+    "lore": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "great-perm",
+   "name": "Great Perm",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 60.4,
+    "lon": 56.5
+   },
+   "years": [
+    1200,
+    1600
+   ],
+   "file": "peoples/great-perm.json",
+   "counts": {
+    "god": 1,
+    "site": 1,
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "vym-komi",
+   "name": "Komi of the Vym",
+   "native": "Емватас",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 62.75,
+    "lon": 50.9
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/vym-komi.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "lower-vychegda-komi",
+   "name": "Komi of the lower Vychegda",
+   "native": "Эжватас",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 61.85,
+    "lon": 49.6
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/lower-vychegda-komi.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "sysola-komi",
+   "name": "Komi of the Sysola",
+   "native": "Сыктывса",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 61.0,
+    "lon": 50.4
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/sysola-komi.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "luza-komi",
+   "name": "Komi of the Luza and Letka",
+   "native": "Лузса",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 59.95,
+    "lon": 49.4
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/luza-komi.json",
+   "counts": {
+    "festival": 1
+   }
+  },
+  {
+   "id": "upper-vychegda-komi",
+   "name": "Komi of the upper Vychegda",
+   "native": "Вылысэжваса",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 61.75,
+    "lon": 54.0
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/upper-vychegda-komi.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "udora-komi",
+   "name": "Komi of Udora",
+   "native": "Удораса",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 63.6,
+    "lon": 48.6
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/udora-komi.json",
+   "counts": {
+    "god": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "pechora-komi",
+   "name": "Komi of the Pechora",
+   "native": "Печораса",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 62.7,
+    "lon": 56.2
+   },
+   "years": [
+    1600,
+    1950
+   ],
+   "file": "peoples/pechora-komi.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "izhma-komi",
+   "name": "Komi of the Izhma",
+   "native": "Изьватас",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 65.0,
+    "lon": 53.9
+   },
+   "years": [
+    1570,
+    1950
+   ],
+   "file": "peoples/izhma-komi.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "komi-permyaks",
+   "name": "Komi-Permyaks",
+   "native": "Коми-пермяккез",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 59.0,
+    "lon": 54.65
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/komi-permyaks.json",
+   "counts": {
+    "lore": 3,
+    "festival": 2,
+    "rite": 2,
+    "god": 2,
+    "site": 1
+   }
+  },
+  {
+   "id": "zyuzdino-komi",
+   "name": "Komi of Zyuzdino",
+   "native": "Зюздяса",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 58.85,
+    "lon": 53.25
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/zyuzdino-komi.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "yazva-komi",
+   "name": "Komi of the Yazva",
+   "native": "Коми-ёдз",
+   "family": "Uralic",
+   "branch": "Komi",
+   "centre": {
+    "lat": 60.35,
+    "lon": 57.6
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/yazva-komi.json",
+   "counts": {}
+  },
+  {
+   "id": "ob-ugrians",
+   "name": "Ugrians of the Urals and the Ob",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Ugric",
+   "centre": {
+    "lat": 61.5,
+    "lon": 65.0
+   },
+   "years": [
+    -300,
+    1950
+   ],
+   "file": "peoples/ob-ugrians.json",
+   "counts": {
+    "god": 2,
+    "festival": 1,
+    "rite": 4,
+    "lore": 6,
+    "site": 1
+   },
+   "covers": [
+    "magna-hungaria",
+    "yugra",
+    "mansi",
+    "khanty"
+   ]
+  },
+  {
+   "id": "magna-hungaria",
+   "name": "Magyars of the Urals",
+   "native": "Magyar",
+   "family": "Uralic",
+   "branch": "Ugric",
+   "centre": {
+    "lat": 54.6,
+    "lon": 54.6
+   },
+   "years": [
+    500,
+    1250
+   ],
+   "file": "peoples/magna-hungaria.json",
+   "counts": {
+    "site": 1,
+    "rite": 1,
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "yugra",
+   "name": "Yugra",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Ugric",
+   "centre": {
+    "lat": 63.2,
+    "lon": 62.0
+   },
+   "years": [
+    1000,
+    1600
+   ],
+   "file": "peoples/yugra.json",
+   "counts": {
+    "site": 1,
+    "lore": 6
+   },
+   "earlier": true
+  },
+  {
+   "id": "mansi",
+   "name": "Mansi",
+   "native": "Мāньси",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 62.6,
+    "lon": 60.9
+   },
+   "years": [
+    1000,
+    1950
+   ],
+   "file": "peoples/mansi.json",
+   "counts": {
+    "god": 20,
+    "rite": 2,
+    "lore": 3
+   },
+   "covers": [
+    "pelym",
+    "tabory",
+    "western-mansi",
+    "northern-mansi",
+    "eastern-mansi",
+    "southern-mansi",
+    "pelym-mansi",
+    "lozva-mansi",
+    "vagil-mansi"
+   ]
+  },
+  {
+   "id": "pelym",
+   "name": "Mansi of the Pelym principality",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 59.65,
+    "lon": 63.05
+   },
+   "years": [
+    1400,
+    1600
+   ],
+   "file": "peoples/pelym.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "tabory",
+   "name": "Mansi of the Tabary principality",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 58.52,
+    "lon": 64.55
+   },
+   "years": [
+    1500,
+    1650
+   ],
+   "file": "peoples/tabory.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "western-mansi",
+   "name": "Western Mansi",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 59.9,
+    "lon": 58.6
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/western-mansi.json",
+   "counts": {
+    "site": 1,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "northern-mansi",
+   "name": "Northern Mansi",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 63.3,
+    "lon": 61.3
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/northern-mansi.json",
+   "counts": {
+    "site": 6,
+    "festival": 2,
+    "god": 1
+   }
+  },
+  {
+   "id": "eastern-mansi",
+   "name": "Eastern Mansi of the Konda",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 60.4,
+    "lon": 66.0
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/eastern-mansi.json",
+   "counts": {
+    "site": 1,
+    "lore": 1,
+    "god": 1
+   }
+  },
+  {
+   "id": "southern-mansi",
+   "name": "Southern Mansi of the Tavda",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 58.0,
+    "lon": 64.6
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/southern-mansi.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "pelym-mansi",
+   "name": "Mansi of the Pelym",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 60.2,
+    "lon": 63.2
+   },
+   "years": [
+    1593,
+    1950
+   ],
+   "file": "peoples/pelym-mansi.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "lozva-mansi",
+   "name": "Mansi of the Lozva",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 60.0,
+    "lon": 61.5
+   },
+   "years": [
+    1600,
+    1950
+   ],
+   "file": "peoples/lozva-mansi.json",
+   "counts": {}
+  },
+  {
+   "id": "vagil-mansi",
+   "name": "Mansi of the Vagil",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Mansi",
+   "centre": {
+    "lat": 59.55,
+    "lon": 62.5
+   },
+   "years": [
+    1600,
+    1950
+   ],
+   "file": "peoples/vagil-mansi.json",
+   "counts": {}
+  },
+  {
+   "id": "khanty",
+   "name": "Khanty",
+   "native": "Ханты",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 62.0,
+    "lon": 69.5
+   },
+   "years": [
+    1000,
+    1950
+   ],
+   "file": "peoples/khanty.json",
+   "counts": {
+    "god": 11,
+    "festival": 3,
+    "rite": 2,
+    "lore": 4
+   },
+   "covers": [
+    "koda",
+    "obdorsk-khanty",
+    "kazym-khanty",
+    "middle-ob-khanty",
+    "southern-khanty",
+    "surgut-khanty",
+    "salym-khanty",
+    "vakh-khanty",
+    "vasyugan-khanty"
+   ]
+  },
+  {
+   "id": "koda",
+   "name": "Khanty of the Koda principality",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 62.35,
+    "lon": 65.8
+   },
+   "years": [
+    1400,
+    1650
+   ],
+   "file": "peoples/koda.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "obdorsk-khanty",
+   "name": "Khanty of Obdorsk and the lower Ob",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 66.0,
+    "lon": 66.8
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/obdorsk-khanty.json",
+   "counts": {
+    "god": 1,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "kazym-khanty",
+   "name": "Khanty of the Kazym",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 63.7,
+    "lon": 67.9
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/kazym-khanty.json",
+   "counts": {
+    "god": 1,
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "middle-ob-khanty",
+   "name": "Khanty of Berezovo and the middle Ob",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 63.4,
+    "lon": 65.6
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/middle-ob-khanty.json",
+   "counts": {
+    "site": 5,
+    "god": 3,
+    "festival": 1
+   }
+  },
+  {
+   "id": "southern-khanty",
+   "name": "Southern Khanty of the Irtysh",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 59.6,
+    "lon": 69.3
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/southern-khanty.json",
+   "counts": {
+    "site": 2,
+    "rite": 1,
+    "lore": 1,
+    "god": 1
+   }
+  },
+  {
+   "id": "surgut-khanty",
+   "name": "Khanty of Surgut",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 61.2,
+    "lon": 73.3
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/surgut-khanty.json",
+   "counts": {
+    "site": 2,
+    "god": 2,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "salym-khanty",
+   "name": "Khanty of the Salym",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 60.3,
+    "lon": 71.3
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/salym-khanty.json",
+   "counts": {}
+  },
+  {
+   "id": "vakh-khanty",
+   "name": "Khanty of the Vakh",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 61.0,
+    "lon": 79.6
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/vakh-khanty.json",
+   "counts": {
+    "god": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "vasyugan-khanty",
+   "name": "Khanty of the Vasyugan",
+   "native": "",
+   "family": "Uralic",
+   "branch": "Khanty",
+   "centre": {
+    "lat": 58.9,
+    "lon": 77.6
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/vasyugan-khanty.json",
+   "counts": {
+    "lore": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "volga-turks",
+   "name": "Turkic peoples of the Volga and Urals",
+   "native": "",
+   "family": "Turkic",
+   "branch": "Oghur and Kipchak",
+   "centre": {
+    "lat": 55.0,
+    "lon": 51.0
+   },
+   "years": [
+    600,
+    1950
+   ],
+   "file": "peoples/volga-turks.json",
+   "counts": {
+    "god": 3,
+    "lore": 2
+   },
+   "covers": [
+    "volga-bulgars",
+    "burtas",
+    "chuvash",
+    "volga-tatars",
+    "bashkirs"
+   ]
+  },
+  {
+   "id": "volga-bulgars",
+   "name": "Volga Bulgars",
+   "native": "Bulghar",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 54.98,
+    "lon": 49.05
+   },
+   "years": [
+    650,
+    1250
+   ],
+   "file": "peoples/volga-bulgars.json",
+   "counts": {
+    "site": 3,
+    "god": 1,
+    "rite": 3,
+    "lore": 5
+   },
+   "covers": [
+    "suvars",
+    "esegels",
+    "barsils"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "suvars",
+   "name": "Suvars",
+   "native": "Suwaz (Ibn Fadlan); Suwar",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 54.6,
+    "lon": 49.6
+   },
+   "years": [
+    800,
+    1250
+   ],
+   "file": "peoples/suvars.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "esegels",
+   "name": "Esegels",
+   "native": "",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 54.3,
+    "lon": 50.4
+   },
+   "years": [
+    800,
+    1100
+   ],
+   "file": "peoples/esegels.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "barsils",
+   "name": "Barsils",
+   "native": "Barsula; Bersula",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 54.2,
+    "lon": 48.6
+   },
+   "years": [
+    700,
+    1100
+   ],
+   "file": "peoples/barsils.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "burtas",
+   "name": "Burtas",
+   "native": "Burtas",
+   "family": "Unknown",
+   "branch": "Uncertain",
+   "centre": {
+    "lat": 52.6,
+    "lon": 46.0
+   },
+   "years": [
+    800,
+    1250
+   ],
+   "file": "peoples/burtas.json",
+   "counts": {
+    "rite": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "chuvash",
+   "name": "Chuvash",
+   "native": "Чӑвашсем",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 55.5,
+    "lon": 47.2
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/chuvash.json",
+   "counts": {
+    "god": 13,
+    "festival": 11,
+    "rite": 7,
+    "lore": 4
+   },
+   "covers": [
+    "viryal",
+    "anat-enchi",
+    "anatri",
+    "unbaptised-chuvash"
+   ]
+  },
+  {
+   "id": "viryal",
+   "name": "Upper Chuvash",
+   "native": "Вирьял; Тури",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 55.95,
+    "lon": 46.6
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/viryal.json",
+   "counts": {
+    "site": 1,
+    "lore": 1,
+    "god": 1
+   }
+  },
+  {
+   "id": "anat-enchi",
+   "name": "Middle Chuvash",
+   "native": "Анат енчи",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 55.55,
+    "lon": 47.5
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/anat-enchi.json",
+   "counts": {}
+  },
+  {
+   "id": "anatri",
+   "name": "Lower Chuvash",
+   "native": "Анатри",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 54.95,
+    "lon": 47.5
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/anatri.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "unbaptised-chuvash",
+   "name": "Unbaptised Chuvash beyond the Volga",
+   "native": "Тӗне кӗмен чӑвашсем",
+   "family": "Turkic",
+   "branch": "Oghur",
+   "centre": {
+    "lat": 54.3,
+    "lon": 51.6
+   },
+   "years": [
+    1650,
+    1950
+   ],
+   "file": "peoples/unbaptised-chuvash.json",
+   "counts": {
+    "site": 2,
+    "festival": 1,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "volga-tatars",
+   "name": "Tatars of the Volga",
+   "native": "Татарлар",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.8,
+    "lon": 49.9
+   },
+   "years": [
+    1250,
+    1950
+   ],
+   "file": "peoples/volga-tatars.json",
+   "counts": {
+    "god": 6,
+    "festival": 5,
+    "rite": 2,
+    "lore": 3
+   },
+   "covers": [
+    "kazan-tatars",
+    "mishars",
+    "kryashens",
+    "nagaibaks",
+    "kasimov-tatars",
+    "nukrat-tatars",
+    "perm-tatars",
+    "teptyars",
+    "molkeyevo-kryashens"
+   ]
+  },
+  {
+   "id": "kazan-tatars",
+   "name": "Kazan Tatars",
+   "native": "Казан татарлары",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.9,
+    "lon": 49.6
+   },
+   "years": [
+    1250,
+    1950
+   ],
+   "file": "peoples/kazan-tatars.json",
+   "counts": {
+    "site": 1,
+    "lore": 2
+   }
+  },
+  {
+   "id": "mishars",
+   "name": "Mishar Tatars",
+   "native": "Мишәрләр",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 53.3,
+    "lon": 45.6
+   },
+   "years": [
+    1300,
+    1950
+   ],
+   "file": "peoples/mishars.json",
+   "counts": {
+    "god": 1,
+    "festival": 1,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "kryashens",
+   "name": "Kryashens",
+   "native": "Керәшеннәр",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.6,
+    "lon": 51.6
+   },
+   "years": [
+    1550,
+    1950
+   ],
+   "file": "peoples/kryashens.json",
+   "counts": {
+    "god": 1,
+    "rite": 3,
+    "festival": 2,
+    "lore": 1
+   }
+  },
+  {
+   "id": "nagaibaks",
+   "name": "Nagaibaks",
+   "native": "Нагайбәкләр",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 53.5,
+    "lon": 59.3
+   },
+   "years": [
+    1730,
+    1950
+   ],
+   "file": "peoples/nagaibaks.json",
+   "counts": {
+    "festival": 2,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "kasimov-tatars",
+   "name": "Kasimov Tatars",
+   "native": "Касыйм татарлары",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 54.94,
+    "lon": 41.39
+   },
+   "years": [
+    1452,
+    1950
+   ],
+   "file": "peoples/kasimov-tatars.json",
+   "counts": {}
+  },
+  {
+   "id": "nukrat-tatars",
+   "name": "Nukrat Tatars",
+   "native": "Нократ татарлары",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 58.55,
+    "lon": 50.45
+   },
+   "years": [
+    1400,
+    1950
+   ],
+   "file": "peoples/nukrat-tatars.json",
+   "counts": {}
+  },
+  {
+   "id": "perm-tatars",
+   "name": "Perm Tatars",
+   "native": "Пермь татарлары",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 57.3,
+    "lon": 57.1
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "file": "peoples/perm-tatars.json",
+   "counts": {}
+  },
+  {
+   "id": "teptyars",
+   "name": "Teptyars",
+   "native": "Типтәрләр",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.0,
+    "lon": 53.9
+   },
+   "years": [
+    1630,
+    1950
+   ],
+   "file": "peoples/teptyars.json",
+   "counts": {}
+  },
+  {
+   "id": "molkeyevo-kryashens",
+   "name": "Molkeyevo Kryashens",
+   "native": "Мөлки керәшеннәре",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.3,
+    "lon": 47.95
+   },
+   "years": [
+    1700,
+    1950
+   ],
+   "file": "peoples/molkeyevo-kryashens.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "bashkirs",
+   "name": "Bashkirs",
+   "native": "Башҡорттар",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 53.6,
+    "lon": 56.6
+   },
+   "years": [
+    850,
+    1950
+   ],
+   "file": "peoples/bashkirs.json",
+   "counts": {
+    "god": 4,
+    "festival": 4,
+    "rite": 3,
+    "lore": 8,
+    "site": 1
+   },
+   "covers": [
+    "bashkirs-early",
+    "burzyan",
+    "usergan",
+    "tangaur",
+    "tamyan",
+    "kypsak",
+    "yurmaty",
+    "min",
+    "tabyn",
+    "katay",
+    "ay",
+    "gaina",
+    "yeney",
+    "bulyar",
+    "baylar",
+    "yurmi",
+    "girey",
+    "kanly",
+    "yelan",
+    "irekte",
+    "tanyp",
+    "duvaney",
+    "unlar",
+    "balykchi",
+    "kudey",
+    "murzalar",
+    "duvan",
+    "kushchi",
+    "upey",
+    "syzgy",
+    "salyut",
+    "tersyak",
+    "telau",
+    "kubalyak",
+    "kuvakan",
+    "uran",
+    "tazlar",
+    "karatavly"
+   ]
+  },
+  {
+   "id": "bashkirs-early",
+   "name": "Bashkirs of Ibn Fadlan",
+   "native": "Bashghird",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 53.2,
+    "lon": 54.0
+   },
+   "years": [
+    850,
+    1250
+   ],
+   "file": "peoples/bashkirs-early.json",
+   "counts": {
+    "god": 2,
+    "rite": 1,
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "burzyan",
+   "name": "Burzyan",
+   "native": "Бөрйән",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 53.05,
+    "lon": 57.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/burzyan.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "usergan",
+   "name": "Usergan",
+   "native": "Үҫәргән",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 52.1,
+    "lon": 57.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/usergan.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "tangaur",
+   "name": "Tangaur",
+   "native": "Түңгәүер",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 52.5,
+    "lon": 58.3
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/tangaur.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "tamyan",
+   "name": "Tamyan",
+   "native": "Тамъян",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 53.6,
+    "lon": 58.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/tamyan.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "kypsak",
+   "name": "Kypsak",
+   "native": "Ҡыпсаҡ",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 52.8,
+    "lon": 56.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/kypsak.json",
+   "counts": {
+    "lore": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "yurmaty",
+   "name": "Yurmaty",
+   "native": "Юрматы",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 53.5,
+    "lon": 55.9
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/yurmaty.json",
+   "counts": {
+    "site": 1,
+    "lore": 2
+   }
+  },
+  {
+   "id": "min",
+   "name": "Min",
+   "native": "Мең",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 54.4,
+    "lon": 55.0
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/min.json",
+   "counts": {
+    "site": 3,
+    "lore": 1
+   }
+  },
+  {
+   "id": "tabyn",
+   "name": "Tabyn",
+   "native": "Табын",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 54.3,
+    "lon": 57.3
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/tabyn.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "katay",
+   "name": "Katay",
+   "native": "Ҡатай",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.4,
+    "lon": 60.0
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/katay.json",
+   "counts": {}
+  },
+  {
+   "id": "ay",
+   "name": "Ayle",
+   "native": "Әйле",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.4,
+    "lon": 58.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/ay.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "gaina",
+   "name": "Gaina",
+   "native": "Ғәйнә",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.7,
+    "lon": 56.0
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/gaina.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "yeney",
+   "name": "Yeney",
+   "native": "Йәнәй",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.75,
+    "lon": 53.0
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/yeney.json",
+   "counts": {}
+  },
+  {
+   "id": "bulyar",
+   "name": "Bulyar",
+   "native": "Бүләр",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.3,
+    "lon": 52.75
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/bulyar.json",
+   "counts": {}
+  },
+  {
+   "id": "baylar",
+   "name": "Baylar",
+   "native": "Байлар",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 54.95,
+    "lon": 53.4
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/baylar.json",
+   "counts": {}
+  },
+  {
+   "id": "yurmi",
+   "name": "Yurmi",
+   "native": "Юрми",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 54.85,
+    "lon": 52.2
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/yurmi.json",
+   "counts": {}
+  },
+  {
+   "id": "girey",
+   "name": "Girey",
+   "native": "Гәрәй",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.95,
+    "lon": 54.3
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/girey.json",
+   "counts": {}
+  },
+  {
+   "id": "kanly",
+   "name": "Kanly",
+   "native": "Ҡаңлы",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.0,
+    "lon": 54.9
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/kanly.json",
+   "counts": {}
+  },
+  {
+   "id": "yelan",
+   "name": "Yelan",
+   "native": "Йылан",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.55,
+    "lon": 54.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/yelan.json",
+   "counts": {}
+  },
+  {
+   "id": "irekte",
+   "name": "Irekte",
+   "native": "Ирәкте",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.7,
+    "lon": 55.15
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/irekte.json",
+   "counts": {}
+  },
+  {
+   "id": "tanyp",
+   "name": "Tanyp",
+   "native": "Танып",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.25,
+    "lon": 55.65
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/tanyp.json",
+   "counts": {}
+  },
+  {
+   "id": "duvaney",
+   "name": "Duvaney",
+   "native": "Дыуанай",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.3,
+    "lon": 55.65
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/duvaney.json",
+   "counts": {}
+  },
+  {
+   "id": "unlar",
+   "name": "Unlar",
+   "native": "Ун; Унлар",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.9,
+    "lon": 56.5
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/unlar.json",
+   "counts": {}
+  },
+  {
+   "id": "balykchi",
+   "name": "Balykchi",
+   "native": "Балыҡсы",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.15,
+    "lon": 56.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/balykchi.json",
+   "counts": {}
+  },
+  {
+   "id": "kudey",
+   "name": "Kudey",
+   "native": "Ҡудей",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.0,
+    "lon": 57.4
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/kudey.json",
+   "counts": {}
+  },
+  {
+   "id": "murzalar",
+   "name": "Murzalar",
+   "native": "Мырҙалар",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.3,
+    "lon": 58.0
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/murzalar.json",
+   "counts": {}
+  },
+  {
+   "id": "duvan",
+   "name": "Duvan",
+   "native": "Дыуан",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.7,
+    "lon": 57.9
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/duvan.json",
+   "counts": {}
+  },
+  {
+   "id": "kushchi",
+   "name": "Kushchi",
+   "native": "Ҡошсо",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.0,
+    "lon": 58.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/kushchi.json",
+   "counts": {}
+  },
+  {
+   "id": "upey",
+   "name": "Upey",
+   "native": "Үпәй",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.45,
+    "lon": 59.0
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/upey.json",
+   "counts": {}
+  },
+  {
+   "id": "syzgy",
+   "name": "Syzgy",
+   "native": "Һыҙғы",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.4,
+    "lon": 59.9
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/syzgy.json",
+   "counts": {}
+  },
+  {
+   "id": "salyut",
+   "name": "Salyut",
+   "native": "Һалйот",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.5,
+    "lon": 61.2
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/salyut.json",
+   "counts": {}
+  },
+  {
+   "id": "tersyak",
+   "name": "Tersyak",
+   "native": "Терһәк",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.1,
+    "lon": 61.0
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/tersyak.json",
+   "counts": {}
+  },
+  {
+   "id": "telau",
+   "name": "Telau",
+   "native": "Теләү",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 54.45,
+    "lon": 59.75
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/telau.json",
+   "counts": {}
+  },
+  {
+   "id": "kubalyak",
+   "name": "Kubalyak",
+   "native": "Күбәләк",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 53.9,
+    "lon": 59.35
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/kubalyak.json",
+   "counts": {}
+  },
+  {
+   "id": "kuvakan",
+   "name": "Kuvakan",
+   "native": "Ҡыуаҡан",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 54.8,
+    "lon": 58.6
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/kuvakan.json",
+   "counts": {}
+  },
+  {
+   "id": "uran",
+   "name": "Uran",
+   "native": "Уран",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.25,
+    "lon": 54.9
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/uran.json",
+   "counts": {}
+  },
+  {
+   "id": "tazlar",
+   "name": "Tazlar",
+   "native": "Таҙлар",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 56.0,
+    "lon": 55.85
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/tazlar.json",
+   "counts": {}
+  },
+  {
+   "id": "karatavly",
+   "name": "Karatavly",
+   "native": "",
+   "family": "Turkic",
+   "branch": "Kipchak",
+   "centre": {
+    "lat": 55.25,
+    "lon": 57.65
+   },
+   "years": [
+    1200,
+    1950
+   ],
+   "file": "peoples/karatavly.json",
+   "counts": {}
+  },
+  {
+   "id": "ancient-urals",
+   "name": "Ancient peoples of the southern Urals",
+   "native": "",
+   "family": "Iranian",
+   "branch": "Steppe peoples",
+   "centre": {
+    "lat": 52.5,
+    "lon": 58.0
+   },
+   "years": [
+    -2100,
+    400
+   ],
+   "file": "peoples/ancient-urals.json",
+   "counts": {
+    "lore": 2,
+    "rite": 1,
+    "god": 1
+   },
+   "covers": [
+    "sintashta",
+    "sauromatians",
+    "early-sarmatians",
+    "issedones",
+    "argippaei",
+    "iyrcae",
+    "thyssagetae"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "sintashta",
+   "name": "People of Sintashta and Arkaim",
+   "native": "",
+   "family": "Iranian",
+   "branch": "Early Indo-Iranian",
+   "centre": {
+    "lat": 52.65,
+    "lon": 59.55
+   },
+   "years": [
+    -2100,
+    -1750
+   ],
+   "file": "peoples/sintashta.json",
+   "counts": {
+    "site": 2,
+    "rite": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "sauromatians",
+   "name": "Sauromatians of the Urals",
+   "native": "",
+   "family": "Iranian",
+   "branch": "Iranian",
+   "centre": {
+    "lat": 51.4,
+    "lon": 55.0
+   },
+   "years": [
+    -600,
+    -400
+   ],
+   "file": "peoples/sauromatians.json",
+   "counts": {
+    "site": 1,
+    "rite": 2,
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "early-sarmatians",
+   "name": "Sarmatians of the Urals",
+   "native": "",
+   "family": "Iranian",
+   "branch": "Iranian",
+   "centre": {
+    "lat": 51.7,
+    "lon": 54.3
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/early-sarmatians.json",
+   "counts": {
+    "site": 2,
+    "rite": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "issedones",
+   "name": "Issedones",
+   "native": "",
+   "family": "Unknown",
+   "branch": "Uncertain",
+   "centre": {
+    "lat": 55.5,
+    "lon": 61.5
+   },
+   "years": [
+    -650,
+    -300
+   ],
+   "file": "peoples/issedones.json",
+   "counts": {
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "argippaei",
+   "name": "Argippaei",
+   "native": "",
+   "family": "Unknown",
+   "branch": "Uncertain",
+   "centre": {
+    "lat": 53.8,
+    "lon": 58.6
+   },
+   "years": [
+    -600,
+    -300
+   ],
+   "file": "peoples/argippaei.json",
+   "counts": {
+    "rite": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "iyrcae",
+   "name": "Iyrcae",
+   "native": "",
+   "family": "Unknown",
+   "branch": "Uncertain",
+   "centre": {
+    "lat": 57.3,
+    "lon": 58.5
+   },
+   "years": [
+    -600,
+    -300
+   ],
+   "file": "peoples/iyrcae.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "thyssagetae",
+   "name": "Thyssagetae",
+   "native": "",
+   "family": "Unknown",
+   "branch": "Uncertain",
+   "centre": {
+    "lat": 55.6,
+    "lon": 52.5
+   },
+   "years": [
+    -600,
+    -300
+   ],
+   "file": "peoples/thyssagetae.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  }
+ ],
+ "labels": [
+  {
+   "kind": "river",
+   "name": "Rha",
+   "modern": "Volga",
+   "lat": 51.6,
+   "lon": 46.0,
+   "years": [
+    100,
+    500
+   ]
+  },
+  {
+   "kind": "river",
+   "name": "Oarus",
+   "modern": "Volga (as Herodotus heard of it)",
+   "lat": 53.2,
+   "lon": 49.6,
+   "years": [
+    -500,
+    -300
+   ],
+   "source": "herodotus"
+  },
+  {
+   "kind": "river",
+   "name": "Atil",
+   "modern": "Volga",
+   "lat": 54.4,
+   "lon": 48.7,
+   "years": [
+    800,
+    1250
+   ],
+   "source": "ibnfadlan"
+  },
+  {
+   "kind": "river",
+   "name": "Itil",
+   "modern": "Volga",
+   "lat": 52.6,
+   "lon": 47.8,
+   "years": [
+    900,
+    1400
+   ],
+   "source": "arabgeog"
+  },
+  {
+   "kind": "river",
+   "name": "Ethil",
+   "modern": "Volga and Belaya",
+   "lat": 55.3,
+   "lon": 51.8,
+   "years": [
+    1230,
+    1260
+   ],
+   "source": "julian"
+  },
+  {
+   "kind": "river",
+   "name": "Idel",
+   "modern": "Volga",
+   "lat": 55.75,
+   "lon": 48.9,
+   "years": [
+    1250,
+    1950
+   ],
+   "source": "tatarfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Yul",
+   "modern": "Volga",
+   "lat": 56.2,
+   "lon": 47.6,
+   "years": [
+    1500,
+    1950
+   ],
+   "source": "marifolk"
+  },
+  {
+   "kind": "river",
+   "name": "Rav",
+   "modern": "Volga",
+   "lat": 54.2,
+   "lon": 48.3,
+   "years": [
+    1000,
+    1950
+   ],
+   "source": "mordvinfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Atăl",
+   "modern": "Volga",
+   "lat": 56.1,
+   "lon": 47.0,
+   "years": [
+    1200,
+    1950
+   ],
+   "source": "chuvashfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Chulman",
+   "modern": "Kama",
+   "lat": 55.6,
+   "lon": 51.6,
+   "years": [
+    1100,
+    1950
+   ],
+   "source": "tatarfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Kam",
+   "modern": "Kama",
+   "lat": 58.6,
+   "lon": 56.0,
+   "years": [
+    1100,
+    1950
+   ],
+   "source": "udmurtfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Agidel",
+   "modern": "Belaya",
+   "lat": 54.6,
+   "lon": 56.0,
+   "years": [
+    1200,
+    1950
+   ],
+   "source": "bashkirfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Nukrat",
+   "modern": "Vyatka",
+   "lat": 57.6,
+   "lon": 49.9,
+   "years": [
+    1100,
+    1600
+   ],
+   "source": "tatarfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Vatka",
+   "modern": "Vyatka",
+   "lat": 58.5,
+   "lon": 50.0,
+   "years": [
+    1100,
+    1950
+   ],
+   "source": "udmurtfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Viche",
+   "modern": "Vyatka",
+   "lat": 56.9,
+   "lon": 50.6,
+   "years": [
+    1500,
+    1950
+   ],
+   "source": "marifolk"
+  },
+  {
+   "kind": "river",
+   "name": "Jawshir",
+   "modern": "Maly Cheremshan (the usual reading)",
+   "lat": 54.6,
+   "lon": 50.5,
+   "years": [
+    920,
+    925
+   ],
+   "source": "ibnfadlan"
+  },
+  {
+   "kind": "river",
+   "name": "Daix",
+   "modern": "Ural",
+   "lat": 51.2,
+   "lon": 52.2,
+   "years": [
+    100,
+    500
+   ]
+  },
+  {
+   "kind": "river",
+   "name": "Lycus",
+   "modern": "Ural (one reading of Herodotus)",
+   "lat": 51.3,
+   "lon": 53.0,
+   "years": [
+    -500,
+    -300
+   ],
+   "source": "herodotus"
+  },
+  {
+   "kind": "river",
+   "name": "Jaykh",
+   "modern": "Ural",
+   "lat": 51.2,
+   "lon": 55.0,
+   "years": [
+    900,
+    1250
+   ],
+   "source": "ibnfadlan"
+  },
+  {
+   "kind": "river",
+   "name": "Yagac",
+   "modern": "Ural",
+   "lat": 51.9,
+   "lon": 58.6,
+   "years": [
+    1250,
+    1260
+   ],
+   "source": "rubruck"
+  },
+  {
+   "kind": "river",
+   "name": "Yaik",
+   "modern": "Ural",
+   "lat": 52.2,
+   "lon": 59.2,
+   "years": [
+    1200,
+    1775
+   ],
+   "source": "bashkirfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Hakmar",
+   "modern": "Sakmara",
+   "lat": 51.9,
+   "lon": 56.4,
+   "years": [
+    1200,
+    1950
+   ],
+   "source": "bashkirfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Ezhva",
+   "modern": "Vychegda",
+   "lat": 61.7,
+   "lon": 51.6,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "komifolk"
+  },
+  {
+   "kind": "river",
+   "name": "Yemva",
+   "modern": "Vym",
+   "lat": 62.9,
+   "lon": 50.8,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "komifolk"
+  },
+  {
+   "kind": "river",
+   "name": "Syktyv",
+   "modern": "Sysola",
+   "lat": 61.0,
+   "lon": 50.6,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "komifolk"
+  },
+  {
+   "kind": "river",
+   "name": "Izva",
+   "modern": "Izhma",
+   "lat": 64.6,
+   "lon": 53.8,
+   "years": [
+    1570,
+    1950
+   ],
+   "source": "komifolk"
+  },
+  {
+   "kind": "river",
+   "name": "As",
+   "modern": "Ob",
+   "lat": 62.6,
+   "lon": 65.6,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "karjalainen"
+  },
+  {
+   "kind": "river",
+   "name": "Tagt",
+   "modern": "Northern Sosva",
+   "lat": 63.2,
+   "lon": 62.3,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "munkacsi"
+  },
+  {
+   "kind": "river",
+   "name": "Sakv",
+   "modern": "Lyapin",
+   "lat": 63.6,
+   "lon": 61.2,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "munkacsi"
+  },
+  {
+   "kind": "river",
+   "name": "Luusm",
+   "modern": "Lozva",
+   "lat": 60.6,
+   "lon": 61.0,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "munkacsi"
+  },
+  {
+   "kind": "river",
+   "name": "Polum",
+   "modern": "Pelym",
+   "lat": 60.2,
+   "lon": 62.9,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "munkacsi"
+  },
+  {
+   "kind": "river",
+   "name": "Khonta",
+   "modern": "Konda",
+   "lat": 60.2,
+   "lon": 66.3,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "kannisto"
+  },
+  {
+   "kind": "river",
+   "name": "Kasum",
+   "modern": "Kazym",
+   "lat": 63.7,
+   "lon": 68.5,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "karjalainen"
+  },
+  {
+   "kind": "river",
+   "name": "Yavun",
+   "modern": "Bolshoy Yugan",
+   "lat": 60.2,
+   "lon": 73.6,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "karjalainen"
+  },
+  {
+   "kind": "river",
+   "name": "Vajakh",
+   "modern": "Vakh",
+   "lat": 60.8,
+   "lon": 78.6,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "karjalainen"
+  },
+  {
+   "kind": "river",
+   "name": "Tangat",
+   "modern": "Irtysh",
+   "lat": 59.6,
+   "lon": 69.2,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "patkanov"
+  },
+  {
+   "kind": "mountains",
+   "name": "Rhipaean mountains",
+   "modern": "Urals (in later Greek and Roman geography)",
+   "lat": 57.5,
+   "lon": 59.3,
+   "years": [
+    -400,
+    500
+   ]
+  },
+  {
+   "kind": "mountains",
+   "name": "The high mountains of the bald men",
+   "modern": "Southern Urals",
+   "lat": 54.0,
+   "lon": 58.7,
+   "years": [
+    -600,
+    -300
+   ],
+   "source": "herodotus"
+  },
+  {
+   "kind": "mountains",
+   "name": "Kamen",
+   "modern": "Urals ('the Stone' of the Russian chronicles)",
+   "lat": 61.2,
+   "lon": 59.2,
+   "years": [
+    1090,
+    1700
+   ],
+   "source": "ruschron"
+  },
+  {
+   "kind": "mountains",
+   "name": "Zemnoy Poyas",
+   "modern": "Urals ('the Belt of the Earth')",
+   "lat": 59.0,
+   "lon": 59.2,
+   "years": [
+    1500,
+    1700
+   ],
+   "source": "herberstein"
+  },
+  {
+   "kind": "mountains",
+   "name": "Ner",
+   "modern": "Northern Urals",
+   "lat": 63.3,
+   "lon": 59.4,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "munkacsi"
+  },
+  {
+   "kind": "mountains",
+   "name": "Iz",
+   "modern": "Northern Urals",
+   "lat": 62.6,
+   "lon": 58.8,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "komifolk"
+  },
+  {
+   "kind": "mountains",
+   "name": "Uraltau",
+   "modern": "Southern Urals",
+   "lat": 53.6,
+   "lon": 58.3,
+   "years": [
+    1200,
+    1950
+   ],
+   "source": "bashkirfolk"
+  },
+  {
+   "kind": "lake",
+   "name": "Lake Nero (Rostov lake)",
+   "modern": "Lake Nero",
+   "lat": 57.16,
+   "lon": 39.45,
+   "years": [
+    800,
+    1200
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "lake",
+   "name": "Lake Kleshchino",
+   "modern": "Lake Pleshcheyevo",
+   "lat": 56.77,
+   "lon": 38.78,
+   "years": [
+    800,
+    1500
+   ],
+   "source": "pvl"
+  },
+  {
+   "kind": "lake",
+   "name": "Svetloyar",
+   "modern": "Lake Svetloyar",
+   "lat": 56.819,
+   "lon": 45.093,
+   "years": [
+    1100,
+    1950
+   ]
+  },
+  {
+   "kind": "lake",
+   "name": "Num-to",
+   "modern": "Lake Numto",
+   "lat": 63.5,
+   "lon": 71.3,
+   "years": [
+    1500,
+    1950
+   ],
+   "source": "chernetsov"
+  },
+  {
+   "kind": "lake",
+   "name": "Yalpyng-Tur",
+   "modern": "Lake Turvat",
+   "lat": 62.04,
+   "lon": 60.09,
+   "years": [
+    1300,
+    1950
+   ],
+   "source": "chernetsov"
+  },
+  {
+   "kind": "lake",
+   "name": "Asylykul",
+   "modern": "Lake Asylykul",
+   "lat": 54.3,
+   "lon": 54.58,
+   "years": [
+    1200,
+    1950
+   ],
+   "source": "bashkirfolk"
+  },
+  {
+   "kind": "sea",
+   "name": "Sea of Darkness",
+   "modern": "Arctic Ocean (Kara and Barents Seas)",
+   "lat": 72.5,
+   "lon": 66.0,
+   "years": [
+    1100,
+    1400
+   ],
+   "source": "arabgeog"
+  },
+  {
+   "kind": "land",
+   "name": "Wisu",
+   "modern": "Upper Kama and the land north of it",
+   "lat": 60.0,
+   "lon": 55.0,
+   "years": [
+    900,
+    1300
+   ],
+   "source": "arabgeog"
+  },
+  {
+   "kind": "land",
+   "name": "Yura",
+   "modern": "Lower Ob and northern Urals",
+   "lat": 64.5,
+   "lon": 63.5,
+   "years": [
+    1100,
+    1400
+   ],
+   "source": "arabgeog"
+  },
+  {
+   "kind": "land",
+   "name": "Perm Vychegodskaya",
+   "modern": "Vychegda basin",
+   "lat": 61.9,
+   "lon": 50.0,
+   "years": [
+    1300,
+    1500
+   ],
+   "source": "epiphanius"
+  },
+  {
+   "kind": "land",
+   "name": "Perm Velikaya",
+   "modern": "Upper Kama",
+   "lat": 60.3,
+   "lon": 56.4,
+   "years": [
+    1300,
+    1600
+   ],
+   "source": "ruschron"
+  },
+  {
+   "kind": "land",
+   "name": "Magna Hungaria",
+   "modern": "Belaya and lower Kama",
+   "lat": 54.8,
+   "lon": 54.3,
+   "years": [
+    1230,
+    1260
+   ],
+   "source": "julian"
+  },
+  {
+   "kind": "land",
+   "name": "Pascatir",
+   "modern": "Bashkir country",
+   "lat": 53.4,
+   "lon": 56.9,
+   "years": [
+    1250,
+    1260
+   ],
+   "source": "rubruck"
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "bashkirs-early",
+  "order": 93,
+  "name": "Bashkirs of Ibn Fadlan",
+  "native": "Bashghird",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 53.2,
+   "lon": 54.0
+  },
+  "years": [
+   850,
+   1250
+  ],
+  "absences": {
+   "site": "No holy place of the early Bashkirs is described by the writers of the time.",
+   "festival": "No feast of the early Bashkirs is described."
+  },
+  "forms": [
+   "Bashghird (Ibn Fadlan)",
+   "Basjirt",
+   "Pascatir (Rubruck)"
+  ],
+  "span": "From the ninth century to the spread of Islam in the fourteenth",
+  "lands": "The steppe and foothills between the Volga, the Yaik and the southern Urals.",
+  "summary": "Before Islam the Bashkirs appear in a handful of reports. Ibn Fadlan's is the fullest and the least kind: he was afraid of them. Yet he took care to write down what they told him of their gods, and it is the oldest account of a Turkic religion of nature set down by an eyewitness. The friars of the thirteenth century report that the speech of this country was Hungarian, a sign of the old Magyar element in it.",
+  "witnesses": [
+   "Ibn Fadlan, 922.",
+   "Al-Idrisi.",
+   "Friar Julian, 1236.",
+   "Rubruck, 1253."
+  ],
+  "timeline": [
+   {
+    "when": "922",
+    "year": 922,
+    "text": "Ibn Fadlan crosses their land in fear."
+   },
+   {
+    "when": "1236",
+    "year": 1236,
+    "text": "The Mongols subdue the Bashkirs."
+   },
+   {
+    "when": "1253",
+    "year": 1253,
+    "text": "Rubruck writes of 'Pascatir'."
+   }
+  ],
+  "territory": {
+   "around": 950,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      52.41,
+      52.62
+     ],
+     [
+      52.54,
+      52.91
+     ],
+     [
+      52.75,
+      53.17
+     ],
+     [
+      53.05,
+      53.42
+     ],
+     [
+      53.4,
+      53.66
+     ],
+     [
+      53.8,
+      53.87
+     ],
+     [
+      54.25,
+      54.06
+     ],
+     [
+      54.75,
+      54.24
+     ],
+     [
+      55.28,
+      54.38
+     ],
+     [
+      55.84,
+      54.48
+     ],
+     [
+      56.44,
+      54.54
+     ],
+     [
+      57.06,
+      54.56
+     ],
+     [
+      57.64,
+      54.53
+     ],
+     [
+      58.18,
+      54.44
+     ],
+     [
+      58.67,
+      54.3
+     ],
+     [
+      59.12,
+      54.1
+     ],
+     [
+      59.48,
+      53.86
+     ],
+     [
+      59.73,
+      53.57
+     ],
+     [
+      59.88,
+      53.24
+     ],
+     [
+      59.92,
+      52.86
+     ],
+     [
+      59.89,
+      52.51
+     ],
+     [
+      59.76,
+      52.19
+     ],
+     [
+      59.55,
+      51.89
+     ],
+     [
+      59.25,
+      51.61
+     ],
+     [
+      58.85,
+      51.38
+     ],
+     [
+      58.35,
+      51.19
+     ],
+     [
+      57.75,
+      51.05
+     ],
+     [
+      57.05,
+      50.95
+     ],
+     [
+      56.31,
+      50.92
+     ],
+     [
+      55.52,
+      50.96
+     ],
+     [
+      54.69,
+      51.06
+     ],
+     [
+      53.81,
+      51.24
+     ],
+     [
+      53.14,
+      51.45
+     ],
+     [
+      52.68,
+      51.7
+     ],
+     [
+      52.42,
+      51.99
+     ],
+     [
+      52.38,
+      52.31
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1350
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Kuzeev 1974",
+    "Roux 1984"
+   ],
+   "id": "yk-fadlan",
+   "name": "The twelve lords",
+   "forms": [
+    "Rabb"
+   ],
+   "line": "'Winter has a lord, summer a lord, rain a lord', and the lord in the sky is the greatest.",
+   "text": "Ibn Fadlan writes of the Bashkirs: 'Some of them say that they have twelve lords: a lord of winter, a lord of summer, a lord of rain, a lord of wind, a lord of trees, a lord of people, a lord of horses, a lord of water, a lord of night, a lord of day, a lord of death, a lord of the earth. The lord who is in the sky is the greatest of them, but he is in agreement with the others, and each of them approves what his partner does.' It is a clear picture of Tengri above a company of owners of nature, the same that the Bashkirs later called eyä.",
+   "links": [
+    "qc-yort",
+    "kv-tengri",
+    "jk-julian"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1350
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956",
+    "Kuzeev 1974",
+    "Roux 1984"
+   ],
+   "id": "yk-animals",
+   "name": "Snakes, fish and cranes",
+   "line": "Each group honours its own creature, and the cranes saved a host in battle.",
+   "text": "Ibn Fadlan goes on: 'We saw a group of them who worship snakes, a group who worship fish, and a group who worship cranes. They told me that they were once at war with a people of their enemies and were put to flight, and the cranes cried out behind the enemy, who took fright and fled. So they worship the cranes and say: these are our lord, for he routed our enemies.' These are the clan birds and beasts of the Bashkirs, seen by a stranger. The crane remained the bird of the Usergan.",
+   "links": [
+    "qc-clan-signs",
+    "qd-crane"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1350
+   ],
+   "recorded": "922",
+   "sources": [
+    "ibnfadlan"
+   ],
+   "scholarship": [
+    "Kovalevsky 1956"
+   ],
+   "id": "yk-amulet",
+   "name": "The wooden token",
+   "place": {
+    "name": "The early Bashkir land; told of the whole people",
+    "lat": 53.01,
+    "lon": 54.19,
+    "exact": false
+   },
+   "line": "Each man carried a carved wooden amulet, kissed it before a journey and asked it for help.",
+   "text": "'Each of them', says Ibn Fadlan, 'carves a piece of wood the size of a phallus and hangs it on himself, and when he wants to travel or meets an enemy he kisses it, bows to it and says: O lord, do for me such and such.' He asked the interpreter why, and was told: 'Because I came out of the like of it, and I know no other maker of myself.' The traveller was shocked. A carved token of the forefather, worn on the body and asked for luck, is known from many peoples of the Urals and Siberia.",
+   "links": [
+    "yk-fadlan",
+    "ku-yungk"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1350
+   ],
+   "recorded": "13th century",
+   "sources": [
+    "julian",
+    "rubruck"
+   ],
+   "scholarship": [
+    "Kuzeev 1974"
+   ],
+   "id": "yk-rubruck",
+   "name": "'The language of Pascatir and of the Hungarians is the same'",
+   "kind": "tale",
+   "line": "The friars heard Hungarian in the Bashkir country.",
+   "text": "William of Rubruck, who was never there himself, writes in 1253 of the river Yagac, the Yaik: 'It comes from the north, from the land of Pascatir. The language of Pascatir and of the Hungarians is the same, and they are herdsmen without any city. From this land of Pascatir went forth the Huns, who were afterwards the Hungarians, and so it is Greater Hungary.' He had it from the Dominicans who had been there before the Mongols. The names Bashkir and Magyar were used for one country, and clans such as the Yurmaty and the Yeney bear names found among the Hungarian tribes.",
+   "links": [
+    "jk-julian",
+    "yr-name"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    850,
+    1250
+   ],
+   "recorded": "c. 1050",
+   "sources": [
+    "ibnrusta: Gardizi"
+   ],
+   "scholarship": [
+    "Zimonyi 1990",
+    "Golden 1992"
+   ],
+   "id": "yk-basjirt",
+   "name": "Basjirt the Khazar",
+   "kind": "tale",
+   "line": "Gardizi tells of a Khazar chief named Basjirt who lived with two thousand horsemen between the Khazars and the Kimaks.",
+   "text": "The Persian writer Gardizi, drawing on an older report, tells of a man of the Khazar nobles named Basjirt, who settled with two thousand horsemen between the Khazars and the Kimaks. It is a tale of the kind that explains a people by a founder of its name.",
+   "links": [
+    "yk-fadlan"
+   ]
+  }
+ ]
+}

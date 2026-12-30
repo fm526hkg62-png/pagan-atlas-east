@@ -1,0 +1,172 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "baylar",
+  "order": 107,
+  "name": "Baylar",
+  "native": "Байлар",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 54.95,
+   "lon": 53.4
+  },
+  "years": [
+   1200,
+   1950
+  ],
+  "forms": [
+   "Baylar"
+  ],
+  "span": "From the thirteenth century, by their genealogies, to 1950; in papers from the seventeenth century",
+  "lands": "The middle Ik and the Menzelya.",
+  "summary": "The Baylar are a clan of the north-western Bashkirs, neighbours of the Bulyar and the Yurmi on the Ik. Their name is read as 'the rich'. Others hold it for a form of Bulyar.",
+  "witnesses": [
+   "Bashkir genealogies (shezhere) and land papers of the 17th and 18th centuries, as set out by Kuzeev."
+  ],
+  "timeline": [
+   {
+    "when": "1557",
+    "year": 1557,
+    "text": "The Bashkirs of the north and west come under Moscow, and the clans keep their lands by charter."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      53.13,
+      54.66
+     ],
+     [
+      53.06,
+      54.64
+     ],
+     [
+      52.96,
+      54.59
+     ],
+     [
+      52.92,
+      54.58
+     ],
+     [
+      52.89,
+      54.58
+     ],
+     [
+      52.87,
+      54.59
+     ],
+     [
+      52.85,
+      54.69
+     ],
+     [
+      52.85,
+      54.75
+     ],
+     [
+      52.87,
+      54.8
+     ],
+     [
+      52.94,
+      54.94
+     ],
+     [
+      53.05,
+      55.11
+     ],
+     [
+      53.13,
+      55.21
+     ],
+     [
+      53.23,
+      55.37
+     ],
+     [
+      53.3,
+      55.39
+     ],
+     [
+      53.55,
+      55.42
+     ],
+     [
+      53.6,
+      55.44
+     ],
+     [
+      53.61,
+      55.42
+     ],
+     [
+      53.63,
+      55.39
+     ],
+     [
+      53.67,
+      55.21
+     ],
+     [
+      53.67,
+      54.95
+     ],
+     [
+      53.69,
+      54.88
+     ],
+     [
+      53.71,
+      54.77
+     ],
+     [
+      53.71,
+      54.7
+     ],
+     [
+      53.7,
+      54.66
+     ],
+     [
+      53.66,
+      54.64
+     ],
+     [
+      53.62,
+      54.65
+     ],
+     [
+      53.55,
+      54.69
+     ],
+     [
+      53.48,
+      54.71
+     ],
+     [
+      53.4,
+      54.72
+     ],
+     [
+      53.31,
+      54.71
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "Their gods and spirits are those of the Bashkirs.",
+   "festival": "Their feasts are those of the Bashkirs.",
+   "site": "No holy place of their own is told here. Those of their kin are told with the Bashkirs.",
+   "rite": "Their rites are those of the Bashkirs.",
+   "lore": "Their tales and their picture of the world are those of the Bashkirs."
+  }
+ },
+ "entries": []
+}

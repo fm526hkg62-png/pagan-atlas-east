@@ -1,0 +1,1100 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "volga",
+ "people": {
+  "id": "bashkirs",
+  "order": 92,
+  "name": "Bashkirs",
+  "native": "Башҡорттар",
+  "family": "Turkic",
+  "branch": "Kipchak",
+  "centre": {
+   "lat": 53.6,
+   "lon": 56.6
+  },
+  "years": [
+   850,
+   1950
+  ],
+  "forms": [
+   "Башҡорттар (their own name)",
+   "Bashghird, Basjirt (Arab writers)",
+   "Pascatir (Rubruck)"
+  ],
+  "span": "From the ninth century to the customs and epics recorded up to 1950",
+  "lands": "The southern Urals and the steppe and forest on both sides, from the Belaya and the Ik to the Tobol.",
+  "summary": "The Bashkirs are the people of the southern Urals: herders of horses who moved each summer to mountain pastures, beekeepers of the forest, and from the fourteenth century Muslims. Ibn Fadlan, who crossed their country in 922, wrote of their twelve lords of nature and their clans' animals. Islam did not displace their feeling for the land. Their mountains, caves and lakes are living beings in their epics, above all 'Ural-batyr', in which the body of the hero becomes the mountains. Their year kept the feasts of the rooks and the cuckoo, and their clans kept each its bird, its tree and its battle cry. This page tells what the Bashkirs share. Their early age and each of the clans have pages of their own.",
+  "witnesses": [
+   "Ibn Fadlan, 922.",
+   "Friar Julian and Rubruck.",
+   "Rychkov, 1762.",
+   "Lepekhin and Georgi, 1770s.",
+   "Rudenko, 1925.",
+   "The epic 'Ural-batyr', written down in 1910."
+  ],
+  "timeline": [
+   {
+    "when": "922",
+    "year": 922,
+    "text": "Ibn Fadlan crosses the Bashkir land."
+   },
+   {
+    "when": "1236",
+    "year": 1236,
+    "text": "The Mongols subdue the Bashkirs."
+   },
+   {
+    "when": "c. 1320",
+    "year": 1320,
+    "text": "Islam spreads under Khan Uzbek."
+   },
+   {
+    "when": "1557",
+    "year": 1557,
+    "text": "The clans of the south, west and north have accepted Moscow's rule, keeping their land. Those of the east and beyond the Urals follow about 1600."
+   },
+   {
+    "when": "1910",
+    "year": 1910,
+    "text": "Burangulov writes down 'Ural-batyr'."
+   }
+  ],
+  "territory": {
+   "around": 1800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      51.46,
+      54.92
+     ],
+     [
+      51.67,
+      55.16
+     ],
+     [
+      52.32,
+      55.29
+     ],
+     [
+      52.51,
+      55.67
+     ],
+     [
+      52.44,
+      55.89
+     ],
+     [
+      52.6,
+      55.98
+     ],
+     [
+      53.09,
+      56.12
+     ],
+     [
+      53.29,
+      56.09
+     ],
+     [
+      53.81,
+      55.72
+     ],
+     [
+      54.07,
+      56.46
+     ],
+     [
+      54.32,
+      56.5
+     ],
+     [
+      54.3,
+      56.7
+     ],
+     [
+      54.53,
+      56.77
+     ],
+     [
+      55.03,
+      56.82
+     ],
+     [
+      55.1,
+      56.39
+     ],
+     [
+      55.04,
+      56.1
+     ],
+     [
+      55.12,
+      56.02
+     ],
+     [
+      55.13,
+      55.9
+     ],
+     [
+      55.54,
+      55.74
+     ],
+     [
+      55.57,
+      55.88
+     ],
+     [
+      55.7,
+      56.11
+     ],
+     [
+      55.46,
+      56.21
+     ],
+     [
+      55.56,
+      56.52
+     ],
+     [
+      55.37,
+      56.72
+     ],
+     [
+      55.02,
+      56.96
+     ],
+     [
+      54.93,
+      57.09
+     ],
+     [
+      55.15,
+      57.27
+     ],
+     [
+      55.51,
+      57.39
+     ],
+     [
+      55.83,
+      57.39
+     ],
+     [
+      56.35,
+      57.3
+     ],
+     [
+      56.68,
+      56.74
+     ],
+     [
+      56.68,
+      56.67
+     ],
+     [
+      56.78,
+      56.68
+     ],
+     [
+      56.91,
+      56.62
+     ],
+     [
+      57.24,
+      56.22
+     ],
+     [
+      57.3,
+      56.04
+     ],
+     [
+      57.69,
+      56.16
+     ],
+     [
+      57.98,
+      56.16
+     ],
+     [
+      58.09,
+      56.08
+     ],
+     [
+      58.58,
+      56.35
+     ],
+     [
+      58.49,
+      56.79
+     ],
+     [
+      58.72,
+      56.87
+     ],
+     [
+      59.21,
+      56.9
+     ],
+     [
+      59.47,
+      56.84
+     ],
+     [
+      59.49,
+      56.77
+     ],
+     [
+      59.87,
+      56.88
+     ],
+     [
+      60.21,
+      56.84
+     ],
+     [
+      60.58,
+      56.52
+     ],
+     [
+      60.54,
+      56.36
+     ],
+     [
+      60.73,
+      56.46
+     ],
+     [
+      61.45,
+      56.03
+     ],
+     [
+      61.5,
+      55.96
+     ],
+     [
+      61.46,
+      55.86
+     ],
+     [
+      61.5,
+      55.72
+     ],
+     [
+      61.49,
+      54.49
+     ],
+     [
+      61.1,
+      54.45
+     ],
+     [
+      61.17,
+      54.23
+     ],
+     [
+      60.77,
+      54.12
+     ],
+     [
+      60.92,
+      53.92
+     ],
+     [
+      60.81,
+      53.81
+     ],
+     [
+      60.61,
+      53.82
+     ],
+     [
+      59.73,
+      54.03
+     ],
+     [
+      59.42,
+      53.68
+     ],
+     [
+      59.11,
+      53.68
+     ],
+     [
+      59.04,
+      53.61
+     ],
+     [
+      58.8,
+      53.71
+     ],
+     [
+      58.73,
+      53.7
+     ],
+     [
+      58.76,
+      53.22
+     ],
+     [
+      58.72,
+      53.08
+     ],
+     [
+      58.89,
+      53.06
+     ],
+     [
+      59.25,
+      52.82
+     ],
+     [
+      59.83,
+      52.35
+     ],
+     [
+      59.84,
+      52.23
+     ],
+     [
+      59.62,
+      51.85
+     ],
+     [
+      59.51,
+      51.78
+     ],
+     [
+      59.53,
+      51.65
+     ],
+     [
+      58.24,
+      51.36
+     ],
+     [
+      57.73,
+      51.34
+     ],
+     [
+      56.11,
+      51.59
+     ],
+     [
+      55.69,
+      51.74
+     ],
+     [
+      55.59,
+      51.92
+     ],
+     [
+      55.44,
+      51.86
+     ],
+     [
+      54.74,
+      52.19
+     ],
+     [
+      53.37,
+      52.71
+     ],
+     [
+      53.31,
+      52.75
+     ],
+     [
+      53.37,
+      52.82
+     ],
+     [
+      54.1,
+      53.08
+     ],
+     [
+      53.38,
+      53.18
+     ],
+     [
+      52.97,
+      53.35
+     ],
+     [
+      52.99,
+      53.6
+     ],
+     [
+      52.87,
+      54.26
+     ],
+     [
+      52.92,
+      54.57
+     ],
+     [
+      52.85,
+      54.59
+     ],
+     [
+      52.78,
+      54.52
+     ],
+     [
+      52.49,
+      54.42
+     ],
+     [
+      52.2,
+      54.52
+     ],
+     [
+      51.91,
+      54.49
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "bashkirs-early",
+   "burzyan",
+   "usergan",
+   "tangaur",
+   "tamyan",
+   "kypsak",
+   "yurmaty",
+   "min",
+   "tabyn",
+   "katay",
+   "ay",
+   "gaina",
+   "yeney",
+   "bulyar",
+   "baylar",
+   "yurmi",
+   "girey",
+   "kanly",
+   "yelan",
+   "irekte",
+   "tanyp",
+   "duvaney",
+   "unlar",
+   "balykchi",
+   "kudey",
+   "murzalar",
+   "duvan",
+   "kushchi",
+   "upey",
+   "syzgy",
+   "salyut",
+   "tersyak",
+   "telau",
+   "kubalyak",
+   "kuvakan",
+   "uran",
+   "tazlar",
+   "karatavly"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Khisamitdinova 2010",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-yort",
+   "name": "The owners of nature",
+   "forms": [
+    "eyä",
+    "yort eyähe",
+    "hyu eyähe",
+    "tau eyähe"
+   ],
+   "line": "The mountain, the water, the homestead and the stable each have an owner to be greeted.",
+   "text": "The Bashkirs know the same owners as the Tatars, and more of the wild. Each mountain has its eyä, seen as an old man or a drake, who guards the game and the ore, and hunters lay a share on a stone for him. The owner of the water sits on the bank as a woman combing her hair, or lives as a bull beneath a lake. From the lake's herd came the best horses. The owner of the homestead lives in the hearth. When a family moves to summer pasture, the old woman greets the place, pours milk on the ground and ties a rag to the tree.",
+   "links": [
+    "jz-iyaler",
+    "kv-yer-su",
+    "qc-lakes"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Khisamitdinova 2010",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-humay",
+   "name": "Humay and Samrau",
+   "forms": [
+    "Humay",
+    "Samrau",
+    "Koyash"
+   ],
+   "line": "The swan maiden, daughter of the king of birds and the Sun, who knows where the spring of life rises.",
+   "text": "In the epic, Samrau is the king of the birds and lord of the sky. His two wives are the Sun and the Moon. Humay, daughter of the Sun, is a swan who becomes a maiden. She alone knows the way to the living spring, and she owns the winged horse Akbuzat and the sword of damask. She tests Ural, gives him horse and sword, and becomes his wife. Many scholars see in her name the old Turkic Umay, the guardian of births. Others see the Persian bird Huma. The swan is for that reason not hunted by the Bashkirs, and the clan Yurmaty and others hold it or the crane as their bird.",
+   "links": [
+    "kv-umay",
+    "qc-ural-batyr",
+    "wu-swans"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Khisamitdinova 2010",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-shurale",
+   "name": "Shurale, Albasty and the dragons",
+   "forms": [
+    "shüräle",
+    "albaśty",
+    "azhdaha",
+    "yuha",
+    "bisura"
+   ],
+   "line": "The tickling forest spirit, the hag of the steppe, and the serpents that grow into dragons.",
+   "text": "The Bashkirs tell of Shurale in the forest, who rides horses at night and is caught with tar spread on the horse's back. Albasty has long breasts and loose hair and smothers women in childbed. The azhdaha is a snake that has lived a hundred years and swallows people and herds from a lake. After five hundred years it becomes a yuha, which takes the form of a beautiful woman and marries a man to drink his blood. The clouds carry an azhdaha away to the mountain Kaf, tail lashing, and that is a storm. The div are giants of the lower world, the hero's enemies. Bisura is a little house-woman in a red dress, who brings luck or mischief to the house she chooses.",
+   "links": [
+    "jz-shurale",
+    "jz-ubyr",
+    "qc-ural-batyr"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Khisamitdinova 2010",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-bees",
+   "name": "The masters of bees, horses and cattle",
+   "forms": [
+    "Kambar-ata",
+    "Zängi-baba",
+    "Chopan-ata"
+   ],
+   "line": "Saints of the herds under Muslim names, to whom the first milk and honey are given.",
+   "text": "The patron of horses is Kambar-ata, of cattle Zängi-baba, of sheep Chopan-ata, names shared across the steppe. When the mares are first milked in spring, kumis is poured on the ground and into the fire, and the elder says a blessing in which they are named. The beekeepers of the forest, who hang log hives in old pines marked with the clan sign, pray to the master of the bees when they cut the honey, and leave a comb on the tree for the bear.",
+   "links": [
+    "qc-yort"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Sulejmanova 2005",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-kargatuy",
+   "name": "Kargatuy",
+   "forms": [
+    "Karga tuy, 'the rooks' wedding'",
+    "Karga butkahy"
+   ],
+   "place": {
+    "name": "The Bashkir land; told of the whole people",
+    "lat": 53.78,
+    "lon": 56.57,
+    "exact": false
+   },
+   "when": "in spring when the rooks return",
+   "line": "A feast of women and children on the hill, with porridge for the birds and ribbons on the trees.",
+   "text": "When the rooks came back, the women and girls of the encampment went up to a hill with a tree on it. They cooked millet porridge in milk, hung kerchiefs, ribbons and beads in the tree, and laid porridge on the stones and stumps: 'Let the rooks eat, let the year be rich, let the rain fall.' They sang, danced in a ring and raced. No man was allowed. The feast is taken to honour the bird that brings spring and, behind it, the souls of the forebears.",
+   "links": [
+    "jz-crow",
+    "jm-crow-day"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Sulejmanova 2005",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-kakuk",
+   "name": "The cuckoo's tea",
+   "forms": [
+    "käkük säye"
+   ],
+   "place": {
+    "name": "The Bashkir land; told of the whole people",
+    "lat": 53.83,
+    "lon": 56.76,
+    "exact": false
+   },
+   "when": "in late spring, when the cuckoo calls",
+   "line": "The women meet on the hill to greet the cuckoo, who was once a woman.",
+   "text": "When the cuckoo is first heard, the women meet on a hill or by the river to drink tea and tell wishes. The cuckoo, the tale says, was a woman who lost her husband in a war and flies calling his name. One counts her calls for the years left to live, and the clan Kypsak and others would not harm her.",
+   "links": [
+    "qc-kargatuy"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Sulejmanova 2005",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-yiyin",
+   "name": "Yiyin and habantuy",
+   "forms": [
+    "yiyin",
+    "habantuy"
+   ],
+   "place": {
+    "name": "The Bashkir land; told of the whole people",
+    "lat": 53.33,
+    "lon": 56.46,
+    "exact": false
+   },
+   "when": "in early summer, on the summer pastures",
+   "line": "The gathering of the clans: council, horse races over many versts, wrestling, and the singers' contest.",
+   "text": "Yiyin was the assembly of a clan or of several, held on a fixed meadow in early summer. Matters of pasture and war were settled by the elders. Then came the games: a race of horses over a long course ridden by boys, wrestling with sashes, shooting at a ring, and the meeting of the singers and kurai players, who strove in verse. Kumis and boiled horse meat were shared, the first cup poured to the ground. The plough feast, habantuy, was the same in smaller measure before the spring move.",
+   "links": [
+    "jz-jyen",
+    "jz-sabantuy"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Sulejmanova 2005",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-nardugan",
+   "name": "Nardugan and the driving of winter",
+   "forms": [
+    "nardugan",
+    "näüruz"
+   ],
+   "place": {
+    "name": "The Bashkir land; told of the whole people",
+    "lat": 53.61,
+    "lon": 57.04,
+    "exact": false
+   },
+   "when": "at midwinter and at the spring equinox",
+   "line": "Midwinter fortune-telling and a spring day when children go round with verses of the new year.",
+   "text": "The Bashkirs kept Nardugan at the solstice with mumming and ring lots, and Näüruz at the equinox, when boys went round the yurts wishing plenty and were given butter and groats for a shared porridge. In some valleys a straw figure of winter was thrown from the cliff. The rain porridge by the river, with a sheep and drenching, was held in dry summers as among their neighbours.",
+   "links": [
+    "jz-nardugan",
+    "jz-rain"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-clan-signs",
+   "name": "The clan's bird, tree, sign and cry",
+   "forms": [
+    "qosh",
+    "aghas",
+    "tamgha",
+    "oran"
+   ],
+   "place": {
+    "name": "The Bashkir land; told of the whole people",
+    "lat": 53.77,
+    "lon": 56.83,
+    "exact": false
+   },
+   "line": "Every Bashkir clan has four marks handed down from the forefathers.",
+   "text": "A Bashkir clan is known by four things: its tamga, the brand cut on horses and bee trees, its bird, its tree, and its oran, the cry shouted in battle and at the games. The lists differ. One gives the Burzyan the hawk and the oak, the Kypsak the eagle and the elm, the Usergan the crane and the rowan, the Tabyn the eagle and the larch, the Yurmaty the falcon. The clan's own tale can name another bird: the Yurmaty tell that they come from a hunter who married a swan. Three clans can be given in full from their own histories. The Usergan have the crupper strap as brand, the crane, the rowan and the cry 'Bayghungrat'. The Girey have the eye as brand, the goose, the lime and the cry 'Arburu'. The Burzyan, in the clan's legend, have the brand called yaghylbay, the eagle, the oak and the cry 'Aqtughan'. The name of the Merket branch of the Min has been linked with the eagle, since in legends of the Altai merket is a holy bird of the sky. The bird is not killed, and the tree is not cut for common use. The lists come from the Daftar-i Chingiz-nama, a book of the late seventeenth century in which Genghis Khan hands the marks to the lords, and from the genealogies, shezhere, that each clan kept.",
+   "links": [
+    "qc-origins",
+    "kv-wolf"
+   ],
+   "short": "The clan's bird"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-baksy",
+   "name": "Bagymsy and the kurai",
+   "forms": [
+    "bagymsy",
+    "küräzä",
+    "imse"
+   ],
+   "place": {
+    "name": "The Bashkir land; told of the whole people",
+    "lat": 53.96,
+    "lon": 56.49,
+    "exact": false
+   },
+   "line": "Seers who drove out sickness with whip and song, and the reed flute that began from a murdered man's voice.",
+   "text": "The Bashkir seer, bagymsy, treated the possessed by song, circling the patient, striking the air with a whip and calling his own spirit helpers against the jinn. The küräzä foresaw, by a sheep's shoulder blade held to the fire or by looking into water. Women healers whispered and blew. The kurai, the long flute cut from a hollow stem, has a legend: a youth kept by a khan to shave his horned head escaped and told the secret to a reed, and the reed sang it. Its music is held to have power over horses and the heart.",
+   "links": [
+    "jz-charms"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "academy"
+   ],
+   "scholarship": [
+    "Rudenko 1955",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-dead",
+   "name": "Graves on the heights",
+   "place": {
+    "name": "The Bashkir land; told of the whole people",
+    "lat": 53.8,
+    "lon": 57.16,
+    "exact": false
+   },
+   "line": "The dead are buried on high ground under stones or a small log frame, and old graves are visited as holy.",
+   "text": "The Bashkirs buried their dead on hills by the summer and winter grounds. A low frame of larch logs or a ring of stones marked the grave, and a pole or a tree with rags stood by those of the honoured. A horse was killed on the third, seventh and fortieth day. Graves of saints, äwliyä, on the summits, among them on Toratau and at Narystau, were visited for rain and health, and a sheep was killed there. Before a campaign the men visited the graves of the clan's heroes.",
+   "links": [
+    "jz-springs",
+    "yr-toratau"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1910",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974",
+    "Rudenko 1955"
+   ],
+   "id": "qc-ural-batyr",
+   "name": "Ural-batyr",
+   "kind": "tale",
+   "line": "The epic of the hero who fought Death, found the living spring and gave it to the world, and whose body is the Urals.",
+   "text": "In the first days an old pair, Yanbirde and Yanbike, lived on a spot of land in the sea with two sons, Shulgen and Ural. The elder broke the ban and drank blood. The younger set out to find Death and kill it. He tamed a bull whose horn he bent for ever, won the swan maiden Humay with her horse Akbuzat and her sword, and fought the serpent king Kahkaha and the lord of the divs, Azraka. Shulgen went over to them and flooded the earth. Ural cut down the divs in the water, and where their bodies fell the mountains rose from the sea. He found the living spring. He did not drink of it. He took the water in his mouth and sprayed it over the land, so that nature should live for ever and people should die and be renewed. Dying of his wounds, he told his sons that goodness alone lasts. They buried him on the height, and the ridge is called Ural. His three sons, Idel, Yaik and Nugush, and Hakmar, the son of Shulgen, cut the rivers with their swords.",
+   "links": [
+    "qc-humay",
+    "zd-shulgan",
+    "qc-rivers",
+    "kv-umay"
+   ],
+   "contested": "The epic was written down in 1910 by Mukhametsha Burangulov from two singers, by one account both of the Burzyan clan: Gabit Argynbaev of Idris and Khamit Almukhametov of Maly Itkul. It was first printed in full in 1972. The first notebook is lost, and some hold that the collector shaped the text. Its matter is old and its landscape exact."
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1910; 18th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974",
+    "Rudenko 1955"
+   ],
+   "id": "qc-akbuzat",
+   "name": "Akbuzat and the lake's herds",
+   "kind": "tale",
+   "line": "The winged grey horse that rises from Lake Shulgan with a herd behind it.",
+   "text": "A second epic tells of Hauban, a poor hunter, who spares a golden duck on Lake Shulgan. She is the daughter of the lord under the water, and gives him Akbuzat, the horse of Ural, with the warning not to look back. With him he frees the people from a khan. At the end he looks back, and the herds that followed him from the lake rush again into the water. Only a few stay, and from them come the Bashkir horses. Many lakes of the Urals have this tale of cattle or horses that came out of the water. In the epic the lord of the lake is Shulgen, his daughter is Nerkes, and the khan is Masem.",
+   "links": [
+    "zd-shulgan",
+    "qc-lakes"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1910; 18th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974",
+    "Rudenko 1955"
+   ],
+   "id": "qc-origins",
+   "name": "The wolf guide and the twelve clans",
+   "kind": "tale",
+   "line": "The Bashkirs came to the Urals behind a wolf, and their name is 'chief wolf'.",
+   "text": "The genealogies tell that the forefathers lived in the south, by the Syr-Darya or the sea, and set out to find a country rich in game. A wolf ran before them. Where it stopped, in the mountains, they stayed, and they were called bash-kort, 'chief wolf', after it. Qort is the Oghuz word for a wolf. In Bashkir today it means a bee or a worm, and the wolf is büre. Other tellings explain the name by bees, kort, for the forest honey, or by a leader called Bashkort. Kuzeev showed how the clan legends keep the memory of real movements: old Ugrian and Bulgar-age groups, and Kipchak clans that came after the Mongols.",
+   "links": [
+    "kv-wolf",
+    "yk-fadlan",
+    "qc-clan-signs"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1910; 18th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974",
+    "Rudenko 1955"
+   ],
+   "id": "qc-rivers",
+   "name": "The Agidel and the Yaik",
+   "kind": "tale",
+   "line": "Rivers are the sons and daughters of Ural, cut with swords or fleeing as brides.",
+   "text": "In Bashkir tales the rivers are persons. The Agidel, the White River, is a girl who fled from a khan and was turned to water by her father, the mountain. The Yaik and the Hakmar are brothers. The Inzer and the Zilim are named for heroes. In the epic Ural's three sons and Hakmar, the son of Shulgen, strike the rock with their swords and four rivers flow to give the people drink. The first water of a spring is greeted, and one does not spit or wash dirty things at the source.",
+   "links": [
+    "qc-ural-batyr",
+    "qc-yort"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1910; 18th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974",
+    "Rudenko 1955"
+   ],
+   "id": "qc-lakes",
+   "name": "Living lakes and mountains",
+   "kind": "cosmos",
+   "line": "Lakes move, mountains marry and quarrel, and each has a tale of how it came to stand where it does.",
+   "text": "The Bashkir landscape is told as a company of beings. Lake Asylykul is a girl's tears for a hero. Mountains travel: Toratau and its neighbours are the heart and gifts of a youth thrown down before the river maiden Agidel. Iremel and Yamantau are a holy and an ill-omened mountain facing each other. Lakes are said to wander, leaving one hollow for another when they are offended by dirt or blood.",
+   "links": [
+    "yn-iremel",
+    "yr-toratau",
+    "qf-asylykul"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    850,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk",
+    "archaeology: on Aushtau"
+   ],
+   "scholarship": [
+    "Tuzbekov and Akhatov 2025"
+   ],
+   "place": {
+    "name": "Aushtau",
+    "lat": 54.719,
+    "lon": 59.706,
+    "exact": false
+   },
+   "id": "qc-aushtau",
+   "name": "Aushtau",
+   "line": "A mountain by Lake Aushkul with graves of saints on its top and a spring that runs for a few weeks in spring.",
+   "text": "Aushtau rises by Lake Aushkul in the Uchaly country, east of the ridge. On its top are graves of saints and finds of the Iron Age, and below it a spring to which people come in May. It is said that every Bashkir clan had a sacred mountain of its own, and this is one of the best known.",
+   "links": [
+    "qc-dead",
+    "qc-lakes"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    850,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-akhak-kola",
+   "name": "Akhak-kola, the lame dun horse",
+   "kind": "tale",
+   "line": "A horse born from Lake Shulgan, who leads the herd, speaks and dreams true.",
+   "text": "Akhak-kola, 'the lame dun', is born from the lake Shulgan and leads the herd that came from it. He speaks and dreams true. A young man who has him swears an oath and breaks it, and dies from the kick of a horse. The epic belongs with Akbuzat among the tales of the horses that come out of the water.",
+   "links": [
+    "qc-akbuzat",
+    "zd-shulgan"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    850,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-kungyr-buga",
+   "name": "Kungyr-buga, the brown cow",
+   "kind": "tale",
+   "line": "A girl followed her lost cow over the ridge, and so the way across the Urals was found.",
+   "text": "A girl's brown cow strayed over the mountains, and the girl followed it. By the track they made, people learned the way across the ridge of the Urals.",
+   "links": [
+    "qc-ural-batyr"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    850,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "bashkirfolk"
+   ],
+   "scholarship": [
+    "Khisamitdinova 2010",
+    "Kuzeev 1974"
+   ],
+   "id": "qc-birds",
+   "name": "The road of the cranes and the swan",
+   "kind": "cosmos",
+   "line": "The Milky Way is feathers dropped by cranes to guide their young, and to shoot a swan is a great sin.",
+   "text": "The Bashkirs call the Milky Way the road of the birds, and tell that the cranes dropped feathers along the sky to guide their lost young south. The swan is not shot: to kill one is a great sin, and one that flies over a village foretells hunger. The crane, the swan, the crow and the rook each stand at the beginning of a clan's own tale.",
+   "links": [
+    "qc-humay",
+    "qd-crane",
+    "qc-clan-signs"
+   ]
+  }
+ ]
+}
