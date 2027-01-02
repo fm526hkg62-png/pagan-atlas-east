@@ -1,0 +1,564 @@
+{
+ "archaeology": {
+  "author": "Archaeology",
+  "title": "Excavation and finds",
+  "date": "various",
+  "lang": "",
+  "kind": "archaeology",
+  "note": "Excavated graves, sanctuaries, rock pictures and images, named with each entry."
+ },
+ "chinese": {
+  "author": "Chinese court historians",
+  "title": "Histories of the Han, Wei, Zhou, Sui and Tang",
+  "date": "1st-10th century",
+  "lang": "Chinese",
+  "kind": "chronicle",
+  "note": "Reports on the Xiongnu, Turks, Kyrgyz, Kurykan and Mohe, from envoys and frontier officers."
+ },
+ "orkhon": {
+  "author": "Old Turkic inscriptions",
+  "title": "Stones of the Orkhon, the Yenisei and the Altai",
+  "date": "8th-10th century",
+  "lang": "Old Turkic",
+  "kind": "inscription",
+  "note": "The memorials of the Turk rulers and the grave stones of the Kyrgyz and Altai lords, in the runic script."
+ },
+ "secrethistory": {
+  "author": "Unknown Mongol author",
+  "title": "The Secret History of the Mongols",
+  "date": "c. 1240",
+  "lang": "Mongolian",
+  "kind": "chronicle",
+  "note": "Names the forest peoples west and north of Baikal and tells of shamans at the court of Genghis Khan."
+ },
+ "rashid": {
+  "author": "Rashid al-Din",
+  "title": "Compendium of Chronicles",
+  "date": "c. 1310",
+  "lang": "Persian",
+  "kind": "chronicle",
+  "note": "Describes the forest peoples, the Bargut, Khori and Tumat, and the Kyrgyz."
+ },
+ "pvl": {
+  "author": "Russian chroniclers",
+  "title": "Primary Chronicle and later chronicles",
+  "date": "12th-16th century",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "The Samoyad are named beyond the Yugra under the year 1096."
+ },
+ "unknownmen": {
+  "author": "Unknown Novgorod author",
+  "title": "Tale of the unknown men in the eastern land",
+  "date": "late 15th century",
+  "lang": "Old Russian",
+  "kind": "chronicle",
+  "note": "A trader's account of nine kinds of Samoyeds beyond the Yugra, mixed with marvels, with the first description of a shaman's healing."
+ },
+ "siberianchron": {
+  "author": "Siberian chroniclers",
+  "title": "Yesipov, Stroganov, Kungur and Remezov chronicles",
+  "date": "1630s-1700",
+  "lang": "Russian",
+  "kind": "chronicle",
+  "note": "The fall of the khanate of Sibir and the first meetings with the peoples of the Irtysh and Ob."
+ },
+ "cossacks": {
+  "author": "Cossack leaders and governors",
+  "title": "Reports, petitions and tribute books",
+  "date": "1600-1720",
+  "lang": "Russian",
+  "kind": "report",
+  "note": "The first written notices of most Siberian peoples, by the men who took tribute from them: Dezhnev, Poyarkov, Khabarov, Atlasov and many others."
+ },
+ "avvakum": {
+  "author": "Archpriest Avvakum",
+  "title": "Life, written by himself",
+  "date": "1672-1673",
+  "lang": "Russian",
+  "kind": "report",
+  "note": "An exile beyond Baikal in the 1650s who watched a shaman divine for a Cossack commander."
+ },
+ "ides": {
+  "author": "Evert Ysbrants Ides and Adam Brand",
+  "title": "Three Years' Travels from Moscow overland to China",
+  "date": "1692-1695, printed 1698-1704",
+  "lang": "Dutch and German",
+  "kind": "travel",
+  "note": "The embassy's journals describe Tungus shamans and the Buryats."
+ },
+ "witsen": {
+  "author": "Nicolaas Witsen",
+  "title": "North and East Tartary",
+  "date": "1692, enlarged 1705",
+  "lang": "Dutch",
+  "kind": "geography",
+  "note": "Gathers letters and reports from Siberia, with the best known early picture of a Tungus shaman."
+ },
+ "messerschmidt": {
+  "author": "Daniel Gottlieb Messerschmidt",
+  "title": "Journey through Siberia",
+  "date": "1720-1727",
+  "lang": "German",
+  "kind": "travel",
+  "note": "The first scholar sent to Siberia. He found the Yenisei inscriptions and stone figures and described Tungus and Ket customs."
+ },
+ "strahlenberg": {
+  "author": "Philipp Johann von Strahlenberg",
+  "title": "The Northern and Eastern Parts of Europe and Asia",
+  "date": "1730",
+  "lang": "German",
+  "kind": "geography",
+  "note": "A Swedish prisoner of war in Tobolsk who travelled with Messerschmidt."
+ },
+ "mueller": {
+  "author": "Gerhard Friedrich Müller",
+  "title": "Description of the Siberian Peoples; History of Siberia",
+  "date": "1733-1750",
+  "lang": "German and Russian",
+  "kind": "ethnography",
+  "note": "The historian of the Great Northern Expedition, who questioned shamans and elders from the Irtysh to the Lena."
+ },
+ "gmelin": {
+  "author": "Johann Georg Gmelin",
+  "title": "Journey through Siberia",
+  "date": "1733-1743, printed 1751-1752",
+  "lang": "German",
+  "kind": "travel",
+  "note": "Describes many shamanic performances which he had staged for him, with a sceptic's eye and exact detail."
+ },
+ "krasheninnikov": {
+  "author": "Stepan Krasheninnikov",
+  "title": "Description of the Land of Kamchatka",
+  "date": "1737-1741, printed 1755",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The first full account of the Itelmens, Koryaks and Kurils, their gods, feasts and shamans."
+ },
+ "steller": {
+  "author": "Georg Wilhelm Steller",
+  "title": "Description of the Land of Kamchatka",
+  "date": "1740-1744, printed 1774",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "A naturalist's account of the Itelmens, warm towards them and full of their own words."
+ },
+ "lindenau": {
+  "author": "Jacob Lindenau",
+  "title": "Description of the Peoples of Siberia",
+  "date": "1741-1745",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "Müller's assistant, who described the Yakuts, the Tungus and Lamuts of the Okhotsk coast, the Koryaks and Yukaghirs."
+ },
+ "georgi": {
+  "author": "Johann Gottlieb Georgi",
+  "title": "Description of all the Nations of the Russian Empire",
+  "date": "1772-1780",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "Travelled round Baikal in 1772 and described Buryat and Tungus religion at first hand."
+ },
+ "pallas": {
+  "author": "Peter Simon Pallas",
+  "title": "Journey through Various Provinces of the Russian Empire",
+  "date": "1768-1774",
+  "lang": "German",
+  "kind": "travel",
+  "note": "With his student Zuev he gathered accounts of the Samoyeds, the Kachins, Sagais and Buryats."
+ },
+ "zuev": {
+  "author": "Vasily Zuev",
+  "title": "Description of the Ostyaks and Samoyeds of the Berezov country",
+  "date": "1771-1772",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "A student of Pallas who went to the mouth of the Ob."
+ },
+ "billings": {
+  "author": "Gavriil Sarychev, Martin Sauer and Carl Merck",
+  "title": "Accounts of the Billings expedition",
+  "date": "1785-1794",
+  "lang": "Russian",
+  "English and German": null,
+  "kind": "travel",
+  "note": "Describe the Yakuts, Lamuts, Yukaghirs and above all the Chukchi, whom Merck was the first to describe closely."
+ },
+ "wrangel": {
+  "author": "Ferdinand von Wrangel and Fyodor Matyushkin",
+  "title": "Journey along the Northern Coast of Siberia",
+  "date": "1820-1824",
+  "lang": "Russian and German",
+  "kind": "travel",
+  "note": "The Kolyma country, its Yukaghirs, Lamuts and Chukchi, and a shaman's seance described by Matyushkin."
+ },
+ "mamiya": {
+  "author": "Mamiya Rinzo",
+  "title": "Journey to Sakhalin and the Lower Amur",
+  "date": "1808-1809",
+  "lang": "Japanese",
+  "kind": "travel",
+  "note": "A Japanese explorer among the Ainu, Nivkhs, Oroks and the peoples who brought tribute to the Qing post at Deren."
+ },
+ "veniamin": {
+  "author": "Archimandrite Veniamin Smirnov",
+  "title": "The Samoyeds of Mezen",
+  "date": "1825-1830, printed 1855",
+  "lang": "Russian",
+  "kind": "mission",
+  "note": "The missionary who baptised the European Nenets and burned their images on Vaygach, and described what he destroyed."
+ },
+ "islavin": {
+  "author": "Vladimir Islavin",
+  "title": "The Samoyeds in their Home and Public Life",
+  "date": "1847",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "An official's account of the European Nenets."
+ },
+ "castren": {
+  "author": "Matthias Alexander Castrén",
+  "title": "Travels and Lectures on Finnish Mythology and the Altaic Peoples",
+  "date": "1838-1849",
+  "lang": "Swedish and German",
+  "kind": "ethnography",
+  "note": "The founder of Samoyed studies, who travelled from the Kanin to the Sayan and Baikal."
+ },
+ "middendorff": {
+  "author": "Alexander von Middendorff",
+  "title": "Journey in the Far North and East of Siberia",
+  "date": "1843-1844",
+  "lang": "German",
+  "kind": "travel",
+  "note": "Taimyr, the Yakuts and the Tungus of the Okhotsk coast."
+ },
+ "banzarov": {
+  "author": "Dorzhi Banzarov",
+  "title": "The Black Faith, or Shamanism among the Mongols",
+  "date": "1846",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The first study of shamanism by a scholar born to it, a Buryat of the Selenga."
+ },
+ "schrenck": {
+  "author": "Leopold von Schrenck and Richard Maack",
+  "title": "Travels in the Amur Country",
+  "date": "1854-1859",
+  "lang": "German and Russian",
+  "kind": "ethnography",
+  "note": "The first full descriptions of the Nivkhs, Ulchs, Nanai and their neighbours."
+ },
+ "tretyakov": {
+  "author": "Pyotr Tretyakov",
+  "title": "The Turukhansk Country",
+  "date": "1871",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Describes the Enets, Nganasans, Kets and Tungus of the lower Yenisei."
+ },
+ "radloff": {
+  "author": "Wilhelm Radloff",
+  "title": "From Siberia; Samples of the Folk Literature of the Turkic Tribes",
+  "date": "1860-1893",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "Texts and descriptions from the Altai, the Abakan steppe and the Baraba, with a famous account of an Altaian horse sacrifice."
+ },
+ "verbitsky": {
+  "author": "Vasily Verbitsky",
+  "title": "The Natives of the Altai",
+  "date": "1858-1893",
+  "lang": "Russian",
+  "kind": "mission",
+  "note": "A missionary of forty years who wrote down the prayers of the shamans whom he opposed."
+ },
+ "potanin": {
+  "author": "Grigory Potanin",
+  "title": "Sketches of North-Western Mongolia",
+  "date": "1876-1883",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Legends and rites of the Altaians, Tuvans and Buryats."
+ },
+ "katanov": {
+  "author": "Nikolai Katanov",
+  "title": "Journals and texts from Tuva and the Abakan",
+  "date": "1889-1892",
+  "lang": "Russian and Turkic",
+  "kind": "ethnography",
+  "note": "A Sagai scholar who recorded Tuvan and Khakas prayers, shamans' songs and customs in the original."
+ },
+ "khangalov": {
+  "author": "Matvei Khangalov",
+  "title": "Collected works on the Buryats",
+  "date": "1880-1918",
+  "lang": "Russian and Buryat",
+  "kind": "ethnography",
+  "note": "A Buryat teacher from Unga who recorded the gods, sacrifices and shamans' lore of the western Buryats from his own elders."
+ },
+ "shashkov": {
+  "author": "Serafim Shashkov and Nikolai Agapitov",
+  "title": "Shamanism in Siberia; Materials on Shamanism in Irkutsk Province",
+  "date": "1864-1883",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Early surveys of Buryat and Siberian shamanism."
+ },
+ "seroshevsky": {
+  "author": "Wacław Sieroszewski",
+  "title": "The Yakuts",
+  "date": "1880-1892, printed 1896",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "A Polish exile's twelve years among the Yakuts."
+ },
+ "yakutfolk": {
+  "author": "Collectors among the Yakuts",
+  "title": "Records of Khudyakov, Pripuzov, Troshchansky, Pekarsky, Ionov, Kulakovsky and Ksenofontov",
+  "date": "1867-1930",
+  "lang": "Yakut and Russian",
+  "kind": "ethnography",
+  "note": "The algys prayers, the olonkho epics, the legends of shamans and the old Ysyakh."
+ },
+ "jochelson": {
+  "author": "Waldemar Jochelson",
+  "title": "The Koryak; The Yukaghir and the Yukaghirized Tungus; The Yakut",
+  "date": "1895-1911, printed 1908-1933",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "An exile turned ethnographer of the Jesup Expedition, on the Kolyma and round the Sea of Okhotsk."
+ },
+ "bogoras": {
+  "author": "Waldemar Bogoras",
+  "title": "The Chukchee; Chukchee Mythology; The Eskimo of Siberia",
+  "date": "1890-1901, printed 1904-1913",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "The classic account of the Chukchi, with tales and notes on the Yupik, Lamuts and Chuvans."
+ },
+ "shternberg": {
+  "author": "Lev Shternberg",
+  "title": "The Gilyaks, Orochs, Goldi, Negidals and Ainu",
+  "date": "1890-1910, printed 1933",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "An exile on Sakhalin who became the first student of the Nivkhs."
+ },
+ "pilsudski": {
+  "author": "Bronisław Piłsudski",
+  "title": "Materials on the Ainu, Nivkhs and Oroks of Sakhalin",
+  "date": "1887-1905",
+  "lang": "Russian",
+  "Polish and English": null,
+  "kind": "ethnography",
+  "note": "An exile who lived among the Ainu and recorded their bear feast, tales and shamans on wax cylinders."
+ },
+ "shimkevich": {
+  "author": "Pyotr Shimkevich and Ivan Lopatin",
+  "title": "Materials on Shamanism among the Goldi; The Goldi of the Amur, Ussuri and Sungari",
+  "date": "1896-1922",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The fullest early accounts of Nanai shamans and of the great wake."
+ },
+ "arsenyev": {
+  "author": "Vladimir Arsenyev",
+  "title": "Journals and books on the Ussuri country",
+  "date": "1906-1930",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "A surveyor among the Udege and Orochs, with the hunter Dersu Uzala as his guide."
+ },
+ "shirokogoroff": {
+  "author": "Sergei Shirokogoroff",
+  "title": "Social Organization of the Northern Tungus; Psychomental Complex of the Tungus",
+  "date": "1912-1918, printed 1929-1935",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "Fieldwork among the Tungus of Transbaikalia and the Amur, the Birars and Manegirs, and the fullest analysis of the shaman's work."
+ },
+ "anuchin": {
+  "author": "Vasily Anuchin",
+  "title": "Sketch of Shamanism among the Yenisei Ostyaks",
+  "date": "1905-1908, printed 1914",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The first full account of the Kets, their gods and shamans."
+ },
+ "donner": {
+  "author": "Kai Donner",
+  "title": "Among the Samoyeds in Siberia",
+  "date": "1911-1914",
+  "lang": "Finnish and German",
+  "kind": "ethnography",
+  "note": "Travels among the Selkups of the Ket and Tym and the last Kamasins."
+ },
+ "lehtisalo": {
+  "author": "Toivo Lehtisalo",
+  "title": "Sketch of a Mythology of the Yurak Samoyeds",
+  "date": "1911-1914, printed 1924",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "From tundra and forest Nenets, with the texts of shamans' songs."
+ },
+ "zhitkov": {
+  "author": "Boris Zhitkov",
+  "title": "The Yamal Peninsula",
+  "date": "1908, printed 1913",
+  "lang": "Russian",
+  "kind": "travel",
+  "note": "Describes the holy places at the northern tip of Yamal."
+ },
+ "anokhin": {
+  "author": "Andrei Anokhin",
+  "title": "Materials on Shamanism among the Altaians",
+  "date": "1910-1924",
+  "lang": "Russian and Altaian",
+  "kind": "ethnography",
+  "note": "Prayers, drums and the map of the shaman's roads, from Altaian, Teleut and Shor kams."
+ },
+ "dyrenkova": {
+  "author": "Nadezhda Dyrenkova",
+  "title": "Studies and texts of the Shors, Teleuts and Kumandins",
+  "date": "1925-1941",
+  "lang": "Russian and Turkic",
+  "kind": "ethnography",
+  "note": "The cult of fire, the hunter's rites, the mother Umay and the making of a shaman's drum."
+ },
+ "potapov": {
+  "author": "Leonid Potapov and Sevyan Vainshtein",
+  "title": "Studies of the Altaians, Shors, Khakas and Tuvans",
+  "date": "1920s-1960s",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Field records made while the old rites were still held or well remembered."
+ },
+ "khakasfolk": {
+  "author": "Collectors among the Khakas",
+  "title": "Records of Katanov, Ostrovskikh, Maynagashev, Kuznetsova and Butanaev",
+  "date": "1880-1970",
+  "lang": "Khakas and Russian",
+  "kind": "ethnography",
+  "note": "The sky sacrifice, the mountain prayers, the tös images and the heroic tales."
+ },
+ "tuvafolk": {
+  "author": "Collectors among the Tuvans",
+  "title": "Records of Katanov, Yakovlev, Kon, Grumm-Grzhimailo and Kenin-Lopsan",
+  "date": "1889-1960",
+  "lang": "Tuvan and Russian",
+  "kind": "ethnography",
+  "note": "The shamans' hymns, the ovaa and fire rites."
+ },
+ "buryatfolk": {
+  "author": "Collectors among the Buryats",
+  "title": "Records of Khangalov, Batorov, Zhamtsarano, Petri, Sanzheev and Baldaev",
+  "date": "1880-1960",
+  "lang": "Buryat and Russian",
+  "kind": "ethnography",
+  "note": "The tailgan prayers, shamans' genealogies, the ongons and the epic of Geser."
+ },
+ "suslov": {
+  "author": "Innokenty Suslov, Arkady Anisimov and Glafira Vasilevich",
+  "title": "Studies of Evenk religion",
+  "date": "1920s-1960s",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The shaman's tent, the river of the clan, the rites of the hunt, from the Evenks of the Tunguskas and beyond."
+ },
+ "prokofiev": {
+  "author": "Georgy and Ekaterina Prokofiev",
+  "title": "Studies of the Selkups, Enets and Nenets",
+  "date": "1925-1933",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Years among the Selkups of the Taz, with the fullest account of their shamans' gear and world."
+ },
+ "popov": {
+  "author": "Andrei Popov and Boris Dolgikh",
+  "title": "Studies and texts of the Nganasans, Dolgans and Enets",
+  "date": "1930-1960",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The clean tent feast, the shamans of the Ngamtusuo line and the myths told by the elders."
+ },
+ "kreinovich": {
+  "author": "Erukhim Kreinovich and Aleksandr Zolotarev",
+  "title": "Studies of the Nivkhs and Ulchs",
+  "date": "1926-1939",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "The bear feast, the feeding of the sea and the rules of the clan."
+ },
+ "stebnitsky": {
+  "author": "Sergei Stebnitsky, Elizaveta Orlova and Innokenty Vdovin",
+  "title": "Studies of the Koryaks, Itelmens and Chukchi",
+  "date": "1926-1960",
+  "lang": "Russian",
+  "kind": "ethnography",
+  "note": "Soviet field records from Kamchatka and Chukotka."
+ },
+ "voblov": {
+  "author": "Ivan Voblov and Ekaterina Rubtsova",
+  "title": "Eskimo festivals; Eskimo texts",
+  "date": "1934-1950",
+  "lang": "Russian and Yupik",
+  "kind": "ethnography",
+  "note": "The whale feasts of Chaplino and Naukan described by a teacher who saw them."
+ },
+ "missions": {
+  "author": "Orthodox missionaries",
+  "title": "Reports and journals of the Siberian missions",
+  "date": "1700-1917",
+  "lang": "Russian",
+  "kind": "mission",
+  "note": "Accounts by those who preached against the old religion, from Filofey Leshchinsky to the Altai, Obdorsk, Transbaikal and Kamchatka missions."
+ },
+ "epics": {
+  "author": "Singers of the Siberian peoples",
+  "title": "Heroic songs and tales",
+  "date": "recorded 1850-1950",
+  "lang": "many",
+  "kind": "epic",
+  "note": "The olonkho of the Yakuts, the Geser of the Buryats, the kai of the Altai, the Khakas alyptyg nymakh, the Nenets syudbabts and the nimngakan of the Evenks."
+ },
+ "laterfield": {
+  "author": "Later field studies",
+  "title": "Accounts by ethnographers after 1950 of customs kept from before",
+  "date": "1950s-2020s",
+  "lang": "Russian and English",
+  "kind": "ethnography",
+  "note": "Used where a tradition that was alive before 1950 was first described in full afterwards. Named with each entry."
+ },
+ "earlyfield": {
+  "author": "Field studies before 1950",
+  "title": "Accounts by ethnographers who worked among the people before 1950, some printed later",
+  "date": "1880s-1940s",
+  "lang": "Russian, Japanese, German and English",
+  "kind": "ethnography",
+  "note": "Named with each entry."
+ },
+ "seamen": {
+  "author": "English and Dutch seamen",
+  "title": "Reports of Stephen Burrough (1556, printed by Hakluyt) and Jan Huyghen van Linschoten (1594) on Vaygach",
+  "date": "1556-1594",
+  "lang": "English and Dutch",
+  "kind": "travel",
+  "note": "The oldest eyewitness notices of Nenets images."
+ },
+ "jin": {
+  "author": "Chinese writers on the Jurchens",
+  "title": "History of Jin (Jin shi, 14th century) and Xu Mengxin, Collected documents on the treaties with the north (12th century)",
+  "date": "12th-14th century",
+  "lang": "Chinese",
+  "kind": "chronicle",
+  "note": "The court rites of the Jin and the first notice of the word shan-man."
+ },
+ "weishu": {
+  "author": "Wei Shou and later court historians",
+  "title": "History of the Wei (Wei shu), with the Sui and Tang histories, on the Wuji and Mohe",
+  "date": "6th-10th century",
+  "lang": "Chinese",
+  "kind": "chronicle",
+  "note": "Reports of envoys from about 475 onwards."
+ }
+}
